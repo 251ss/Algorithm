@@ -1,0 +1,70 @@
+
+=== P1 readout variants (zero training) ===
+P1 base mean=21.806 (39s) | #1=15.997 #4=17.443 #7=20.577 #10=23.311 S2=16.590 S7=29.583 R1=21.920 R2=37.147 R23_1944_9.1=19.993 R34_1944_10.5=18.714 R34_3888_10.5=18.596
+P1 p1a  mean=21.806 (40s) | #1=15.991 #4=17.447 #7=20.580 #10=23.313 S2=16.587 S7=29.593 R1=21.914 R2=37.147 R23_1944_9.1=19.990 R34_1944_10.5=18.709 R34_3888_10.5=18.594
+P1 p1b  mean=21.694 (43s) | #1=15.860 #4=17.417 #7=20.489 #10=23.211 S2=16.425 S7=29.512 R1=21.512 R2=37.032 R23_1944_9.1=19.920 R34_1944_10.5=18.678 R34_3888_10.5=18.573
+P1b late-trajectory oracle: frames hitting full-N unsat=0 in [34..49] = 1151, failed frames = 1454, failed-but-valid-at-some-late-t = 452
+
+P1 per-case delta vs Base:
+  #1               Base= 16.00 P1a= -0.01 P1b= -0.14
+  #4               Base= 17.44 P1a= +0.00 P1b= -0.03
+  #7               Base= 20.58 P1a= +0.00 P1b= -0.09
+  #10              Base= 23.31 P1a= +0.00 P1b= -0.10
+  S2               Base= 16.59 P1a= -0.00 P1b= -0.16
+  S7               Base= 29.58 P1a= +0.01 P1b= -0.07
+  R1               Base= 21.92 P1a= -0.01 P1b= -0.41
+  R2               Base= 37.15 P1a= +0.00 P1b= -0.11
+  R23_1944_9.1     Base= 19.99 P1a= -0.00 P1b= -0.07
+  R34_1944_10.5    Base= 18.71 P1a= -0.00 P1b= -0.04
+  R34_3888_10.5    Base= 18.60 P1a= -0.00 P1b= -0.02
+P1 SUMMARY Base=21.806 P1a=21.806(-0.000) P1b=21.694(-0.113)
+P1 SELECT (rule: p1b if >=+0.08 over p1a) -> p1a
+
+=== P2 late algebraic corrector attribution ===
+P2 Ref0 (V17 T=50) : #7=20.577 #10=23.311 S7=29.583 S2=16.590
+P2 Ref1 (T=100)    : #7=21.488 #10=24.263 S7=29.076 S2=18.348
+P2 Ref3_late t_on=26: #7=19.750 #10=21.287 S7=28.589 S2=16.398
+P2 Ref3_late t_on=32: #7=19.700 #10=21.863 S7=27.802 S2=16.620
+P2 Ref3_late t_on=38: #7=20.731 #10=23.133 S7=29.654 S2=16.193
+P2 1A_late t_on=24 dt=0.20: d710=+0.074 | #7=20.832 #10=23.204 S7=29.634 S2=16.620
+P2 1A_late t_on=24 dt=0.35: d710=+0.171 | #7=20.723 #10=23.507 S7=29.473 S2=16.529
+P2 1A_late t_on=24 dt=0.55: d710=+0.128 | #7=20.854 #10=23.289 S7=29.355 S2=17.071
+P2 1A_late t_on=30 dt=0.20: d710=+0.059 | #7=20.611 #10=23.396 S7=29.563 S2=16.502
+P2 1A_late t_on=30 dt=0.35: d710=-0.054 | #7=20.717 #10=23.062 S7=29.563 S2=16.590
+P2 1A_late t_on=30 dt=0.55: d710=-0.203 | #7=20.624 #10=22.859 S7=29.593 S2=16.714
+P2 1A_late t_on=36 dt=0.20: d710=+0.179 | #7=20.704 #10=23.542 S7=29.593 S2=16.559
+P2 1A_late t_on=36 dt=0.35: d710=+0.167 | #7=20.835 #10=23.388 S7=29.483 S2=16.599
+P2 1A_late t_on=36 dt=0.55: d710=-0.084 | #7=20.642 #10=23.078 S7=29.149 S2=16.472
+P2 SELECT 1A_late -> REJECT (no config meets +0.20 dB on #7/#10 with S7 >= -0.10)
+
+=== P3 R=3/4 trajectory-collapse break-in ===
+P3 mult=1.0 : R34_1944_10.5=18.714 R34_3888_10.5=18.596
+P3 mult=1.8 : R34_1944_10.5=18.709 R34_3888_10.5=18.601
+P3 mult=2.8 : R34_1944_10.5=18.698 R34_3888_10.5=18.608
+P3 mult=4.0 : R34_1944_10.5=18.708 R34_3888_10.5=18.602
+P3 SELECT mult=4.0
+
+=== P4 cooling window t_cool + soft potential wall u_max ===
+P4 V17 hard (38)  : #7=20.577 #10=23.311 S7=29.583 S2=16.590  mean=22.515
+Traceback (most recent call last):
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 649, in <module>
+    main()
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 643, in main
+    res['P4'] = probe_p4(models, sub, dev)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 593, in probe_p4
+    vals = {n: score(models[cases[n]['bucket']], cases[n], cfg, 'base')[0] for n in names}
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 465, in score
+    u, sn, uavg, ever = run_model(m, L, ell, delta, case['geo'], draws, cfg=cfg,
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 355, in run_model
+    st, du, aux = one_step(tc, state)
+                  ^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 177, in one_step
+    arg = arg + g['sig_chk_log'] * fm * zc[tc]
+                                        ~~^^^^
+IndexError: index 38 is out of bounds for dimension 0 with size 38

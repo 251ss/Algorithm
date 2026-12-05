@@ -1,0 +1,43 @@
+D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\probe_v19_apex.py:851: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  print(f'REPORT {name} best={doc["mean"]:.3f}@{doc["updates"]}({doc["source"]}) loss={float(loss):.4f}')
+REPORT R12_rw7_L best=21.621@0(raw) loss=0.0520
+  alpha_cfc        mean=0.50000  min=0.50000  max=0.50000  |g|max=0.000e+00
+  beta_cfc         mean=0.02000  min=0.02000  max=0.02000  |g|max=0.000e+00
+  c_cfc            value=1.00000  |g|max=0.000e+00
+  c_rms            value=0.00000  |g|max=1.569e-01
+  gamma_conf_c4    mean=0.00000  min=0.00000  max=0.00000  |g|max=1.020e-02
+  gamma_conf_deg   mean=0.00000  min=0.00000  max=0.00000  |g|max=2.242e-01
+  k_cfc            mean=0.00000  min=0.00000  max=0.00000  |g|max=9.538e-03
+  k_wall           mean=0.00000  min=0.00000  max=0.00000  |g|max=1.405e-01
+  t_cool           value=38.00000  |g|max=7.888e-04
+REPORT R12_rw8_L best=23.885@400(ema) loss=0.1576
+  alpha_cfc        mean=0.53018  min=0.47096  max=0.62593  |g|max=1.239e-04
+  beta_cfc         mean=0.02770  min=0.00101  max=0.07517  |g|max=4.635e-03
+  c_cfc            value=0.96717  |g|max=2.039e-05
+  c_rms            value=0.00017  |g|max=2.022e-01
+  gamma_conf_c4    mean=-0.01485  min=-0.06916  max=0.03346  |g|max=7.157e-03
+  gamma_conf_deg   mean=0.00174  min=-0.04004  max=0.04081  |g|max=1.588e-01
+  k_cfc            mean=-0.00063  min=-0.07149  max=0.05774  |g|max=6.152e-03
+  k_wall           mean=0.02194  min=0.00051  max=0.18551  |g|max=7.912e-02
+  t_cool           value=37.90245  |g|max=5.524e-04
+REPORT R12_rw9_S best=17.779@400(raw) loss=0.0766
+  alpha_cfc        mean=0.51484  min=0.42469  max=0.61468  |g|max=1.296e-04
+  beta_cfc         mean=0.02216  min=0.00000  max=0.06950  |g|max=1.707e-03
+  c_cfc            value=0.96056  |g|max=7.801e-05
+  c_rms            value=0.00913  |g|max=4.917e-01
+  gamma_conf_c4    mean=0.00072  min=-0.07542  max=0.05177  |g|max=3.377e-02
+  gamma_conf_deg   mean=0.00520  min=-0.03194  max=0.04232  |g|max=2.450e-01
+  k_cfc            mean=0.00056  min=-0.03321  max=0.04206  |g|max=9.020e-03
+  k_wall           mean=0.02214  min=0.00000  max=0.24547  |g|max=2.926e-02
+  t_cool           value=37.85818  |g|max=2.048e-03
+REPORT R34_rw7_L best=19.365@0(raw) loss=0.0546
+  alpha_cfc        mean=0.50000  min=0.50000  max=0.50000  |g|max=0.000e+00
+  beta_cfc         mean=0.02000  min=0.02000  max=0.02000  |g|max=0.000e+00
+  c_cfc            value=1.00000  |g|max=0.000e+00
+  c_rms            value=0.00000  |g|max=6.947e-03
+  gamma_conf_c4    mean=0.00000  min=0.00000  max=0.00000  |g|max=2.249e-05
+  gamma_conf_deg   mean=0.00000  min=0.00000  max=0.00000  |g|max=2.100e-03
+  k_cfc            mean=0.00000  min=0.00000  max=0.00000  |g|max=1.518e-03
+  k_wall           mean=0.00000  min=0.00000  max=0.00000  |g|max=3.392e-03
+  t_cool           value=38.00000  |g|max=2.857e-04

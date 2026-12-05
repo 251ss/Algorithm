@@ -1,0 +1,3 @@
+CHECK V19 gauge64=7.105e-15 pad_err=5.551e-15 grad_ok=True B12_N3888_ms=8248.9 peak=2.12GB
+CHECK new-grad alpha_cfc=4.16e-04 t_cool=1.61e-02 c_rms=1.82e-03 beta_cfc=9.23e-03 gamma_conf_c4=2.41e-02 k_cfc=1.73e-02 c_cfc=6.43e-04 gamma_conf_deg=4.82e-01 k_wall=1.38e-03
+CHECK PASS

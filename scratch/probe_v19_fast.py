@@ -174,7 +174,7 @@ def run_model(m, L, ell, delta, geo_tup, draws, cfg=None, steps=STEPS, tcap=None
                + g['k_chi'] * (mean_chi - 0.5)
                + g['k_iso'] * (fm - phi_row).clamp_min(0.))
         if mou > 0:
-            arg = arg + g['sig_chk_log'] * fm * zc[tc]
+            arg = arg + g['sig_chk_log'] * fm * zc[tc % zc.shape[0]]
         lam = lrow[None, :] * lscale * arg.clamp(-2.5, 2.5).exp()
         a_raw = (a_scale[:, :, None] * v14.exclusive_dim(sr, 2)).clamp(-0.99998, 0.99998)
         ga = (g['gamma_a'] + p['c_rw_ga'] * rw_off).clamp(0.65, 1.15)
@@ -275,7 +275,7 @@ def run_model(m, L, ell, delta, geo_tup, draws, cfg=None, steps=STEPS, tcap=None
         force = force_2 + ((ds_dsb * f_dsb - tap_dsb) / pre).clamp(-24., 24.)
         if mou > 0:
             gate = mou * g['g_low'] * (1. - torch.tanh(p['kappa_ch'] * lt.abs()).square())
-            rnd = rms * zn[tc]
+            rnd = rms * zn[tc % zn.shape[0]]
             ni = mou * (g['rho_ou'] * ni + g['sig_ou'] * phi * rnd)
             force = force - channel * gate + g['c_ou'] * mou * ni
             namp = 1. if tcool is None else mou
@@ -399,8 +399,7 @@ def pick_best(cand, ell, rows):
     return stack[ar, pick]
 
 
-def readout_p1a(u6, ell, rows):
-    k = u6.shape[-1]
+def readout_p1a(u6, ell, rows, k):
     ui = u6[..., :k]
     bits6 = [_bits(ui[:, s]) for s in range(TRACKS)]
     ll6 = torch.stack([ell_score(b, ell, rows) for b in bits6], 1)
@@ -421,8 +420,7 @@ def readout_p1a(u6, ell, rows):
     return pick_best(cand, ell, rows)
 
 
-def readout_p1b(u6, snaps, u_avg, ell, rows):
-    k = u6.shape[-1]
+def readout_p1b(u6, snaps, u_avg, ell, rows, k):
     ui = u6[..., :k]
     bits6 = [_bits(ui[:, s]) for s in range(TRACKS)]
     ll6 = torch.stack([ell_score(b, ell, rows) for b in bits6], 1)
@@ -472,9 +470,9 @@ def score(m, case, cfg, readout, chunk=50, steps=STEPS, tcap=None):
         if readout == 'base':
             pred, _ = v14.readout(ui, ell, case['rows'])
         elif readout == 'p1a':
-            pred = readout_p1a(u, ell, case['rows'])
+            pred = readout_p1a(u, ell, case['rows'], k)
         else:
-            pred = readout_p1b(u, sn, uavg, ell, case['rows'])
+            pred = readout_p1b(u, sn, uavg, ell, case['rows'], k)
         truth = case['info'][start:stop]
         err = pred != truth
         errors += int(err.sum())
@@ -527,20 +525,20 @@ def probe_p2(models, cases, device):
     out = {}
     names = [n for n in CASES_P2 if n in cases]
     print('\n=== P2 late algebraic corrector attribution ===', flush=True)
-    base = {n: score(models[cases[n]['bucket']], cases[n], {})[0] for n in names}
+    base = {n: score(models[cases[n]['bucket']], cases[n], {}, 'base')[0] for n in names}
     print(f'P2 Ref0 (V17 T=50) : {fmt(base)}', flush=True)
-    r1 = {n: score(models[cases[n]['bucket']], cases[n], {}, steps=100, tcap=42)[0] for n in names}
+    r1 = {n: score(models[cases[n]['bucket']], cases[n], {}, 'base', steps=100, tcap=42)[0] for n in names}
     print(f'P2 Ref1 (T=100)    : {fmt(r1)}', flush=True)
     rows = []
     for t_on in (26, 32, 38):
         cfg = dict(mode='ref3', t_on=t_on)
-        vals = {n: score(models[cases[n]['bucket']], cases[n], cfg)[0] for n in names}
+        vals = {n: score(models[cases[n]['bucket']], cases[n], cfg, 'base')[0] for n in names}
         rows.append(('ref3', t_on, 0.0, vals))
         print(f'P2 Ref3_late t_on={t_on:2d}: {fmt(vals)}', flush=True)
     for t_on in (24, 30, 36):
         for dts in (0.20, 0.35, 0.55):
             cfg = dict(mode='pc', t_on=t_on, dt_scale=dts)
-            vals = {n: score(models[cases[n]['bucket']], cases[n], cfg)[0] for n in names}
+            vals = {n: score(models[cases[n]['bucket']], cases[n], cfg, 'base')[0] for n in names}
             rows.append(('pc', t_on, dts, vals))
             d71 = (vals.get('#7', 0) - base.get('#7', 0) + vals.get('#10', 0) - base.get('#10', 0)) / 2.
             print(f'P2 1A_late t_on={t_on:2d} dt={dts:.2f}: d710={d71:+.3f} | {fmt(vals)}', flush=True)
@@ -568,12 +566,12 @@ def probe_p3(models, cases, device):
     if not names:
         return out
     print('\n=== P3 R=3/4 trajectory-collapse break-in ===', flush=True)
-    base = {n: score(models[cases[n]['bucket']], cases[n], {})[0] for n in names}
+    base = {n: score(models[cases[n]['bucket']], cases[n], {}, 'base')[0] for n in names}
     print(f'P3 mult=1.0 : {fmt(base)}', flush=True)
     rows = [dict(mult=1.0, vals=base)]
     for mult in (1.8, 2.8, 4.0):
         cfg = dict(mult=mult, pert_floor_min=0.25)
-        vals = {n: score(models[cases[n]['bucket']], cases[n], cfg)[0] for n in names}
+        vals = {n: score(models[cases[n]['bucket']], cases[n], cfg, 'base')[0] for n in names}
         rows.append(dict(mult=mult, vals=vals))
         print(f'P3 mult={mult:.1f} : {fmt(vals)}', flush=True)
     best = max(rows, key=lambda r: sum(r['vals'].values()) / len(r['vals']))
@@ -586,13 +584,13 @@ def probe_p3(models, cases, device):
 def probe_p4(models, cases, device):
     names = [n for n in CASES_P4 if n in cases]
     print('\n=== P4 cooling window t_cool + soft potential wall u_max ===', flush=True)
-    base = {n: score(models[cases[n]['bucket']], cases[n], {})[0] for n in names}
+    base = {n: score(models[cases[n]['bucket']], cases[n], {}, 'base')[0] for n in names}
     print(f'P4 V17 hard (38)  : {fmt(base)}  mean={sum(base.values())/len(base):.3f}', flush=True)
     rows = []
     for tcool in (26, 30, 34, 38):
         for umax in (6.0, 10.0, 16.0, None):
             cfg = dict(t_cool=float(tcool), u_max=umax)
-            vals = {n: score(models[cases[n]['bucket']], cases[n], cfg)[0] for n in names}
+            vals = {n: score(models[cases[n]['bucket']], cases[n], cfg, 'base')[0] for n in names}
             mean = sum(vals.values()) / len(vals)
             rows.append(dict(t_cool=tcool, u_max=umax, vals=vals, mean=mean))
             tag = 'off' if umax is None else f'{umax:.0f}'

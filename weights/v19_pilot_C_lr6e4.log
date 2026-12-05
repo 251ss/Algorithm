@@ -1,0 +1,21 @@
+REF pure V17   : S2=16.74 R1=22.13 648_rw9_6.1=10.70
+REF V19 init   : S2=16.85 R1=22.00 648_rw9_6.1=10.68 (loaded 133)
+
+=== V19 PILOT R12_rw9_S steps=500 lr=0.0006 t_cool=38.0 warm=weights/v17_buckets/R12_rw9_S.json loaded=133 ===
+EVAL R12_rw9_S     0 raw mean=16.510 | S2=16.85 R1=22.00 648_rw9_6.1=10.68
+TRAIN R12_rw9_S   100/500 loss=-1.8630 lr_old=0.00058 lr_new=0.00173 217.5s
+EVAL R12_rw9_S   100 raw mean=17.164 | S2=17.88 R1=22.81 648_rw9_6.1=10.80
+EVAL R12_rw9_S   100 ema mean=16.969 | S2=17.47 R1=22.70 648_rw9_6.1=10.74
+TRAIN R12_rw9_S   200/500 loss=-2.0874 lr_old=0.00046 lr_new=0.00133 179.7s
+EVAL R12_rw9_S   200 raw mean=16.941 | S2=17.83 R1=22.17 648_rw9_6.1=10.82
+EVAL R12_rw9_S   200 ema mean=16.915 | S2=17.84 R1=22.10 648_rw9_6.1=10.80
+TRAIN R12_rw9_S   300/500 loss=-2.0259 lr_old=0.00028 lr_new=0.00076 178.9s
+EVAL R12_rw9_S   300 raw mean=16.751 | S2=17.89 R1=21.49 648_rw9_6.1=10.88
+EVAL R12_rw9_S   300 ema mean=16.772 | S2=17.91 R1=21.64 648_rw9_6.1=10.77
+TRAIN R12_rw9_S   400/500 loss=-2.0332 lr_old=0.00012 lr_new=0.00026 178.4s
+EVAL R12_rw9_S   400 raw mean=16.677 | S2=17.51 R1=21.74 648_rw9_6.1=10.78
+EVAL R12_rw9_S   400 ema mean=16.495 | S2=17.34 R1=21.45 648_rw9_6.1=10.70
+TRAIN R12_rw9_S   500/500 loss=-1.7755 lr_old=0.00006 lr_new=0.00006 178.7s
+EVAL R12_rw9_S   500 raw mean=16.949 | S2=17.50 R1=22.60 648_rw9_6.1=10.75
+EVAL R12_rw9_S   500 ema mean=16.585 | S2=17.49 R1=21.43 648_rw9_6.1=10.84
+DONE R12_rw9_S  best=17.164 at 100 (raw) -> weights\v19_pilot_R12_rw9_S.json
