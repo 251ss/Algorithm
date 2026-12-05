@@ -1,0 +1,77 @@
+TRAIN Apex_1D_Cold G captured 26.3s resume 0
+STEP Apex_1D_Cold G 51 loss=-3.078040
+STEP Apex_1D_Cold G 101 loss=-2.854371
+STEP Apex_1D_Cold G 151 loss=-2.948174
+STEP Apex_1D_Cold G 201 loss=-2.650724
+STEP Apex_1D_Cold G 251 loss=-2.370320
+STEP Apex_1D_Cold G 301 loss=-2.480281
+STEP Apex_1D_Cold G 351 loss=-2.614260
+STEP Apex_1D_Cold G 401 loss=-2.994023
+STEP Apex_1D_Cold G 451 loss=-2.615313
+FIT Apex_1D_Cold G 500 loss=-2.837924 302.3s
+STEP Apex_1D_Cold G 501 loss=-2.813346
+STEP Apex_1D_Cold G 551 loss=-2.651831
+STEP Apex_1D_Cold G 601 loss=-2.351274
+STEP Apex_1D_Cold G 651 loss=-2.731209
+FIT Apex_1D_Cold G 700 loss=-2.390378 377.2s
+STEP Apex_1D_Cold G 701 loss=-2.240473
+STEP Apex_1D_Cold G 751 loss=-2.369041
+STEP Apex_1D_Cold G 801 loss=-2.865534
+STEP Apex_1D_Cold G 851 loss=-2.982748
+STEP Apex_1D_Cold G 901 loss=-3.038536
+STEP Apex_1D_Cold G 951 loss=-2.541554
+FIT Apex_1D_Cold G 1000 loss=-2.467188 525.4s
+SELECT Apex_1D_Cold G 1000 17.2501
+EVAL G1 Apex_1D_Cold 16.5177 3612 91 D=2.392
+EVAL G2 Apex_1D_Cold 18.4864 4591 63 D=2.152
+TRAIN Apex_1D_Cold H1 captured 33.2s resume 0
+STEP Apex_1D_Cold H1 51 loss=-4.782224
+STEP Apex_1D_Cold H1 101 loss=-4.613720
+STEP Apex_1D_Cold H1 151 loss=-4.819563
+STEP Apex_1D_Cold H1 201 loss=-3.996133
+STEP Apex_1D_Cold H1 251 loss=-4.808817
+STEP Apex_1D_Cold H1 301 loss=-4.085339
+STEP Apex_1D_Cold H1 351 loss=-5.194993
+STEP Apex_1D_Cold H1 401 loss=-4.470095
+STEP Apex_1D_Cold H1 451 loss=-4.773777
+FIT Apex_1D_Cold H1 500 loss=-4.557322 348.5s
+STEP Apex_1D_Cold H1 501 loss=-4.990557
+STEP Apex_1D_Cold H1 551 loss=-5.623604
+STEP Apex_1D_Cold H1 601 loss=-4.478998
+STEP Apex_1D_Cold H1 651 loss=-4.821097
+FIT Apex_1D_Cold H1 700 loss=-5.030540 466.5s
+STEP Apex_1D_Cold H1 701 loss=-5.018740
+STEP Apex_1D_Cold H1 751 loss=-5.683362
+STEP Apex_1D_Cold H1 801 loss=-5.268686
+STEP Apex_1D_Cold H1 851 loss=-4.508133
+STEP Apex_1D_Cold H1 901 loss=-5.061590
+STEP Apex_1D_Cold H1 951 loss=-5.117733
+FIT Apex_1D_Cold H1 1000 loss=-4.698572 574.2s
+SELECT Apex_1D_Cold H1 1000 24.1095
+EVAL H1 Apex_1D_Cold 26.2688 1020 9 D=1.568
+TRAIN Apex_1D_Cold H2 captured 31.5s resume 0
+STEP Apex_1D_Cold H2 51 loss=-4.807933
+STEP Apex_1D_Cold H2 101 loss=-4.475479
+STEP Apex_1D_Cold H2 151 loss=-4.791428
+STEP Apex_1D_Cold H2 201 loss=-4.621728
+STEP Apex_1D_Cold H2 251 loss=-4.314960
+STEP Apex_1D_Cold H2 301 loss=-4.761821
+STEP Apex_1D_Cold H2 351 loss=-4.569971
+STEP Apex_1D_Cold H2 401 loss=-4.660861
+STEP Apex_1D_Cold H2 451 loss=-4.943250
+FIT Apex_1D_Cold H2 500 loss=-4.653283 321.0s
+STEP Apex_1D_Cold H2 501 loss=-4.610994
+STEP Apex_1D_Cold H2 551 loss=-4.187594
+STEP Apex_1D_Cold H2 601 loss=-4.397126
+STEP Apex_1D_Cold H2 651 loss=-4.499684
+FIT Apex_1D_Cold H2 700 loss=-4.966028 437.1s
+STEP Apex_1D_Cold H2 701 loss=-4.752682
+STEP Apex_1D_Cold H2 751 loss=-4.657662
+STEP Apex_1D_Cold H2 801 loss=-4.408356
+STEP Apex_1D_Cold H2 851 loss=-4.708741
+STEP Apex_1D_Cold H2 901 loss=-4.482336
+STEP Apex_1D_Cold H2 951 loss=-4.712139
+FIT Apex_1D_Cold H2 1000 loss=-4.658262 611.8s
+SELECT Apex_1D_Cold H2 500 19.1049
+EVAL H2 Apex_1D_Cold 19.0810 9008 181 D=2.666
+TRAIN Apex_Q1_Warm W captured 8.9s resume 0

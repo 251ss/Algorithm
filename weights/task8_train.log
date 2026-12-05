@@ -1,0 +1,86 @@
+GPU=NVIDIA GeForce RTX 5080 torch=2.11.0+cu128
+[1/28] (648, 324, 'low')
+  budget=32.0s projected=483/1050 @ 32.7ms/update
+  updates=483 selected=483 seconds=19.05 scores=[(0, 82.73198), (225, 82.77449), (450, 83.28111), (483, 83.335)]
+[2/28] (648, 324, 'mid')
+  budget=32.4s projected=772/900 @ 36.0ms/update
+  updates=772 selected=0 seconds=30.45 scores=[(0, 81.85457), (225, 79.64582), (450, 78.99533), (675, 78.47143), (772, 78.69651)]
+[3/28] (648, 324, 'high')
+  budget=32.5s projected=779/900 @ 35.6ms/update
+  updates=779 selected=225 seconds=29.01 scores=[(0, 69.21591), (225, 69.42066), (450, 68.56143), (675, 68.95383), (779, 68.80981)]
+[4/28] (648, 432, 'low')
+  budget=32.7s projected=950/1050 @ 29.3ms/update
+  updates=950 selected=225 seconds=28.19 scores=[(0, 76.64598), (225, 77.0568), (450, 76.77816), (675, 76.65446), (900, 76.95655), (950, 76.92205)]
+[5/28] (648, 432, 'mid')
+  budget=32.8s projected=851/900 @ 33.2ms/update
+  updates=851 selected=0 seconds=29.01 scores=[(0, 91.53504), (225, 91.04231), (450, 90.884), (675, 90.74879), (851, 90.9409)]
+[6/28] (648, 432, 'high')
+  budget=33.0s projected=883/900 @ 32.1ms/update
+  updates=883 selected=225 seconds=29.31 scores=[(0, 109.35959), (225, 109.753), (450, 107.04879), (675, 106.34251), (883, 107.48303)]
+[7/28] (648, 486, 'all')
+  budget=33.2s projected=865/1050 @ 33.4ms/update
+  updates=865 selected=865 seconds=28.21 scores=[(0, 89.93126), (225, 89.94331), (450, 90.41001), (675, 90.37133), (865, 90.66135)]
+[8/28] (1296, 648, 'low')
+  budget=33.4s projected=723/1050 @ 38.5ms/update
+  updates=723 selected=0 seconds=32.15 scores=[(0, 85.67557), (225, 85.55547), (450, 85.65293), (675, 85.01055), (723, 85.16678)]
+[9/28] (1296, 648, 'mid')
+  budget=33.5s projected=614/900 @ 45.1ms/update
+  updates=614 selected=0 seconds=30.91 scores=[(0, 93.72022), (225, 89.87046), (450, 89.34383), (614, 88.17678)]
+[10/28] (1296, 648, 'high')
+  budget=33.6s projected=669/900 @ 41.1ms/update
+  updates=669 selected=0 seconds=30.55 scores=[(0, 81.98482), (225, 77.2026), (450, 75.49519), (669, 76.22916)]
+[11/28] (1296, 864, 'low')
+  budget=33.8s projected=826/1050 @ 34.0ms/update
+  updates=826 selected=0 seconds=30.00 scores=[(0, 77.11467), (225, 76.92351), (450, 76.82652), (675, 76.97948), (826, 76.9575)]
+[12/28] (1296, 864, 'mid')
+  budget=34.0s projected=740/900 @ 38.6ms/update
+  updates=740 selected=0 seconds=31.89 scores=[(0, 92.53601), (225, 91.82498), (450, 91.55753), (675, 91.66258), (740, 91.59158)]
+[13/28] (1296, 864, 'high')
+  budget=34.1s projected=704/900 @ 40.3ms/update
+  updates=704 selected=0 seconds=29.12 scores=[(0, 114.50785), (225, 112.95282), (450, 114.45325), (675, 113.23426), (704, 113.03778)]
+[14/28] (1296, 972, 'all')
+  budget=34.5s projected=965/1050 @ 30.4ms/update
+  updates=904 selected=0 seconds=34.25 scores=[(0, 88.32053), (225, 88.00414), (450, 88.25007), (675, 88.16133), (900, 88.11175), (904, 88.11517)]
+[15/28] (1944, 972, 'low')
+  budget=34.5s projected=631/1050 @ 44.0ms/update
+  updates=631 selected=0 seconds=32.36 scores=[(0, 86.66382), (225, 86.23134), (450, 86.54219), (631, 86.40286)]
+[16/28] (1944, 972, 'mid')
+  budget=34.6s projected=495/900 @ 56.0ms/update
+  updates=495 selected=0 seconds=29.58 scores=[(0, 99.16393), (225, 95.10922), (450, 95.52648), (495, 95.21754)]
+[17/28] (1944, 972, 'high')
+  budget=35.1s projected=599/900 @ 45.7ms/update
+  updates=599 selected=225 seconds=32.38 scores=[(0, 88.73248), (225, 88.83862), (450, 86.30742), (599, 86.62884)]
+[18/28] (1944, 1296, 'low')
+  budget=35.3s projected=765/1050 @ 37.1ms/update
+  updates=765 selected=0 seconds=31.46 scores=[(0, 76.32527), (225, 76.08105), (450, 76.19612), (675, 76.19288), (765, 76.1901)]
+[19/28] (1944, 1296, 'mid')
+  budget=35.7s projected=625/900 @ 46.2ms/update
+  updates=625 selected=0 seconds=29.73 scores=[(0, 92.16482), (225, 92.04417), (450, 92.04938), (625, 91.90471)]
+[20/28] (1944, 1296, 'high')
+  budget=36.4s projected=747/900 @ 38.8ms/update
+  updates=747 selected=0 seconds=33.56 scores=[(0, 117.84829), (225, 115.19321), (450, 115.15794), (675, 115.23945), (747, 115.01411)]
+[21/28] (1944, 1458, 'all')
+  budget=36.7s projected=731/1050 @ 41.3ms/update
+  updates=731 selected=0 seconds=32.94 scores=[(0, 89.14585), (225, 88.81671), (450, 88.79551), (675, 88.95475), (731, 88.79546)]
+[22/28] (3888, 1944, 'low')
+  budget=37.2s projected=601/1050 @ 45.5ms/update
+  updates=576 selected=0 seconds=37.24 scores=[(0, 86.90004), (225, 86.70031), (450, 86.63298), (576, 86.75529)]
+[23/28] (3888, 1944, 'mid')
+  budget=37.2s projected=331/900 @ 73.6ms/update
+  updates=331 selected=0 seconds=30.29 scores=[(0, 101.4711), (225, 97.94813), (331, 97.92991)]
+[24/28] (3888, 1944, 'high')
+  budget=38.6s projected=429/900 @ 54.7ms/update
+  updates=429 selected=0 seconds=30.17 scores=[(0, 94.12692), (225, 86.95839), (429, 85.68096)]
+[25/28] (3888, 2592, 'low')
+  budget=40.7s projected=699/1050 @ 43.4ms/update
+  updates=699 selected=0 seconds=36.21 scores=[(0, 76.86566), (225, 76.81782), (450, 76.74779), (675, 76.83786), (699, 76.83208)]
+[26/28] (3888, 2592, 'mid')
+  budget=42.2s projected=583/900 @ 51.9ms/update
+  updates=583 selected=0 seconds=40.05 scores=[(0, 93.9292), (225, 93.43141), (450, 93.64449), (583, 93.77402)]
+[27/28] (3888, 2592, 'high')
+  budget=43.3s projected=664/900 @ 46.5ms/update
+  updates=664 selected=0 seconds=38.18 scores=[(0, 119.77063), (225, 117.69806), (450, 119.00783), (664, 119.37527)]
+[28/28] (3888, 2916, 'all')
+  budget=48.4s projected=732/1050 @ 50.6ms/update
+  updates=732 selected=675 seconds=40.61 scores=[(0, 88.78988), (225, 88.86209), (450, 88.84463), (675, 88.92242), (732, 88.89717)]
+TRAIN complete: 887.25s

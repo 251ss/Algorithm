@@ -1,0 +1,405 @@
+Task 24 phase 2 | NVIDIA GeForce RTX 5080
+phase 2 | 12 buckets done at start
+TRAIN (1296, 648, 'rw6', 'low'): 1400 updates lr 0.0045 from (1296, 648, 'rw7', 'low')
+    low step 250/1400: loss -4.1518 (52s)
+    low step 500/1400: loss -4.6537 (104s)
+    low step 750/1400: loss -4.0915 (156s)
+    low step 1000/1400: loss -4.6654 (207s)
+    low step 1250/1400: loss -4.3702 (259s)
+TRAIN (1296, 864, 'rw5', 'low'): 1600 updates lr 0.005 from cold start
+    low step 250/1600: loss -3.6942 (46s)
+    low step 500/1600: loss -3.5333 (91s)
+    low step 750/1600: loss -3.5925 (136s)
+    low step 1000/1600: loss -3.6493 (181s)
+    low step 1250/1600: loss -3.6333 (226s)
+    low step 1500/1600: loss -3.6963 (271s)
+BUCKET (1296, 648, 'rw6', 'low'): 91.194 <- final (tune 91.194; [('snap 250', 90.085), ('snap 500', 88.36), ('snap 750', 90.953), ('snap 1000', 90.13), ('snap 1250', 90.916), ('final', 91.194)]) | 13/96
+TRAIN (1296, 864, 'rw7', 'low'): 1600 updates lr 0.005 from cold start
+    low step 250/1600: loss -4.1549 (52s)
+    low step 500/1600: loss -4.2310 (102s)
+    low step 750/1600: loss -4.3987 (153s)
+    low step 1000/1600: loss -4.3965 (203s)
+    low step 1250/1600: loss -4.3397 (254s)
+    low step 1500/1600: loss -4.5487 (305s)
+BUCKET (1296, 864, 'rw5', 'low'): 79.832 <- final (tune 79.832; [('snap 250', 79.51), ('snap 500', 79.626), ('snap 750', 79.716), ('snap 1000', 79.669), ('snap 1250', 79.784), ('snap 1500', 79.82), ('final', 79.832)]) | 14/96
+TRAIN (1296, 864, 'rw9', 'low'): 1400 updates lr 0.0045 from (1296, 864, 'rw5', 'low')
+    low step 250/1400: loss -6.0188 (58s)
+    low step 500/1400: loss -4.8794 (114s)
+    low step 750/1400: loss -6.4466 (170s)
+    low step 1000/1400: loss -5.0742 (227s)
+    low step 1250/1400: loss -5.2846 (283s)
+BUCKET (1296, 864, 'rw7', 'low'): 92.352 <- snap 1250 (tune 92.352; [('snap 250', 91.146), ('snap 500', 91.954), ('snap 750', 91.491), ('snap 1000', 92.281), ('snap 1250', 92.352), ('snap 1500', 92.22), ('final', 92.173)]) | 15/96
+TRAIN (1296, 648, 'rw6', 'mid'): 1200 updates lr 0.0035 from (1296, 648, 'rw6', 'low')
+    mid step 250/1200: loss -6.4219 (53s)
+    mid step 500/1200: loss -6.4028 (105s)
+    mid step 750/1200: loss -5.6785 (157s)
+    mid step 1000/1200: loss -6.2184 (209s)
+BUCKET (1296, 864, 'rw9', 'low'): 112.875 <- final (tune 112.875; [('snap 250', 110.498), ('snap 500', 110.761), ('snap 750', 110.642), ('snap 1000', 112.722), ('snap 1250', 112.538), ('final', 112.875)]) | 16/96
+TRAIN (1296, 864, 'rw5', 'mid'): 1200 updates lr 0.0035 from (1296, 864, 'rw5', 'low')
+    mid step 250/1200: loss -4.5365 (46s)
+    mid step 500/1200: loss -4.5802 (88s)
+    mid step 750/1200: loss -4.5324 (129s)
+    mid step 1000/1200: loss -4.4023 (174s)
+BUCKET (1296, 648, 'rw6', 'mid'): 125.036 <- final (tune 125.036; [('snap 250', 124.248), ('snap 500', 123.98), ('snap 750', 125.012), ('snap 1000', 124.891), ('final', 125.036)]) | 17/96
+TRAIN (1296, 864, 'rw7', 'mid'): 1200 updates lr 0.0035 from (1296, 864, 'rw7', 'low')
+    mid step 250/1200: loss -5.7321 (52s)
+    mid step 500/1200: loss -6.5651 (103s)
+    mid step 750/1200: loss -5.4915 (153s)
+    mid step 1000/1200: loss -6.2851 (204s)
+BUCKET (1296, 864, 'rw5', 'mid'): 95.332 <- snap 1000 (tune 95.332; [('snap 250', 95.227), ('snap 500', 95.199), ('snap 750', 95.224), ('snap 1000', 95.332), ('final', 95.282)]) | 18/96
+TRAIN (1296, 864, 'rw9', 'mid'): 1200 updates lr 0.0035 from (1296, 864, 'rw9', 'low')
+    mid step 250/1200: loss -8.1509 (57s)
+    mid step 500/1200: loss -7.5657 (113s)
+    mid step 750/1200: loss -8.4092 (169s)
+    mid step 1000/1200: loss -7.5034 (226s)
+BUCKET (1296, 864, 'rw7', 'mid'): 125.788 <- snap 1000 (tune 125.788; [('snap 250', 125.435), ('snap 500', 125.63), ('snap 750', 125.724), ('snap 1000', 125.788), ('final', 125.688)]) | 19/96
+TRAIN (1296, 648, 'rw6', 'high'): 900 updates lr 0.003 from (1296, 648, 'rw6', 'mid')
+    high step 250/900: loss -6.7296 (53s)
+    high step 500/900: loss -7.1177 (105s)
+    high step 750/900: loss -7.1598 (156s)
+BUCKET (1296, 864, 'rw9', 'mid'): 168.476 <- snap 750 (tune 168.476; [('snap 250', 167.144), ('snap 500', 167.674), ('snap 750', 168.476), ('snap 1000', 168.072), ('final', 168.089)]) | 20/96
+TRAIN (1296, 864, 'rw5', 'high'): 900 updates lr 0.003 from (1296, 864, 'rw5', 'mid')
+    high step 250/900: loss -5.9042 (47s)
+    high step 500/900: loss -5.7491 (92s)
+    high step 750/900: loss -4.9227 (135s)
+BUCKET (1296, 648, 'rw6', 'high'): 146.561 <- snap 750 (tune 146.561; [('snap 250', 145.989), ('snap 500', 146.458), ('snap 750', 146.561), ('final', 146.536)]) | 21/96
+TRAIN (1296, 864, 'rw7', 'high'): 900 updates lr 0.003 from (1296, 864, 'rw7', 'mid')
+    high step 250/900: loss -7.2333 (48s)
+    high step 500/900: loss -7.2555 (96s)
+    high step 750/900: loss -6.9309 (145s)
+BUCKET (1296, 864, 'rw5', 'high'): 113.048 <- snap 500 (tune 113.048; [('snap 250', 112.944), ('snap 500', 113.048), ('snap 750', 113.018), ('final', 112.99)]) | 22/96
+TRAIN (1296, 864, 'rw9', 'high'): 900 updates lr 0.003 from (1296, 864, 'rw9', 'mid')
+    high step 250/900: loss -8.6572 (57s)
+    high step 500/900: loss -8.4091 (111s)
+    high step 750/900: loss -7.9410 (165s)
+BUCKET (1296, 864, 'rw7', 'high'): 152.411 <- final (tune 152.411; [('snap 250', 152.088), ('snap 500', 152.302), ('snap 750', 152.343), ('final', 152.411)]) | 23/96
+TRAIN (648, 324, 'rw6', 'low'): 1200 updates lr 0.0035 from (1296, 648, 'rw6', 'low')
+    low step 250/1200: loss -3.7820 (43s)
+    low step 500/1200: loss -4.0884 (86s)
+    low step 750/1200: loss -4.4518 (129s)
+    low step 1000/1200: loss -4.2385 (173s)
+BUCKET (1296, 864, 'rw9', 'high'): 196.806 <- final (tune 196.806; [('snap 250', 196.006), ('snap 500', 196.526), ('snap 750', 196.685), ('final', 196.806)]) | 24/96
+TRAIN (648, 324, 'rw7', 'low'): 1200 updates lr 0.0035 from (1296, 648, 'rw7', 'low')
+    low step 250/1200: loss -4.6268 (49s)
+    low step 500/1200: loss -4.6346 (97s)
+    low step 750/1200: loss -4.5097 (144s)
+    low step 1000/1200: loss -3.8301 (192s)
+BUCKET (648, 324, 'rw6', 'low'): 84.752 <- snap 750 (tune 84.752; [('snap 250', 84.472), ('snap 500', 82.409), ('snap 750', 84.752), ('snap 1000', 84.165), ('final', 84.439), ('floor N=1296 zero-shot', 84.75)]) | 25/96
+TRAIN (648, 324, 'rw8', 'low'): 1200 updates lr 0.0035 from (1296, 648, 'rw8', 'low')
+    low step 250/1200: loss -3.2453 (52s)
+    low step 500/1200: loss -2.4263 (102s)
+    low step 750/1200: loss -3.0061 (152s)
+    low step 1000/1200: loss -3.3458 (202s)
+BUCKET (648, 324, 'rw7', 'low'): 73.953 <- final (tune 73.953; [('snap 250', 71.103), ('snap 500', 73.678), ('snap 750', 73.506), ('snap 1000', 73.902), ('final', 73.953), ('floor N=1296 zero-shot', 72.849)]) | 26/96
+TRAIN (648, 324, 'rw9', 'low'): 1200 updates lr 0.0035 from (1296, 648, 'rw9', 'low')
+    low step 250/1200: loss -2.8749 (54s)
+    low step 500/1200: loss -2.6815 (107s)
+    low step 750/1200: loss -2.6658 (159s)
+    low step 1000/1200: loss -2.8903 (208s)
+BUCKET (648, 324, 'rw8', 'low'): 60.932 <- floor N=1296 zero-shot (tune 60.932; [('snap 250', 60.805), ('snap 500', 58.235), ('snap 750', 59.26), ('snap 1000', 59.598), ('final', 59.65), ('floor N=1296 zero-shot', 60.932)]) | 27/96
+TRAIN (648, 432, 'rw5', 'low'): 1200 updates lr 0.0035 from (1296, 864, 'rw5', 'low')
+    low step 250/1200: loss -3.5081 (39s)
+    low step 500/1200: loss -3.7321 (76s)
+    low step 750/1200: loss -3.6515 (113s)
+    low step 1000/1200: loss -3.5322 (149s)
+BUCKET (648, 324, 'rw9', 'low'): 52.305 <- snap 1000 (tune 52.305; [('snap 250', 51.43), ('snap 500', 52.145), ('snap 750', 52.021), ('snap 1000', 52.305), ('final', 52.169), ('floor N=1296 zero-shot', 52.238)]) | 28/96
+TRAIN (648, 432, 'rw7', 'low'): 1200 updates lr 0.0035 from (1296, 864, 'rw7', 'low')
+    low step 250/1200: loss -4.5597 (43s)
+    low step 500/1200: loss -4.5346 (84s)
+    low step 750/1200: loss -4.4917 (125s)
+    low step 1000/1200: loss -4.0676 (167s)
+BUCKET (648, 432, 'rw5', 'low'): 79.587 <- floor N=1296 zero-shot (tune 79.587; [('snap 250', 79.326), ('snap 500', 79.402), ('snap 750', 79.505), ('snap 1000', 79.485), ('final', 79.512), ('floor N=1296 zero-shot', 79.587)]) | 29/96
+TRAIN (648, 432, 'rw9', 'low'): 1200 updates lr 0.0035 from (1296, 864, 'rw9', 'low')
+    low step 250/1200: loss -5.0468 (46s)
+    low step 500/1200: loss -4.9518 (94s)
+    low step 750/1200: loss -5.0890 (141s)
+    low step 1000/1200: loss -4.5282 (189s)
+BUCKET (648, 432, 'rw7', 'low'): 91.560 <- snap 750 (tune 91.560; [('snap 250', 90.413), ('snap 500', 90.699), ('snap 750', 91.56), ('snap 1000', 91.164), ('final', 91.334), ('floor N=1296 zero-shot', 91.556)]) | 30/96
+TRAIN (648, 486, 'rw7', 'low'): 1200 updates lr 0.0035 from (1296, 972, 'rw7', 'low')
+    low step 250/1200: loss -4.1730 (43s)
+    low step 500/1200: loss -4.5281 (85s)
+    low step 750/1200: loss -4.4338 (128s)
+    low step 1000/1200: loss -4.5066 (170s)
+BUCKET (648, 432, 'rw9', 'low'): 102.909 <- snap 500 (tune 102.909; [('snap 250', 100.12), ('snap 500', 102.909), ('snap 750', 102.478), ('snap 1000', 102.893), ('final', 102.747), ('floor N=1296 zero-shot', 102.134)]) | 31/96
+TRAIN (1944, 972, 'rw6', 'low'): 800 updates lr 0.0025 from (1296, 648, 'rw6', 'low')
+    low step 250/800: loss -4.5545 (51s)
+    low step 500/800: loss -3.9771 (100s)
+    low step 750/800: loss -4.5268 (149s)
+BUCKET (648, 486, 'rw7', 'low'): 91.771 <- snap 250 (tune 91.771; [('snap 250', 91.771), ('snap 500', 91.712), ('snap 750', 91.73), ('snap 1000', 91.742), ('final', 91.739), ('floor N=1296 zero-shot', 91.749)]) | 32/96
+TRAIN (1944, 972, 'rw7', 'low'): 800 updates lr 0.0025 from (1296, 648, 'rw7', 'low')
+    low step 250/800: loss -3.9298 (55s)
+    low step 500/800: loss -4.7009 (107s)
+    low step 750/800: loss -4.7196 (160s)
+BUCKET (1944, 972, 'rw6', 'low'): 93.878 <- floor N=1296 zero-shot (tune 93.878; [('snap 250', 93.603), ('snap 500', 93.52), ('snap 750', 93.521), ('final', 93.573), ('floor N=1296 zero-shot', 93.878)]) | 33/96
+TRAIN (1944, 972, 'rw8', 'low'): 800 updates lr 0.0025 from (1296, 648, 'rw8', 'low')
+    low step 250/800: loss -3.6240 (58s)
+    low step 500/800: loss -3.9349 (113s)
+    low step 750/800: loss -3.5588 (169s)
+BUCKET (1944, 972, 'rw7', 'low'): 86.906 <- snap 500 (tune 86.906; [('snap 250', 86.211), ('snap 500', 86.906), ('snap 750', 86.166), ('final', 86.224), ('floor N=1296 zero-shot', 86.133)]) | 34/96
+TRAIN (1944, 972, 'rw9', 'low'): 800 updates lr 0.0025 from (1296, 648, 'rw9', 'low')
+    low step 250/800: loss -2.4232 (62s)
+    low step 500/800: loss -3.7707 (121s)
+    low step 750/800: loss -2.4023 (180s)
+BUCKET (1944, 972, 'rw8', 'low'): 65.217 <- final (tune 65.217; [('snap 250', 63.038), ('snap 500', 63.749), ('snap 750', 65.113), ('final', 65.217), ('floor N=1296 zero-shot', 64.837)]) | 35/96
+TRAIN (1944, 1296, 'rw5', 'low'): 800 updates lr 0.0025 from (1296, 864, 'rw5', 'low')
+    low step 250/800: loss -3.7219 (44s)
+    low step 500/800: loss -3.5111 (87s)
+    low step 750/800: loss -3.7709 (130s)
+BUCKET (1944, 972, 'rw9', 'low'): 50.595 <- final (tune 50.595; [('snap 250', 50.44), ('snap 500', 50.272), ('snap 750', 50.584), ('final', 50.595), ('floor N=1296 zero-shot', 50.34)]) | 36/96
+TRAIN (1944, 1296, 'rw7', 'low'): 800 updates lr 0.0025 from (1296, 864, 'rw7', 'low')
+    low step 250/800: loss -4.0583 (50s)
+    low step 500/800: loss -4.8631 (98s)
+    low step 750/800: loss -4.4201 (145s)
+BUCKET (1944, 1296, 'rw5', 'low'): 79.634 <- final (tune 79.634; [('snap 250', 79.575), ('snap 500', 79.619), ('snap 750', 79.63), ('final', 79.634), ('floor N=1296 zero-shot', 79.623)]) | 37/96
+TRAIN (1944, 1296, 'rw9', 'low'): 800 updates lr 0.0025 from (1296, 864, 'rw9', 'low')
+    low step 250/800: loss -5.7969 (56s)
+    low step 500/800: loss -6.3101 (109s)
+    low step 750/800: loss -5.9174 (163s)
+BUCKET (1944, 1296, 'rw7', 'low'): 93.252 <- snap 500 (tune 93.252; [('snap 250', 92.347), ('snap 500', 93.252), ('snap 750', 93.165), ('final', 93.103), ('floor N=1296 zero-shot', 93.212)]) | 38/96
+TRAIN (1944, 1458, 'rw7', 'low'): 800 updates lr 0.0025 from (1296, 972, 'rw7', 'low')
+    low step 250/800: loss -3.9866 (48s)
+    low step 500/800: loss -4.5575 (94s)
+    low step 750/800: loss -4.2357 (141s)
+BUCKET (1944, 1296, 'rw9', 'low'): 118.114 <- snap 500 (tune 118.114; [('snap 250', 116.19), ('snap 500', 118.114), ('snap 750', 117.969), ('final', 117.962), ('floor N=1296 zero-shot', 117.59)]) | 39/96
+TRAIN (3888, 1944, 'rw6', 'low'): 600 updates lr 0.002 from (1296, 648, 'rw6', 'low')
+    low step 250/600: loss -4.0144 (61s)
+    low step 500/600: loss -4.5377 (120s)
+BUCKET (1944, 1458, 'rw7', 'low'): 91.886 <- final (tune 91.886; [('snap 250', 91.823), ('snap 500', 91.875), ('snap 750', 91.883), ('final', 91.886), ('floor N=1296 zero-shot', 91.723)]) | 40/96
+TRAIN (3888, 1944, 'rw7', 'low'): 600 updates lr 0.002 from (1296, 648, 'rw7', 'low')
+    low step 250/600: loss -4.9948 (68s)
+    low step 500/600: loss -4.7271 (132s)
+BUCKET (3888, 1944, 'rw6', 'low'): 96.678 <- floor N=1296 zero-shot (tune 96.678; [('snap 250', 95.838), ('snap 500', 95.788), ('final', 95.679), ('floor N=1296 zero-shot', 96.678)]) | 41/96
+TRAIN (3888, 1944, 'rw8', 'low'): 600 updates lr 0.002 from (1296, 648, 'rw8', 'low')
+    low step 250/600: loss -5.3089 (72s)
+    low step 500/600: loss -3.3182 (141s)
+BUCKET (3888, 1944, 'rw7', 'low'): 96.163 <- snap 250 (tune 96.163; [('snap 250', 96.163), ('snap 500', 95.894), ('final', 95.92), ('floor N=1296 zero-shot', 94.977)]) | 42/96
+TRAIN (3888, 1944, 'rw9', 'low'): 600 updates lr 0.002 from (1296, 648, 'rw9', 'low')
+    low step 250/600: loss -2.0451 (75s)
+    low step 500/600: loss -2.6190 (149s)
+BUCKET (3888, 1944, 'rw8', 'low'): 67.564 <- final (tune 67.564; [('snap 250', 67.392), ('snap 500', 67.338), ('final', 67.564), ('floor N=1296 zero-shot', 66.936)]) | 43/96
+TRAIN (3888, 2592, 'rw5', 'low'): 600 updates lr 0.002 from (1296, 864, 'rw5', 'low')
+    low step 250/600: loss -3.7330 (53s)
+    low step 500/600: loss -3.7840 (103s)
+TRAIN (3888, 2592, 'rw7', 'low'): 600 updates lr 0.002 from (1296, 864, 'rw7', 'low')
+    low step 250/600: loss -4.5154 (62s)
+    low step 500/600: loss -4.0201 (119s)
+BUCKET (3888, 1944, 'rw9', 'low'): 49.965 <- snap 250 (tune 49.965; [('snap 250', 49.965), ('snap 500', 49.883), ('final', 49.958), ('floor N=1296 zero-shot', 49.747)]) | 44/96
+BUCKET (3888, 2592, 'rw5', 'low'): 79.593 <- final (tune 79.593; [('snap 250', 79.483), ('snap 500', 79.592), ('final', 79.593), ('floor N=1296 zero-shot', 79.579)]) | 45/96
+TRAIN (3888, 2592, 'rw9', 'low'): 600 updates lr 0.002 from (1296, 864, 'rw9', 'low')
+    low step 250/600: loss -5.0143 (68s)
+    low step 500/600: loss -5.6103 (132s)
+BUCKET (3888, 2592, 'rw7', 'low'): 93.499 <- snap 500 (tune 93.499; [('snap 250', 93.101), ('snap 500', 93.499), ('final', 93.433), ('floor N=1296 zero-shot', 93.378)]) | 46/96
+TRAIN (3888, 2916, 'rw7', 'low'): 600 updates lr 0.002 from (1296, 972, 'rw7', 'low')
+    low step 250/600: loss -4.3230 (58s)
+    low step 500/600: loss -4.1426 (111s)
+BUCKET (3888, 2592, 'rw9', 'low'): 123.941 <- final (tune 123.941; [('snap 250', 121.27), ('snap 500', 123.865), ('final', 123.941), ('floor N=1296 zero-shot', 123.329)]) | 47/96
+TRAIN (648, 324, 'rw6', 'mid'): 1000 updates lr 0.003 from (648, 324, 'rw6', 'low')
+    mid step 250/1000: loss -6.8500 (46s)
+    mid step 500/1000: loss -6.1033 (89s)
+    mid step 750/1000: loss -5.8402 (131s)
+    mid step 1000/1000: loss -5.9377 (173s)
+BUCKET (3888, 2916, 'rw7', 'low'): 91.967 <- snap 500 (tune 91.967; [('snap 250', 91.807), ('snap 500', 91.967), ('final', 91.955), ('floor N=1296 zero-shot', 91.81)]) | 48/96
+TRAIN (648, 324, 'rw7', 'mid'): 1000 updates lr 0.003 from (648, 324, 'rw7', 'low')
+    mid step 250/1000: loss -6.5820 (47s)
+    mid step 500/1000: loss -7.3895 (92s)
+    mid step 750/1000: loss -6.5256 (137s)
+    mid step 1000/1000: loss -5.7433 (182s)
+BUCKET (648, 324, 'rw6', 'mid'): 119.368 <- snap 750 (tune 119.368; [('snap 250', 118.488), ('snap 500', 118.939), ('snap 750', 119.368), ('snap 1000', 119.206), ('final', 119.206), ('floor N=1296 zero-shot', 119.036)]) | 49/96
+TRAIN (648, 324, 'rw8', 'mid'): 1000 updates lr 0.003 from (648, 324, 'rw8', 'low')
+    mid step 250/1000: loss -6.3783 (50s)
+    mid step 500/1000: loss -6.1201 (98s)
+    mid step 750/1000: loss -7.0856 (145s)
+    mid step 1000/1000: loss -5.4205 (193s)
+BUCKET (648, 324, 'rw7', 'mid'): 130.199 <- snap 750 (tune 130.199; [('snap 250', 127.958), ('snap 500', 129.727), ('snap 750', 130.199), ('snap 1000', 130.102), ('final', 130.102), ('floor N=1296 zero-shot', 129.968)]) | 50/96
+TRAIN (648, 324, 'rw9', 'mid'): 1000 updates lr 0.003 from (648, 324, 'rw9', 'low')
+    mid step 250/1000: loss -5.3931 (51s)
+    mid step 500/1000: loss -5.3027 (101s)
+    mid step 750/1000: loss -4.5851 (150s)
+    mid step 1000/1000: loss -5.0402 (201s)
+BUCKET (648, 324, 'rw8', 'mid'): 114.335 <- snap 1000 (tune 114.335; [('snap 250', 113.322), ('snap 500', 113.172), ('snap 750', 113.174), ('snap 1000', 114.335), ('final', 114.335), ('floor N=1296 zero-shot', 110.424)]) | 51/96
+TRAIN (648, 432, 'rw5', 'mid'): 1000 updates lr 0.003 from (648, 432, 'rw5', 'low')
+    mid step 250/1000: loss -4.1431 (39s)
+    mid step 500/1000: loss -4.3771 (76s)
+    mid step 750/1000: loss -4.7355 (114s)
+    mid step 1000/1000: loss -4.3796 (152s)
+BUCKET (648, 324, 'rw9', 'mid'): 84.711 <- floor N=1296 zero-shot (tune 84.711; [('snap 250', 84.347), ('snap 500', 82.124), ('snap 750', 83.94), ('snap 1000', 84.554), ('final', 84.554), ('floor N=1296 zero-shot', 84.711)]) | 52/96
+TRAIN (648, 432, 'rw7', 'mid'): 1000 updates lr 0.003 from (648, 432, 'rw7', 'low')
+    mid step 250/1000: loss -5.7581 (43s)
+    mid step 500/1000: loss -6.0628 (85s)
+    mid step 750/1000: loss -6.7006 (127s)
+    mid step 1000/1000: loss -5.7861 (168s)
+BUCKET (648, 432, 'rw5', 'mid'): 95.266 <- snap 250 (tune 95.266; [('snap 250', 95.266), ('snap 500', 94.973), ('snap 750', 95.103), ('snap 1000', 95.079), ('final', 95.079), ('floor N=1296 zero-shot', 95.149)]) | 53/96
+TRAIN (648, 432, 'rw9', 'mid'): 1000 updates lr 0.003 from (648, 432, 'rw9', 'low')
+    mid step 250/1000: loss -7.3491 (47s)
+    mid step 500/1000: loss -7.5807 (93s)
+    mid step 750/1000: loss -7.0062 (139s)
+    mid step 1000/1000: loss -7.4196 (185s)
+BUCKET (648, 432, 'rw7', 'mid'): 122.099 <- snap 250 (tune 122.099; [('snap 250', 122.099), ('snap 500', 121.483), ('snap 750', 122.014), ('snap 1000', 121.807), ('final', 121.807), ('floor N=1296 zero-shot', 122.093)]) | 54/96
+TRAIN (648, 486, 'rw7', 'mid'): 1000 updates lr 0.003 from (648, 486, 'rw7', 'low')
+    mid step 250/1000: loss -5.9121 (42s)
+    mid step 500/1000: loss -5.2459 (83s)
+    mid step 750/1000: loss -4.9950 (123s)
+    mid step 1000/1000: loss -5.8962 (164s)
+BUCKET (648, 432, 'rw9', 'mid'): 153.706 <- floor N=1296 zero-shot (tune 153.706; [('snap 250', 153.01), ('snap 500', 152.72), ('snap 750', 151.964), ('snap 1000', 152.122), ('final', 152.122), ('floor N=1296 zero-shot', 153.706)]) | 55/96
+TRAIN (1944, 972, 'rw6', 'mid'): 700 updates lr 0.0025 from (1944, 972, 'rw6', 'low')
+    mid step 250/700: loss -5.8898 (50s)
+    mid step 500/700: loss -6.1625 (98s)
+BUCKET (648, 486, 'rw7', 'mid'): 115.757 <- snap 1000 (tune 115.757; [('snap 250', 115.427), ('snap 500', 115.616), ('snap 750', 115.651), ('snap 1000', 115.757), ('final', 115.757), ('floor N=1296 zero-shot', 115.53)]) | 56/96
+TRAIN (1944, 972, 'rw7', 'mid'): 700 updates lr 0.0025 from (1944, 972, 'rw7', 'low')
+    mid step 250/700: loss -7.0824 (54s)
+    mid step 500/700: loss -6.5034 (107s)
+BUCKET (1944, 972, 'rw6', 'mid'): 127.034 <- snap 250 (tune 127.034; [('snap 250', 127.034), ('snap 500', 126.702), ('final', 126.757), ('floor N=1296 zero-shot', 126.6)]) | 57/96
+TRAIN (1944, 972, 'rw8', 'mid'): 700 updates lr 0.0025 from (1944, 972, 'rw8', 'low')
+    mid step 250/700: loss -7.3068 (58s)
+    mid step 500/700: loss -8.5817 (114s)
+BUCKET (1944, 972, 'rw7', 'mid'): 148.346 <- floor N=1296 zero-shot (tune 148.346; [('snap 250', 147.78), ('snap 500', 147.745), ('final', 147.65), ('floor N=1296 zero-shot', 148.346)]) | 58/96
+TRAIN (1944, 972, 'rw9', 'mid'): 700 updates lr 0.0025 from (1944, 972, 'rw9', 'low')
+    mid step 250/700: loss -7.0195 (62s)
+    mid step 500/700: loss -8.7008 (121s)
+BUCKET (1944, 972, 'rw8', 'mid'): 143.923 <- snap 250 (tune 143.923; [('snap 250', 143.923), ('snap 500', 141.628), ('final', 142.891), ('floor N=1296 zero-shot', 139.751)]) | 59/96
+TRAIN (1944, 1296, 'rw5', 'mid'): 700 updates lr 0.0025 from (1944, 1296, 'rw5', 'low')
+    mid step 250/700: loss -4.6394 (44s)
+    mid step 500/700: loss -4.4466 (87s)
+BUCKET (1944, 972, 'rw9', 'mid'): 108.118 <- floor N=1296 zero-shot (tune 108.118; [('snap 250', 106.734), ('snap 500', 107.559), ('final', 107.896), ('floor N=1296 zero-shot', 108.118)]) | 60/96
+TRAIN (1944, 1296, 'rw7', 'mid'): 700 updates lr 0.0025 from (1944, 1296, 'rw7', 'low')
+    mid step 250/700: loss -5.6836 (49s)
+    mid step 500/700: loss -6.0082 (96s)
+BUCKET (1944, 1296, 'rw5', 'mid'): 95.202 <- floor N=1296 zero-shot (tune 95.202; [('snap 250', 95.095), ('snap 500', 95.02), ('final', 95.026), ('floor N=1296 zero-shot', 95.202)]) | 61/96
+TRAIN (1944, 1296, 'rw9', 'mid'): 700 updates lr 0.0025 from (1944, 1296, 'rw9', 'low')
+    mid step 250/700: loss -8.0344 (56s)
+    mid step 500/700: loss -7.4922 (109s)
+BUCKET (1944, 1296, 'rw7', 'mid'): 125.205 <- final (tune 125.205; [('snap 250', 124.981), ('snap 500', 125.13), ('final', 125.205), ('floor N=1296 zero-shot', 124.91)]) | 62/96
+TRAIN (1944, 1458, 'rw7', 'mid'): 700 updates lr 0.0025 from (1944, 1458, 'rw7', 'low')
+    mid step 250/700: loss -5.4893 (49s)
+    mid step 500/700: loss -5.2036 (95s)
+BUCKET (1944, 1296, 'rw9', 'mid'): 166.738 <- floor N=1296 zero-shot (tune 166.738; [('snap 250', 166.172), ('snap 500', 166.465), ('final', 166.616), ('floor N=1296 zero-shot', 166.738)]) | 63/96
+TRAIN (3888, 1944, 'rw6', 'mid'): 500 updates lr 0.002 from (3888, 1944, 'rw6', 'low')
+    mid step 250/500: loss -7.0159 (60s)
+    mid step 500/500: loss -5.6166 (119s)
+BUCKET (1944, 1458, 'rw7', 'mid'): 114.648 <- snap 500 (tune 114.648; [('snap 250', 114.451), ('snap 500', 114.648), ('final', 114.569), ('floor N=1296 zero-shot', 114.297)]) | 64/96
+TRAIN (3888, 1944, 'rw7', 'mid'): 500 updates lr 0.002 from (3888, 1944, 'rw7', 'low')
+    mid step 250/500: loss -7.0872 (65s)
+    mid step 500/500: loss -7.1748 (129s)
+BUCKET (3888, 1944, 'rw6', 'mid'): 127.722 <- snap 250 (tune 127.722; [('snap 250', 127.722), ('snap 500', 127.694), ('final', 127.694), ('floor N=1296 zero-shot', 127.61)]) | 65/96
+TRAIN (3888, 1944, 'rw8', 'mid'): 500 updates lr 0.002 from (3888, 1944, 'rw8', 'low')
+    mid step 250/500: loss -8.1976 (74s)
+    mid step 500/500: loss -6.8667 (142s)
+BUCKET (3888, 1944, 'rw7', 'mid'): 150.658 <- floor N=1296 zero-shot (tune 150.658; [('snap 250', 150.286), ('snap 500', 150.411), ('final', 150.411), ('floor N=1296 zero-shot', 150.658)]) | 66/96
+TRAIN (3888, 1944, 'rw9', 'mid'): 500 updates lr 0.002 from (3888, 1944, 'rw9', 'low')
+    mid step 250/500: loss -6.5624 (78s)
+    mid step 500/500: loss -6.8025 (152s)
+BUCKET (3888, 1944, 'rw8', 'mid'): 162.569 <- floor N=1296 zero-shot (tune 162.569; [('snap 250', 159.767), ('snap 500', 161.804), ('final', 161.804), ('floor N=1296 zero-shot', 162.569)]) | 67/96
+TRAIN (3888, 2592, 'rw5', 'mid'): 500 updates lr 0.002 from (3888, 2592, 'rw5', 'low')
+    mid step 250/500: loss -4.5158 (52s)
+    mid step 500/500: loss -4.4554 (102s)
+TRAIN (3888, 2592, 'rw7', 'mid'): 500 updates lr 0.002 from (3888, 2592, 'rw7', 'low')
+    mid step 250/500: loss -5.8836 (60s)
+    mid step 500/500: loss -6.0211 (117s)
+BUCKET (3888, 1944, 'rw9', 'mid'): 139.389 <- floor N=1296 zero-shot (tune 139.389; [('snap 250', 134.17), ('snap 500', 135.004), ('final', 135.004), ('floor N=1296 zero-shot', 139.389)]) | 68/96
+BUCKET (3888, 2592, 'rw5', 'mid'): 95.189 <- snap 500 (tune 95.189; [('snap 250', 95.137), ('snap 500', 95.189), ('final', 95.189), ('floor N=1296 zero-shot', 95.171)]) | 69/96
+TRAIN (3888, 2592, 'rw9', 'mid'): 500 updates lr 0.002 from (3888, 2592, 'rw9', 'low')
+    mid step 250/500: loss -8.1654 (67s)
+    mid step 500/500: loss -7.3082 (131s)
+BUCKET (3888, 2592, 'rw7', 'mid'): 126.093 <- snap 500 (tune 126.093; [('snap 250', 125.999), ('snap 500', 126.093), ('final', 126.093), ('floor N=1296 zero-shot', 125.944)]) | 70/96
+TRAIN (3888, 2916, 'rw7', 'mid'): 500 updates lr 0.002 from (3888, 2916, 'rw7', 'low')
+    mid step 250/500: loss -6.0524 (57s)
+    mid step 500/500: loss -5.4662 (110s)
+BUCKET (3888, 2592, 'rw9', 'mid'): 169.153 <- floor N=1296 zero-shot (tune 169.153; [('snap 250', 169.037), ('snap 500', 168.914), ('final', 168.914), ('floor N=1296 zero-shot', 169.153)]) | 71/96
+TRAIN (648, 324, 'rw6', 'high'): 800 updates lr 0.0025 from (648, 324, 'rw6', 'mid')
+    high step 250/800: loss -6.4415 (46s)
+    high step 500/800: loss -7.0653 (88s)
+    high step 750/800: loss -6.1831 (130s)
+BUCKET (3888, 2916, 'rw7', 'mid'): 114.817 <- snap 500 (tune 114.817; [('snap 250', 114.768), ('snap 500', 114.817), ('final', 114.817), ('floor N=1296 zero-shot', 114.752)]) | 72/96
+TRAIN (648, 324, 'rw7', 'high'): 800 updates lr 0.0025 from (648, 324, 'rw7', 'mid')
+    high step 250/800: loss -7.1437 (46s)
+    high step 500/800: loss -7.2010 (91s)
+    high step 750/800: loss -7.1773 (135s)
+BUCKET (648, 324, 'rw6', 'high'): 145.417 <- snap 500 (tune 145.417; [('snap 250', 144.98), ('snap 500', 145.417), ('snap 750', 145.313), ('final', 145.294), ('floor N=1296 zero-shot', 145.11)]) | 73/96
+TRAIN (648, 324, 'rw8', 'high'): 800 updates lr 0.0025 from (648, 324, 'rw8', 'mid')
+    high step 250/800: loss -7.2698 (49s)
+    high step 500/800: loss -7.4627 (96s)
+    high step 750/800: loss -7.6716 (144s)
+BUCKET (648, 324, 'rw7', 'high'): 168.573 <- floor N=1296 zero-shot (tune 168.573; [('snap 250', 167.564), ('snap 500', 168.246), ('snap 750', 168.133), ('final', 168.133), ('floor N=1296 zero-shot', 168.573)]) | 74/96
+TRAIN (648, 324, 'rw9', 'high'): 800 updates lr 0.0025 from (648, 324, 'rw9', 'mid')
+    high step 250/800: loss -6.6171 (51s)
+    high step 500/800: loss -7.6292 (101s)
+    high step 750/800: loss -7.6712 (151s)
+BUCKET (648, 324, 'rw8', 'high'): 168.953 <- snap 500 (tune 168.953; [('snap 250', 164.726), ('snap 500', 168.953), ('snap 750', 166.488), ('final', 166.413), ('floor N=1296 zero-shot', 161.024)]) | 75/96
+TRAIN (648, 432, 'rw5', 'high'): 800 updates lr 0.0025 from (648, 432, 'rw5', 'mid')
+    high step 250/800: loss -5.6819 (38s)
+    high step 500/800: loss -5.4181 (76s)
+    high step 750/800: loss -5.5715 (113s)
+BUCKET (648, 324, 'rw9', 'high'): 141.287 <- final (tune 141.287; [('snap 250', 139.982), ('snap 500', 141.229), ('snap 750', 140.826), ('final', 141.287), ('floor N=1296 zero-shot', 135.995)]) | 76/96
+TRAIN (648, 432, 'rw7', 'high'): 800 updates lr 0.0025 from (648, 432, 'rw7', 'mid')
+    high step 250/800: loss -6.4578 (43s)
+    high step 500/800: loss -6.8866 (85s)
+    high step 750/800: loss -6.9421 (127s)
+BUCKET (648, 432, 'rw5', 'high'): 113.011 <- floor N=1296 zero-shot (tune 113.011; [('snap 250', 113.004), ('snap 500', 112.81), ('snap 750', 112.999), ('final', 113.009), ('floor N=1296 zero-shot', 113.011)]) | 77/96
+TRAIN (648, 432, 'rw9', 'high'): 800 updates lr 0.0025 from (648, 432, 'rw9', 'mid')
+    high step 250/800: loss -7.9558 (47s)
+    high step 500/800: loss -7.5075 (93s)
+    high step 750/800: loss -7.9652 (139s)
+BUCKET (648, 432, 'rw7', 'high'): 151.999 <- floor N=1296 zero-shot (tune 151.999; [('snap 250', 151.818), ('snap 500', 151.857), ('snap 750', 151.755), ('final', 151.755), ('floor N=1296 zero-shot', 151.999)]) | 78/96
+TRAIN (648, 486, 'rw7', 'high'): 800 updates lr 0.0025 from (648, 486, 'rw7', 'mid')
+    high step 250/800: loss -7.1132 (42s)
+    high step 500/800: loss -6.4826 (83s)
+    high step 750/800: loss -6.2562 (124s)
+BUCKET (648, 432, 'rw9', 'high'): 196.905 <- floor N=1296 zero-shot (tune 196.905; [('snap 250', 194.572), ('snap 500', 195.914), ('snap 750', 195.514), ('final', 195.297), ('floor N=1296 zero-shot', 196.905)]) | 79/96
+TRAIN (1944, 972, 'rw6', 'high'): 600 updates lr 0.002 from (1944, 972, 'rw6', 'mid')
+    high step 250/600: loss -7.1406 (50s)
+    high step 500/600: loss -6.5251 (99s)
+BUCKET (648, 486, 'rw7', 'high'): 142.097 <- final (tune 142.097; [('snap 250', 141.98), ('snap 500', 142.051), ('snap 750', 142.071), ('final', 142.097), ('floor N=1296 zero-shot', 141.785)]) | 80/96
+TRAIN (1944, 972, 'rw7', 'high'): 600 updates lr 0.002 from (1944, 972, 'rw7', 'mid')
+    high step 250/600: loss -8.4452 (55s)
+    high step 500/600: loss -7.9282 (109s)
+BUCKET (1944, 972, 'rw6', 'high'): 147.112 <- snap 250 (tune 147.112; [('snap 250', 147.112), ('snap 500', 147.084), ('final', 147.065), ('floor N=1296 zero-shot', 147.093)]) | 81/96
+TRAIN (1944, 972, 'rw8', 'high'): 600 updates lr 0.002 from (1944, 972, 'rw8', 'mid')
+    high step 250/600: loss -8.1193 (58s)
+    high step 500/600: loss -8.7600 (114s)
+BUCKET (1944, 972, 'rw7', 'high'): 171.416 <- final (tune 171.416; [('snap 250', 171.237), ('snap 500', 171.381), ('final', 171.416), ('floor N=1296 zero-shot', 171.151)]) | 82/96
+TRAIN (1944, 972, 'rw9', 'high'): 600 updates lr 0.002 from (1944, 972, 'rw9', 'mid')
+    high step 250/600: loss -8.3858 (64s)
+    high step 500/600: loss -8.5762 (124s)
+BUCKET (1944, 972, 'rw8', 'high'): 191.857 <- snap 250 (tune 191.857; [('snap 250', 191.857), ('snap 500', 191.543), ('final', 191.543), ('floor N=1296 zero-shot', 191.84)]) | 83/96
+TRAIN (1944, 1296, 'rw5', 'high'): 600 updates lr 0.002 from (1944, 1296, 'rw5', 'mid')
+    high step 250/600: loss -5.2832 (45s)
+    high step 500/600: loss -5.5359 (88s)
+BUCKET (1944, 972, 'rw9', 'high'): 214.380 <- snap 500 (tune 214.380; [('snap 250', 213.599), ('snap 500', 214.38), ('final', 214.233), ('floor N=1296 zero-shot', 214.341)]) | 84/96
+TRAIN (1944, 1296, 'rw7', 'high'): 600 updates lr 0.002 from (1944, 1296, 'rw7', 'mid')
+    high step 250/600: loss -7.9599 (51s)
+    high step 500/600: loss -7.2577 (99s)
+BUCKET (1944, 1296, 'rw5', 'high'): 112.873 <- floor N=1296 zero-shot (tune 112.873; [('snap 250', 112.784), ('snap 500', 112.833), ('final', 112.809), ('floor N=1296 zero-shot', 112.873)]) | 85/96
+TRAIN (1944, 1296, 'rw9', 'high'): 600 updates lr 0.002 from (1944, 1296, 'rw9', 'mid')
+    high step 250/600: loss -8.5548 (55s)
+    high step 500/600: loss -8.7345 (109s)
+BUCKET (1944, 1296, 'rw7', 'high'): 153.719 <- floor N=1296 zero-shot (tune 153.719; [('snap 250', 153.598), ('snap 500', 153.701), ('final', 153.658), ('floor N=1296 zero-shot', 153.719)]) | 86/96
+TRAIN (1944, 1458, 'rw7', 'high'): 600 updates lr 0.002 from (1944, 1458, 'rw7', 'mid')
+    high step 250/600: loss -7.0865 (47s)
+    high step 500/600: loss -6.6537 (94s)
+BUCKET (1944, 1296, 'rw9', 'high'): 197.179 <- floor N=1296 zero-shot (tune 197.179; [('snap 250', 197.125), ('snap 500', 196.76), ('final', 196.76), ('floor N=1296 zero-shot', 197.179)]) | 87/96
+TRAIN (3888, 1944, 'rw6', 'high'): 450 updates lr 0.0015 from (3888, 1944, 'rw6', 'mid')
+    high step 250/450: loss -7.4106 (61s)
+BUCKET (1944, 1458, 'rw7', 'high'): 142.814 <- floor N=1296 zero-shot (tune 142.814; [('snap 250', 142.811), ('snap 500', 142.637), ('final', 142.62), ('floor N=1296 zero-shot', 142.814)]) | 88/96
+TRAIN (3888, 1944, 'rw7', 'high'): 450 updates lr 0.0015 from (3888, 1944, 'rw7', 'mid')
+    high step 250/450: loss -8.2369 (68s)
+BUCKET (3888, 1944, 'rw6', 'high'): 147.605 <- snap 250 (tune 147.605; [('snap 250', 147.605), ('final', 147.598), ('floor N=1296 zero-shot', 147.543)]) | 89/96
+TRAIN (3888, 1944, 'rw8', 'high'): 450 updates lr 0.0015 from (3888, 1944, 'rw8', 'mid')
+    high step 250/450: loss -9.0946 (74s)
+BUCKET (3888, 1944, 'rw7', 'high'): 171.161 <- final (tune 171.161; [('snap 250', 171.116), ('final', 171.161), ('floor N=1296 zero-shot', 171.02)]) | 90/96
+TRAIN (3888, 1944, 'rw9', 'high'): 450 updates lr 0.0015 from (3888, 1944, 'rw9', 'mid')
+    high step 250/450: loss -9.1035 (79s)
+BUCKET (3888, 1944, 'rw8', 'high'): 193.988 <- snap 250 (tune 193.988; [('snap 250', 193.988), ('final', 193.881), ('floor N=1296 zero-shot', 193.489)]) | 91/96
+TRAIN (3888, 2592, 'rw5', 'high'): 450 updates lr 0.0015 from (3888, 2592, 'rw5', 'mid')
+    high step 250/450: loss -5.2112 (52s)
+TRAIN (3888, 2592, 'rw7', 'high'): 450 updates lr 0.0015 from (3888, 2592, 'rw7', 'mid')
+    high step 250/450: loss -6.9879 (61s)
+BUCKET (3888, 1944, 'rw9', 'high'): 213.675 <- floor N=1296 zero-shot (tune 213.675; [('snap 250', 213.334), ('final', 213.382), ('floor N=1296 zero-shot', 213.675)]) | 92/96
+BUCKET (3888, 2592, 'rw5', 'high'): 113.209 <- final (tune 113.209; [('snap 250', 113.171), ('final', 113.209), ('floor N=1296 zero-shot', 113.163)]) | 93/96
+TRAIN (3888, 2592, 'rw9', 'high'): 450 updates lr 0.0015 from (3888, 2592, 'rw9', 'mid')
+    high step 250/450: loss -9.6176 (67s)
+BUCKET (3888, 2592, 'rw7', 'high'): 154.327 <- final (tune 154.327; [('snap 250', 154.17), ('final', 154.327), ('floor N=1296 zero-shot', 154.244)]) | 94/96
+TRAIN (3888, 2916, 'rw7', 'high'): 450 updates lr 0.0015 from (3888, 2916, 'rw7', 'mid')
+    high step 250/450: loss -8.1832 (59s)
+BUCKET (3888, 2592, 'rw9', 'high'): 197.700 <- final (tune 197.700; [('snap 250', 197.681), ('final', 197.7), ('floor N=1296 zero-shot', 197.362)]) | 95/96
+BUCKET (3888, 2916, 'rw7', 'high'): 141.623 <- floor N=1296 zero-shot (tune 141.623; [('snap 250', 141.214), ('final', 141.462), ('floor N=1296 zero-shot', 141.623)]) | 96/96
+EXPORT main_v13.rs 292,292 bytes, -Dwarnings passed | 96/96 buckets | 247.4 min

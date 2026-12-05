@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task14.py", line 304, in <module>
+    print(f"DONE {index+1}/64 {key} {'PASS' if row['passing'] else 'BELOW-V10'} "
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task14.py", line 296, in train
+    config = dict(N=n, K=k, R=k/n, band=band, snr_band=half)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: v11 strict frozen-v10 floor missed in 6 buckets; active bank unchanged: [(1296, 864, 'rw9', 'low'), (1944, 1296, 'rw9', 'low'), (1944, 1458, 'rw7', 'low'), (3888, 2592, 'rw7', 'low'), (3888, 2916, 'rw7', 'low'), (3888, 2916, 'rw7', 'high')]

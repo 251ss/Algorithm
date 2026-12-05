@@ -1,0 +1,193 @@
+Task 13 v10 | NVIDIA GeForce RTX 5080
+START 1 (648, 324, 'rw6', 'low')
+TRAINED (648, 324, 'rw6', 'low') updates=120 loss=-4.16933 elapsed=21.21s
+DONE 1/64 (648, 324, 'rw6', 'low') v10 99.20644->100.12236 bucket=21.8s total=22.0s
+START 2 (648, 324, 'rw6', 'high')
+TRAINED (648, 324, 'rw6', 'high') updates=120 loss=-5.41234 elapsed=20.07s
+DONE 2/64 (648, 324, 'rw6', 'high') v10 156.31886->159.25328 bucket=21.0s total=43.0s
+START 3 (648, 324, 'rw7', 'low')
+TRAINED (648, 324, 'rw7', 'low') updates=120 loss=-3.33854 elapsed=24.13s
+DONE 3/64 (648, 324, 'rw7', 'low') v10 88.79641->90.17013 bucket=24.8s total=67.8s
+START 4 (648, 324, 'rw7', 'high')
+TRAINED (648, 324, 'rw7', 'high') updates=120 loss=-5.42193 elapsed=24.27s
+DONE 4/64 (648, 324, 'rw7', 'high') v10 167.03851->173.61456 bucket=25.2s total=93.1s
+START 5 (648, 324, 'rw8', 'low')
+TRAINED (648, 324, 'rw8', 'low') updates=120 loss=-2.62600 elapsed=28.86s
+DONE 5/64 (648, 324, 'rw8', 'low') v10 76.13833->76.54531 bucket=29.6s total=122.7s
+START 6 (648, 324, 'rw8', 'high')
+TRAINED (648, 324, 'rw8', 'high') updates=120 loss=-8.41235 elapsed=28.70s
+DONE 6/64 (648, 324, 'rw8', 'high') v10 164.03129->171.40919 bucket=29.7s total=152.4s
+START 7 (648, 324, 'rw9', 'low')
+TRAINED (648, 324, 'rw9', 'low') updates=120 loss=-2.35063 elapsed=32.97s
+DONE 7/64 (648, 324, 'rw9', 'low') v10 65.30458->65.67522 bucket=33.8s total=186.2s
+START 8 (648, 324, 'rw9', 'high')
+TRAINED (648, 324, 'rw9', 'high') updates=120 loss=-3.97891 elapsed=33.69s
+DONE 8/64 (648, 324, 'rw9', 'high') v10 125.14130->129.96446 bucket=34.9s total=221.2s
+START 9 (648, 432, 'rw5', 'low')
+TRAINED (648, 432, 'rw5', 'low') updates=120 loss=-3.74069 elapsed=16.98s
+DONE 9/64 (648, 432, 'rw5', 'low') v9 99.22677->99.22677 bucket=17.5s total=238.7s
+START 10 (648, 432, 'rw5', 'high')
+TRAINED (648, 432, 'rw5', 'high') updates=120 loss=-4.56314 elapsed=16.91s
+DONE 10/64 (648, 432, 'rw5', 'high') v10 125.63841->126.35711 bucket=17.7s total=256.4s
+START 11 (648, 432, 'rw7', 'low')
+TRAINED (648, 432, 'rw7', 'low') updates=120 loss=-4.27509 elapsed=23.81s
+DONE 11/64 (648, 432, 'rw7', 'low') v10 110.25582->111.14669 bucket=24.4s total=280.8s
+START 12 (648, 432, 'rw7', 'high')
+TRAINED (648, 432, 'rw7', 'high') updates=120 loss=-6.13834 elapsed=23.72s
+DONE 12/64 (648, 432, 'rw7', 'high') v10 168.20638->168.69781 bucket=24.6s total=305.5s
+START 13 (648, 432, 'rw9', 'low')
+TRAINED (648, 432, 'rw9', 'low') updates=120 loss=-4.74781 elapsed=32.64s
+DONE 13/64 (648, 432, 'rw9', 'low') v9 126.57702->126.57702 bucket=33.3s total=338.8s
+START 14 (648, 432, 'rw9', 'high')
+TRAINED (648, 432, 'rw9', 'high') updates=120 loss=-6.26887 elapsed=32.48s
+DONE 14/64 (648, 432, 'rw9', 'high') v10 209.89898->212.97171 bucket=33.5s total=372.4s
+START 15 (648, 486, 'rw7', 'low')
+TRAINED (648, 486, 'rw7', 'low') updates=120 loss=-4.44599 elapsed=24.90s
+DONE 15/64 (648, 486, 'rw7', 'low') v10 114.77154->114.79474 bucket=25.4s total=397.9s
+START 16 (648, 486, 'rw7', 'high')
+TRAINED (648, 486, 'rw7', 'high') updates=120 loss=-5.76434 elapsed=24.86s
+DONE 16/64 (648, 486, 'rw7', 'high') v10 158.21434->158.27811 bucket=25.7s total=423.6s
+START 17 (1296, 648, 'rw6', 'low')
+TRAINED (1296, 648, 'rw6', 'low') updates=100 loss=-3.34908 elapsed=17.98s
+DONE 17/64 (1296, 648, 'rw6', 'low') v10 104.16271->104.86655 bucket=19.2s total=442.9s
+START 18 (1296, 648, 'rw6', 'high')
+TRAINED (1296, 648, 'rw6', 'high') updates=100 loss=-5.71037 elapsed=18.67s
+DONE 18/64 (1296, 648, 'rw6', 'high') v10 159.29003->162.06729 bucket=20.5s total=463.4s
+START 19 (1296, 648, 'rw7', 'low')
+TRAINED (1296, 648, 'rw7', 'low') updates=100 loss=-4.55443 elapsed=22.17s
+DONE 19/64 (1296, 648, 'rw7', 'low') v10 98.33926->100.86438 bucket=23.5s total=487.0s
+START 20 (1296, 648, 'rw7', 'high')
+TRAINED (1296, 648, 'rw7', 'high') updates=100 loss=-5.79243 elapsed=22.41s
+DONE 20/64 (1296, 648, 'rw7', 'high') v10 189.10556->194.99892 bucket=24.5s total=511.6s
+START 21 (1296, 648, 'rw8', 'low')
+TRAINED (1296, 648, 'rw8', 'low') updates=100 loss=-2.53709 elapsed=25.88s
+DONE 21/64 (1296, 648, 'rw8', 'low') v10 79.25213->80.69943 bucket=27.3s total=539.0s
+START 22 (1296, 648, 'rw8', 'high')
+TRAINED (1296, 648, 'rw8', 'high') updates=100 loss=-5.22053 elapsed=26.16s
+DONE 22/64 (1296, 648, 'rw8', 'high') v10 197.61169->201.23239 bucket=28.4s total=567.5s
+START 23 (1296, 648, 'rw9', 'low')
+TRAINED (1296, 648, 'rw9', 'low') updates=100 loss=-2.46258 elapsed=30.25s
+DONE 23/64 (1296, 648, 'rw9', 'low') v10 65.64651->66.68986 bucket=31.9s total=599.6s
+START 24 (1296, 648, 'rw9', 'high')
+TRAINED (1296, 648, 'rw9', 'high') updates=100 loss=-6.18457 elapsed=29.77s
+DONE 24/64 (1296, 648, 'rw9', 'high') v10 164.71326->175.08995 bucket=32.3s total=632.0s
+START 25 (1296, 864, 'rw5', 'low')
+TRAINED (1296, 864, 'rw5', 'low') updates=100 loss=-3.79888 elapsed=15.46s
+DONE 25/64 (1296, 864, 'rw5', 'low') v9 99.29697->99.29697 bucket=16.5s total=648.6s
+START 26 (1296, 864, 'rw5', 'high')
+TRAINED (1296, 864, 'rw5', 'high') updates=100 loss=-4.63899 elapsed=15.50s
+DONE 26/64 (1296, 864, 'rw5', 'high') v9 127.78001->127.78001 bucket=17.0s total=665.7s
+START 27 (1296, 864, 'rw7', 'low')
+TRAINED (1296, 864, 'rw7', 'low') updates=100 loss=-4.36485 elapsed=21.31s
+DONE 27/64 (1296, 864, 'rw7', 'low') v10 114.30795->114.38872 bucket=22.5s total=688.3s
+START 28 (1296, 864, 'rw7', 'high')
+TRAINED (1296, 864, 'rw7', 'high') updates=100 loss=-5.75767 elapsed=22.17s
+DONE 28/64 (1296, 864, 'rw7', 'high') v10 164.47807->166.68713 bucket=23.9s total=712.3s
+START 29 (1296, 864, 'rw9', 'low')
+TRAINED (1296, 864, 'rw9', 'low') updates=100 loss=-5.24574 elapsed=28.97s
+DONE 29/64 (1296, 864, 'rw9', 'low') v10 132.45592->133.66538 bucket=30.3s total=742.8s
+START 30 (1296, 864, 'rw9', 'high')
+TRAINED (1296, 864, 'rw9', 'high') updates=100 loss=-9.66140 elapsed=29.17s
+DONE 30/64 (1296, 864, 'rw9', 'high') v10 215.33391->218.09528 bucket=31.3s total=774.2s
+START 31 (1296, 972, 'rw7', 'low')
+TRAINED (1296, 972, 'rw7', 'low') updates=100 loss=-4.63171 elapsed=22.69s
+DONE 31/64 (1296, 972, 'rw7', 'low') v10 115.07780->115.15067 bucket=23.8s total=798.1s
+START 32 (1296, 972, 'rw7', 'high')
+TRAINED (1296, 972, 'rw7', 'high') updates=100 loss=-5.75747 elapsed=22.89s
+DONE 32/64 (1296, 972, 'rw7', 'high') v10 157.07059->157.13444 bucket=24.6s total=822.9s
+START 33 (1944, 972, 'rw6', 'low')
+TRAINED (1944, 972, 'rw6', 'low') updates=90 loss=-3.77940 elapsed=16.94s
+DONE 33/64 (1944, 972, 'rw6', 'low') v10 108.18744->108.38299 bucket=18.8s total=841.9s
+START 34 (1944, 972, 'rw6', 'high')
+TRAINED (1944, 972, 'rw6', 'high') updates=90 loss=-5.93280 elapsed=17.58s
+DONE 34/64 (1944, 972, 'rw6', 'high') v10 162.82379->164.21009 bucket=20.5s total=862.5s
+START 35 (1944, 972, 'rw7', 'low')
+TRAINED (1944, 972, 'rw7', 'low') updates=90 loss=-4.08865 elapsed=20.66s
+DONE 35/64 (1944, 972, 'rw7', 'low') v10 104.04064->106.79741 bucket=22.8s total=885.5s
+START 36 (1944, 972, 'rw7', 'high')
+TRAINED (1944, 972, 'rw7', 'high') updates=90 loss=-6.69812 elapsed=21.23s
+DONE 36/64 (1944, 972, 'rw7', 'high') v10 186.68696->191.29191 bucket=24.6s total=910.3s
+START 37 (1944, 972, 'rw8', 'low')
+TRAINED (1944, 972, 'rw8', 'low') updates=90 loss=-2.98465 elapsed=24.34s
+DONE 37/64 (1944, 972, 'rw8', 'low') v10 80.18408->81.82823 bucket=26.7s total=937.2s
+START 38 (1944, 972, 'rw8', 'high')
+TRAINED (1944, 972, 'rw8', 'high') updates=90 loss=-9.63618 elapsed=24.88s
+DONE 38/64 (1944, 972, 'rw8', 'high') v10 203.03077->204.82337 bucket=28.5s total=965.9s
+START 39 (1944, 972, 'rw9', 'low')
+TRAINED (1944, 972, 'rw9', 'low') updates=90 loss=-3.05213 elapsed=27.69s
+DONE 39/64 (1944, 972, 'rw9', 'low') v10 65.92395->66.17188 bucket=30.3s total=996.3s
+START 40 (1944, 972, 'rw9', 'high')
+TRAINED (1944, 972, 'rw9', 'high') updates=90 loss=-8.10891 elapsed=28.17s
+DONE 40/64 (1944, 972, 'rw9', 'high') v10 172.66749->182.45222 bucket=32.1s total=1028.6s
+START 41 (1944, 1296, 'rw5', 'low')
+TRAINED (1944, 1296, 'rw5', 'low') updates=90 loss=-3.93194 elapsed=14.41s
+DONE 41/64 (1944, 1296, 'rw5', 'low') v9 98.70745->98.70745 bucket=16.0s total=1044.7s
+START 42 (1944, 1296, 'rw5', 'high')
+TRAINED (1944, 1296, 'rw5', 'high') updates=90 loss=-4.62775 elapsed=14.89s
+DONE 42/64 (1944, 1296, 'rw5', 'high') v9 127.81736->127.81736 bucket=17.2s total=1062.1s
+START 43 (1944, 1296, 'rw7', 'low')
+TRAINED (1944, 1296, 'rw7', 'low') updates=90 loss=-4.40280 elapsed=20.13s
+DONE 43/64 (1944, 1296, 'rw7', 'low') v9 114.17319->114.17319 bucket=21.9s total=1084.2s
+START 44 (1944, 1296, 'rw7', 'high')
+TRAINED (1944, 1296, 'rw7', 'high') updates=90 loss=-6.78572 elapsed=20.37s
+DONE 44/64 (1944, 1296, 'rw7', 'high') v10 169.81559->170.50769 bucket=23.1s total=1107.5s
+START 45 (1944, 1296, 'rw9', 'low')
+TRAINED (1944, 1296, 'rw9', 'low') updates=90 loss=-4.95132 elapsed=27.75s
+DONE 45/64 (1944, 1296, 'rw9', 'low') v10 137.47668->137.97390 bucket=29.9s total=1137.6s
+START 46 (1944, 1296, 'rw9', 'high')
+TRAINED (1944, 1296, 'rw9', 'high') updates=90 loss=-9.67130 elapsed=28.25s
+DONE 46/64 (1944, 1296, 'rw9', 'high') v10 218.59988->222.73875 bucket=31.5s total=1169.2s
+START 47 (1944, 1458, 'rw7', 'low')
+TRAINED (1944, 1458, 'rw7', 'low') updates=90 loss=-4.36137 elapsed=21.39s
+DONE 47/64 (1944, 1458, 'rw7', 'low') v9 115.04129->115.04129 bucket=23.0s total=1192.5s
+START 48 (1944, 1458, 'rw7', 'high')
+TRAINED (1944, 1458, 'rw7', 'high') updates=90 loss=-5.29866 elapsed=21.99s
+DONE 48/64 (1944, 1458, 'rw7', 'high') v10 157.18144->157.43138 bucket=24.5s total=1217.2s
+START 49 (3888, 1944, 'rw6', 'low')
+TRAINED (3888, 1944, 'rw6', 'low') updates=72 loss=-3.94611 elapsed=16.35s
+DONE 49/64 (3888, 1944, 'rw6', 'low') v10 109.07272->109.68351 bucket=20.4s total=1237.8s
+START 50 (3888, 1944, 'rw6', 'high')
+TRAINED (3888, 1944, 'rw6', 'high') updates=72 loss=-5.76399 elapsed=17.27s
+DONE 50/64 (3888, 1944, 'rw6', 'high') v10 163.03272->164.14959 bucket=23.3s total=1261.3s
+START 51 (3888, 1944, 'rw7', 'low')
+TRAINED (3888, 1944, 'rw7', 'low') updates=72 loss=-4.16982 elapsed=19.48s
+DONE 51/64 (3888, 1944, 'rw7', 'low') v10 111.40582->111.96851 bucket=24.0s total=1285.6s
+START 52 (3888, 1944, 'rw7', 'high')
+TRAINED (3888, 1944, 'rw7', 'high') updates=72 loss=-6.75159 elapsed=21.03s
+DONE 52/64 (3888, 1944, 'rw7', 'high') v10 191.59797->194.42691 bucket=27.9s total=1313.8s
+START 53 (3888, 1944, 'rw8', 'low')
+TRAINED (3888, 1944, 'rw8', 'low') updates=72 loss=-3.64814 elapsed=22.85s
+DONE 53/64 (3888, 1944, 'rw8', 'low') v10 87.87427->91.78579 bucket=28.0s total=1342.1s
+START 54 (3888, 1944, 'rw8', 'high')
+TRAINED (3888, 1944, 'rw8', 'high') updates=72 loss=-7.36821 elapsed=24.28s
+DONE 54/64 (3888, 1944, 'rw8', 'high') v9 212.96802->212.96802 bucket=32.2s total=1374.5s
+START 55 (3888, 1944, 'rw9', 'low')
+TRAINED (3888, 1944, 'rw9', 'low') updates=72 loss=-2.41918 elapsed=26.70s
+DONE 55/64 (3888, 1944, 'rw9', 'low') v10 66.16525->66.70963 bucket=32.5s total=1407.3s
+START 56 (3888, 1944, 'rw9', 'high')
+TRAINED (3888, 1944, 'rw9', 'high') updates=72 loss=-8.57236 elapsed=29.14s
+DONE 56/64 (3888, 1944, 'rw9', 'high') v10 206.27394->215.41029 bucket=37.8s total=1445.4s
+START 57 (3888, 2592, 'rw5', 'low')
+TRAINED (3888, 2592, 'rw5', 'low') updates=72 loss=-3.75542 elapsed=14.09s
+DONE 57/64 (3888, 2592, 'rw5', 'low') v9 98.99115->98.99115 bucket=17.3s total=1462.9s
+START 58 (3888, 2592, 'rw5', 'high')
+TRAINED (3888, 2592, 'rw5', 'high') updates=72 loss=-4.73851 elapsed=14.81s
+DONE 58/64 (3888, 2592, 'rw5', 'high') v9 127.07668->127.07668 bucket=19.6s total=1482.8s
+START 59 (3888, 2592, 'rw7', 'low')
+TRAINED (3888, 2592, 'rw7', 'low') updates=72 loss=-4.12615 elapsed=19.32s
+DONE 59/64 (3888, 2592, 'rw7', 'low') v9 115.17288->115.17288 bucket=23.1s total=1506.2s
+START 60 (3888, 2592, 'rw7', 'high')
+TRAINED (3888, 2592, 'rw7', 'high') updates=72 loss=-5.88020 elapsed=20.44s
+DONE 60/64 (3888, 2592, 'rw7', 'high') v9 170.74072->170.74072 bucket=26.0s total=1532.5s
+START 61 (3888, 2592, 'rw9', 'low')
+TRAINED (3888, 2592, 'rw9', 'low') updates=72 loss=-5.51061 elapsed=24.71s
+DONE 61/64 (3888, 2592, 'rw9', 'low') v10 144.60078->144.98157 bucket=29.2s total=1562.0s
+START 62 (3888, 2592, 'rw9', 'high')
+TRAINED (3888, 2592, 'rw9', 'high') updates=72 loss=-7.95972 elapsed=27.18s
+DONE 62/64 (3888, 2592, 'rw9', 'high') v10 226.15063->227.04992 bucket=34.1s total=1596.4s
+START 63 (3888, 2916, 'rw7', 'low')
+TRAINED (3888, 2916, 'rw7', 'low') updates=72 loss=-4.51303 elapsed=19.89s
+DONE 63/64 (3888, 2916, 'rw7', 'low') v9 115.05832->115.05832 bucket=23.4s total=1620.1s
+START 64 (3888, 2916, 'rw7', 'high')
+TRAINED (3888, 2916, 'rw7', 'high') updates=72 loss=-5.72369 elapsed=20.66s
+DONE 64/64 (3888, 2916, 'rw7', 'high') v10 157.64393->158.03784 bucket=25.9s total=1646.3s

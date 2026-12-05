@@ -1,0 +1,63 @@
+Task 14 v11 | NVIDIA GeForce RTX 5080
+START 1 (648, 324, 'rw6', 'low')
+TRAINED (648, 324, 'rw6', 'low') v10 blocks=5 updates=260 elapsed=48.17s
+DONE 1/64 (648, 324, 'rw6', 'low') PASS 98.90252->99.75994 bucket=50.2s total=50.5s
+START 2 (648, 324, 'rw6', 'high')
+TRAINED (648, 324, 'rw6', 'high') same-low blocks=5 updates=260 elapsed=46.67s
+DONE 2/64 (648, 324, 'rw6', 'high') PASS 156.40391->157.20684 bucket=49.6s total=100.1s
+START 3 (648, 324, 'rw7', 'low')
+TRAINED (648, 324, 'rw7', 'low') v10 blocks=6 updates=260 elapsed=56.91s
+DONE 3/64 (648, 324, 'rw7', 'low') PASS 90.51499->92.05074 bucket=59.1s total=159.3s
+START 4 (648, 324, 'rw7', 'high')
+TRAINED (648, 324, 'rw7', 'high') same-low blocks=6 updates=260 elapsed=56.55s
+DONE 4/64 (648, 324, 'rw7', 'high') PASS 180.24760->185.92191 bucket=59.9s total=219.2s
+START 5 (648, 324, 'rw8', 'low')
+TRAINED (648, 324, 'rw8', 'low') v10 blocks=7 updates=260 elapsed=66.44s
+DONE 5/64 (648, 324, 'rw8', 'low') PASS 77.30104->78.17589 bucket=68.9s total=288.1s
+START 6 (648, 324, 'rw8', 'high')
+TRAINED (648, 324, 'rw8', 'high') same-low blocks=7 updates=260 elapsed=64.95s
+DONE 6/64 (648, 324, 'rw8', 'high') PASS 166.15853->172.96144 bucket=68.5s total=356.6s
+START 7 (648, 324, 'rw9', 'low')
+TRAINED (648, 324, 'rw9', 'low') v10 blocks=8 updates=260 elapsed=76.46s
+DONE 7/64 (648, 324, 'rw9', 'low') PASS 66.23352->66.71697 bucket=79.2s total=435.9s
+START 8 (648, 324, 'rw9', 'high')
+TRAINED (648, 324, 'rw9', 'high') v10 blocks=8 updates=260 elapsed=76.02s
+DONE 8/64 (648, 324, 'rw9', 'high') PASS 136.98099->142.63726 bucket=80.2s total=516.1s
+START 9 (648, 432, 'rw5', 'low')
+TRAINED (648, 432, 'rw5', 'low') v10-jacobi blocks=0 updates=260 elapsed=6.78s
+TRAINED (648, 432, 'rw5', 'low') v10-colored blocks=4 updates=260 elapsed=37.53s
+DONE 9/64 (648, 432, 'rw5', 'low') PASS 98.92495->99.03045 bucket=46.6s total=562.8s
+START 10 (648, 432, 'rw5', 'high')
+TRAINED (648, 432, 'rw5', 'high') v10 blocks=4 updates=260 elapsed=37.86s
+DONE 10/64 (648, 432, 'rw5', 'high') PASS 128.20758->128.69330 bucket=40.4s total=603.3s
+START 11 (648, 432, 'rw7', 'low')
+TRAINED (648, 432, 'rw7', 'low') v10 blocks=6 updates=260 elapsed=56.12s
+DONE 11/64 (648, 432, 'rw7', 'low') PASS 113.59310->114.22621 bucket=58.1s total=661.5s
+START 12 (648, 432, 'rw7', 'high')
+TRAINED (648, 432, 'rw7', 'high') v10 blocks=6 updates=260 elapsed=56.54s
+DONE 12/64 (648, 432, 'rw7', 'high') PASS 164.86081->166.85796 bucket=59.4s total=721.0s
+START 13 (648, 432, 'rw9', 'low')
+TRAINED (648, 432, 'rw9', 'low') v10 blocks=8 updates=260 elapsed=74.96s
+DONE 13/64 (648, 432, 'rw9', 'low') PASS 126.57282->128.29665 bucket=78.4s total=799.5s
+START 14 (648, 432, 'rw9', 'high')
+TRAINED (648, 432, 'rw9', 'high') same-low blocks=8 updates=260 elapsed=76.73s
+DONE 14/64 (648, 432, 'rw9', 'high') PASS 218.48466->222.85533 bucket=80.1s total=879.8s
+START 15 (648, 486, 'rw7', 'low')
+TRAINED (648, 486, 'rw7', 'low') v10 blocks=6 updates=260 elapsed=55.71s
+DONE 15/64 (648, 486, 'rw7', 'low') PASS 115.46664->115.83680 bucket=57.5s total=937.4s
+START 16 (648, 486, 'rw7', 'high')
+TRAINED (648, 486, 'rw7', 'high') same-low blocks=6 updates=260 elapsed=55.12s
+DONE 16/64 (648, 486, 'rw7', 'high') PASS 158.00730->158.75609 bucket=57.8s total=995.4s
+START 17 (1296, 648, 'rw6', 'low')
+TRAINED (1296, 648, 'rw6', 'low') v10 blocks=5 updates=220 elapsed=41.75s
+DONE 17/64 (1296, 648, 'rw6', 'low') PASS 105.93966->106.24311 bucket=46.0s total=1041.5s
+START 18 (1296, 648, 'rw6', 'high')
+TRAINED (1296, 648, 'rw6', 'high') same-low blocks=5 updates=220 elapsed=42.26s
+DONE 18/64 (1296, 648, 'rw6', 'high') PASS 162.36789->163.34742 bucket=48.5s total=1090.1s
+START 19 (1296, 648, 'rw7', 'low')
+TRAINED (1296, 648, 'rw7', 'low') v10 blocks=6 updates=220 elapsed=50.29s
+DONE 19/64 (1296, 648, 'rw7', 'low') PASS 101.76837->104.31488 bucket=55.0s total=1145.3s
+START 20 (1296, 648, 'rw7', 'high')
+TRAINED (1296, 648, 'rw7', 'high') previous-length blocks=6 updates=220 elapsed=50.45s
+DONE 20/64 (1296, 648, 'rw7', 'high') PASS 184.41498->186.18809 bucket=57.4s total=1202.9s
+START 21 (1296, 648, 'rw8', 'low')

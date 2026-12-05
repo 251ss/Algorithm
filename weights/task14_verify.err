@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\verify_task14.py", line 366, in <module>
+    main(engineering=engineering)
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\verify_task14.py", line 307, in main
+    raise RuntimeError('v11 missed the same-panel frozen-v10 floor; no public read or activation')
+RuntimeError: v11 missed the same-panel frozen-v10 floor; no public read or activation

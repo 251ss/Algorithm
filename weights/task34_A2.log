@@ -1,0 +1,26 @@
+TRAIN Apex_1D_Cold W3 captured 11.7s resume 0
+STEP Apex_1D_Cold W3 51 loss=-4.431299
+STEP Apex_1D_Cold W3 101 loss=-4.168868
+STEP Apex_1D_Cold W3 151 loss=-3.087036
+STEP Apex_1D_Cold W3 201 loss=-4.011534
+STEP Apex_1D_Cold W3 251 loss=-4.633778
+STEP Apex_1D_Cold W3 301 loss=-4.704548
+STEP Apex_1D_Cold W3 351 loss=-5.164985
+STEP Apex_1D_Cold W3 401 loss=-4.263205
+STEP Apex_1D_Cold W3 451 loss=-3.784637
+STEP Apex_1D_Cold W3 501 loss=-5.738256
+STEP Apex_1D_Cold W3 551 loss=-5.858200
+FIT Apex_1D_Cold W3 600 loss=-3.390514 679.6s
+STEP Apex_1D_Cold W3 601 loss=-4.432565
+STEP Apex_1D_Cold W3 651 loss=-5.164202
+STEP Apex_1D_Cold W3 701 loss=-4.864915
+STEP Apex_1D_Cold W3 751 loss=-4.272058
+STEP Apex_1D_Cold W3 801 loss=-4.716528
+STEP Apex_1D_Cold W3 851 loss=-4.062014
+STEP Apex_1D_Cold W3 901 loss=-4.218362
+STEP Apex_1D_Cold W3 951 loss=-3.536049
+STEP Apex_1D_Cold W3 1001 loss=-5.847614
+STEP Apex_1D_Cold W3 1051 loss=-6.411069
+FIT Apex_1D_Cold W3 1100 loss=-4.071842 1236.2s
+STEP Apex_1D_Cold W3 1101 loss=-3.318546
+STEP Apex_1D_Cold W3 1151 loss=-4.855900

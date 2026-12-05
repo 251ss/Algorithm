@@ -1,0 +1,84 @@
+Task 24 phase 1 | NVIDIA GeForce RTX 5080
+TRAIN (1296, 648, 'rw8', 'low'): 1600 updates lr 0.005 from cold start
+    low step 250/1600: loss -3.9321 (60s)
+    low step 500/1600: loss -3.0574 (118s)
+    low step 750/1600: loss -3.1540 (177s)
+    low step 1000/1600: loss -3.6610 (236s)
+    low step 1250/1600: loss -2.9288 (295s)
+    low step 1500/1600: loss -3.7757 (354s)
+TRAIN (1296, 648, 'rw9', 'low'): 1600 updates lr 0.005 from cold start
+    low step 250/1600: loss -2.2727 (64s)
+    low step 500/1600: loss -2.5893 (127s)
+    low step 750/1600: loss -2.4170 (189s)
+    low step 1000/1600: loss -3.8214 (252s)
+    low step 1250/1600: loss -2.4662 (315s)
+    low step 1500/1600: loss -2.4991 (377s)
+BUCKET (1296, 648, 'rw8', 'low'): 63.622 <- snap 1250 (tune 63.622; [('snap 250', 59.575), ('snap 500', 60.57), ('snap 750', 61.094), ('snap 1000', 62.606), ('snap 1250', 63.622), ('snap 1500', 63.44), ('final', 63.297)]) | 2/96
+TRAIN (1296, 972, 'rw7', 'low'): 1600 updates lr 0.005 from cold start
+    low step 250/1600: loss -4.7083 (51s)
+    low step 500/1600: loss -4.3154 (100s)
+    low step 750/1600: loss -3.9933 (148s)
+    low step 1000/1600: loss -4.1348 (197s)
+    low step 1250/1600: loss -4.3874 (245s)
+    low step 1500/1600: loss -4.3432 (294s)
+BUCKET (1296, 648, 'rw9', 'low'): 50.555 <- snap 1500 (tune 50.555; [('snap 250', 49.489), ('snap 500', 50.053), ('snap 750', 50.161), ('snap 1000', 50.441), ('snap 1250', 50.275), ('snap 1500', 50.555), ('final', 50.534)]) | 3/96
+TRAIN (1296, 648, 'rw7', 'mid'): 1400 updates lr 0.004 from (1296, 648, 'rw7', 'low')
+    mid step 250/1400: loss -6.3073 (58s)
+    mid step 500/1400: loss -7.5226 (114s)
+    mid step 750/1400: loss -7.5591 (168s)
+    mid step 1000/1400: loss -7.0659 (221s)
+    mid step 1250/1400: loss -7.1873 (273s)
+BUCKET (1296, 972, 'rw7', 'low'): 91.618 <- snap 1000 (tune 91.618; [('snap 250', 91.106), ('snap 500', 91.431), ('snap 750', 91.426), ('snap 1000', 91.618), ('snap 1250', 91.539), ('snap 1500', 91.602), ('final', 91.604)]) | 4/96
+TRAIN (1296, 648, 'rw8', 'mid'): 1400 updates lr 0.004 from (1296, 648, 'rw8', 'low')
+    mid step 250/1400: loss -6.1386 (56s)
+    mid step 500/1400: loss -8.3170 (111s)
+    mid step 750/1400: loss -7.6836 (167s)
+    mid step 1000/1400: loss -8.0127 (222s)
+    mid step 1250/1400: loss -7.6067 (276s)
+BUCKET (1296, 648, 'rw7', 'mid'): 143.951 <- snap 1000 (tune 143.951; [('snap 250', 140.338), ('snap 500', 142.479), ('snap 750', 142.984), ('snap 1000', 143.951), ('snap 1250', 143.364), ('final', 143.562)]) | 5/96
+TRAIN (1296, 648, 'rw9', 'mid'): 1400 updates lr 0.004 from (1296, 648, 'rw9', 'low')
+    mid step 250/1400: loss -6.1254 (59s)
+    mid step 500/1400: loss -7.1051 (117s)
+    mid step 750/1400: loss -5.5288 (174s)
+    mid step 1000/1400: loss -6.9786 (232s)
+    mid step 1250/1400: loss -6.8476 (291s)
+BUCKET (1296, 648, 'rw8', 'mid'): 131.216 <- final (tune 131.216; [('snap 250', 118.869), ('snap 500', 107.18), ('snap 750', 125.349), ('snap 1000', 130.992), ('snap 1250', 130.537), ('final', 131.216)]) | 6/96
+TRAIN (1296, 972, 'rw7', 'mid'): 1400 updates lr 0.004 from (1296, 972, 'rw7', 'low')
+    mid step 250/1400: loss -5.5556 (48s)
+    mid step 500/1400: loss -6.1218 (95s)
+    mid step 750/1400: loss -5.6789 (143s)
+    mid step 1000/1400: loss -5.7038 (189s)
+    mid step 1250/1400: loss -5.0276 (236s)
+BUCKET (1296, 648, 'rw9', 'mid'): 96.245 <- snap 1250 (tune 96.245; [('snap 250', 92.915), ('snap 500', 95.479), ('snap 750', 95.988), ('snap 1000', 95.554), ('snap 1250', 96.245), ('final', 96.121)]) | 7/96
+TRAIN (1296, 648, 'rw7', 'high'): 1000 updates lr 0.003 from (1296, 648, 'rw7', 'mid')
+    high step 250/1000: loss -8.3686 (54s)
+    high step 500/1000: loss -7.7848 (107s)
+    high step 750/1000: loss -7.7627 (160s)
+    high step 1000/1000: loss -8.0126 (213s)
+BUCKET (1296, 972, 'rw7', 'mid'): 115.145 <- snap 500 (tune 115.145; [('snap 250', 114.727), ('snap 500', 115.145), ('snap 750', 114.905), ('snap 1000', 114.966), ('snap 1250', 115.016), ('final', 114.998)]) | 8/96
+TRAIN (1296, 648, 'rw8', 'high'): 1000 updates lr 0.003 from (1296, 648, 'rw8', 'mid')
+    high step 250/1000: loss -8.3262 (57s)
+    high step 500/1000: loss -8.3672 (113s)
+    high step 750/1000: loss -7.9750 (168s)
+    high step 1000/1000: loss -7.7687 (223s)
+BUCKET (1296, 648, 'rw7', 'high'): 169.499 <- snap 1000 (tune 169.499; [('snap 250', 169.24), ('snap 500', 169.375), ('snap 750', 169.469), ('snap 1000', 169.499), ('final', 169.499)]) | 9/96
+TRAIN (1296, 648, 'rw9', 'high'): 1000 updates lr 0.003 from (1296, 648, 'rw9', 'mid')
+    high step 250/1000: loss -8.3113 (61s)
+    high step 500/1000: loss -8.3620 (123s)
+    high step 750/1000: loss -8.1171 (185s)
+    high step 1000/1000: loss -8.1179 (244s)
+BUCKET (1296, 648, 'rw8', 'high'): 189.248 <- snap 750 (tune 189.248; [('snap 250', 183.121), ('snap 500', 189.117), ('snap 750', 189.248), ('snap 1000', 188.843), ('final', 188.843)]) | 10/96
+TRAIN (1296, 972, 'rw7', 'high'): 1000 updates lr 0.003 from (1296, 972, 'rw7', 'mid')
+    high step 250/1000: loss -7.4320 (51s)
+    high step 500/1000: loss -7.0571 (100s)
+    high step 750/1000: loss -6.7468 (149s)
+    high step 1000/1000: loss -6.0770 (197s)
+BUCKET (1296, 648, 'rw9', 'high'): 202.655 <- snap 750 (tune 202.655; [('snap 250', 201.14), ('snap 500', 193.493), ('snap 750', 202.655), ('snap 1000', 202.617), ('final', 202.617)]) | 11/96
+BUCKET (1296, 972, 'rw7', 'high'): 141.615 <- snap 1000 (tune 141.615; [('snap 250', 141.472), ('snap 500', 141.29), ('snap 750', 141.606), ('snap 1000', 141.615), ('final', 141.615)]) | 12/96
+Traceback (most recent call last):
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task24.py", line 700, in <module>
+    pilot(directory, executor)
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task24.py", line 431, in pilot
+    errors = panel.evaluate([data], base64.b64decode(buckets[key]['enc']), executor)[0][0]
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+TypeError: 'float' object is not subscriptable

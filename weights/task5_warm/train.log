@@ -1,0 +1,271 @@
+Device=NVIDIA GeForce RTX 5080 torch=2.11.0+cu128 val_B=150
+
+=== Train N=648, R=0.500000 (1/12) ===
+  checkpoint step=   0 val_score=116.90909 val_errors=8322 best_score=116.90909 (best_step=0)
+  checkpoint step=  50 val_score=118.08610 val_errors=8162 best_score=118.08610 (best_step=50)
+  checkpoint step= 100 val_score=117.57723 val_errors=8010 best_score=118.08610 (best_step=50)
+  checkpoint step= 550 val_score=118.18391 val_errors=7957 best_score=118.18391 (best_step=550)
+  checkpoint step=1100 val_score=119.52297 val_errors=7758 best_score=119.52297 (best_step=1100)
+  checkpoint step=1650 val_score=119.56615 val_errors=7768 best_score=119.56615 (best_step=1650)
+  checkpoint step=2200 val_score=120.38677 val_errors=7751 best_score=120.38677 (best_step=2200)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=119.3997 errors=7919, infer=0.38s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=119.3433 errors=7942, infer=0.39s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=119.8754 errors=7861, infer=0.39s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=119.3236 errors=7871, infer=0.38s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=120.2102 errors=7816, infer=0.38s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=119.9593 errors=7865, infer=0.37s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=120.3868 errors=7751, infer=0.38s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=120.3576 errors=7748, infer=0.37s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=118.7237 errors=8049, infer=0.38s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=118.7944 errors=8007, infer=0.39s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=119.0515 errors=7986, infer=0.39s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=119.0323 errors=7988, infer=0.36s
+DONE N0648_R0p500000: train=60.4s best_step=2200 perturb=(1.6, 0.6, 0.4) S1err=8074 S6err=7751
+
+=== Train N=648, R=0.666667 (2/12) ===
+  checkpoint step=   0 val_score=138.71112 val_errors=3985 best_score=138.71112 (best_step=0)
+  checkpoint step=  50 val_score=137.71143 val_errors=3996 best_score=138.71112 (best_step=0)
+  checkpoint step= 100 val_score=140.68852 val_errors=4009 best_score=140.68852 (best_step=100)
+  checkpoint step= 550 val_score=141.55824 val_errors=3963 best_score=141.55824 (best_step=550)
+  checkpoint step=1100 val_score=142.15897 val_errors=3896 best_score=142.15897 (best_step=1100)
+  checkpoint step=1650 val_score=141.55642 val_errors=3929 best_score=142.15897 (best_step=1100)
+  checkpoint step=2200 val_score=141.71514 val_errors=3903 best_score=142.15897 (best_step=1100)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=142.3341 errors=3878, infer=0.32s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=142.4285 errors=3875, infer=0.34s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=141.5402 errors=3899, infer=0.31s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=141.6230 errors=3887, infer=0.32s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=143.8896 errors=3890, infer=0.31s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=142.3862 errors=3901, infer=0.31s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=141.5693 errors=3929, infer=0.31s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=141.4102 errors=3947, infer=0.33s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=138.0268 errors=4021, infer=0.31s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=140.3499 errors=3975, infer=0.35s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=142.1590 errors=3896, infer=0.30s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=142.2836 errors=3898, infer=0.35s
+DONE N0648_R0p666667: train=52.7s best_step=1100 perturb=(1.6, 0.35, 0.4) S1err=4109 S6err=3890
+
+=== Train N=648, R=0.750000 (3/12) ===
+  checkpoint step=   0 val_score=133.58955 val_errors=3658 best_score=133.58955 (best_step=0)
+  checkpoint step=  50 val_score=133.44999 val_errors=3729 best_score=133.58955 (best_step=0)
+  checkpoint step= 100 val_score=133.43125 val_errors=3654 best_score=133.58955 (best_step=0)
+  checkpoint step= 550 val_score=134.08739 val_errors=3650 best_score=134.08739 (best_step=550)
+  checkpoint step=1100 val_score=133.83613 val_errors=3652 best_score=134.08739 (best_step=550)
+  checkpoint step=1650 val_score=133.89327 val_errors=3625 best_score=134.08739 (best_step=550)
+  checkpoint step=2200 val_score=133.86967 val_errors=3647 best_score=134.08739 (best_step=550)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=132.8615 errors=3816, infer=0.38s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=132.7133 errors=3834, infer=0.38s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=132.0839 errors=3961, infer=0.39s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=131.1440 errors=4007, infer=0.39s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=131.3651 errors=4017, infer=0.36s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=131.7062 errors=3943, infer=0.40s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=131.7014 errors=4012, infer=0.40s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=131.7421 errors=3991, infer=0.38s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=133.4134 errors=3732, infer=0.39s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=134.0874 errors=3650, infer=0.40s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=134.4615 errors=3633, infer=0.37s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=134.4398 errors=3639, infer=0.38s
+DONE N0648_R0p750000: train=47.6s best_step=550 perturb=(0.55, 0.18, 0.4) S1err=3849 S6err=3633
+
+=== Train N=1296, R=0.500000 (4/12) ===
+  checkpoint step=   0 val_score=132.98434 val_errors=15307 best_score=132.98434 (best_step=0)
+  checkpoint step=  50 val_score=132.48029 val_errors=15307 best_score=132.98434 (best_step=0)
+  checkpoint step= 100 val_score=131.69923 val_errors=15665 best_score=132.98434 (best_step=0)
+  checkpoint step= 300 val_score=133.40370 val_errors=15209 best_score=133.40370 (best_step=300)
+  checkpoint step= 600 val_score=132.14964 val_errors=15526 best_score=133.40370 (best_step=300)
+  checkpoint step= 900 val_score=131.48023 val_errors=15216 best_score=133.40370 (best_step=300)
+  checkpoint step=1200 val_score=131.46377 val_errors=15303 best_score=133.40370 (best_step=300)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=133.5227 errors=15182, infer=0.41s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=133.4037 errors=15209, infer=0.43s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=132.9059 errors=14999, infer=0.45s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=133.1507 errors=15011, infer=0.41s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=131.7532 errors=15082, infer=0.40s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=132.6494 errors=15003, infer=0.41s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=133.9836 errors=15023, infer=0.40s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=134.3275 errors=14983, infer=0.41s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=128.6916 errors=15398, infer=0.40s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=130.2986 errors=15344, infer=0.40s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=131.5275 errors=15289, infer=0.42s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=131.5449 errors=15285, infer=0.40s
+DONE N1296_R0p500000: train=41.2s best_step=300 perturb=(1.6, 0.6, 0.8) S1err=15403 S6err=14983
+
+=== Train N=1296, R=0.666667 (5/12) ===
+  checkpoint step=   0 val_score=145.18344 val_errors=7562 best_score=145.18344 (best_step=0)
+  checkpoint step=  50 val_score=144.61874 val_errors=7667 best_score=145.18344 (best_step=0)
+  checkpoint step= 100 val_score=145.35631 val_errors=7499 best_score=145.35631 (best_step=100)
+  checkpoint step= 300 val_score=145.55248 val_errors=7528 best_score=145.55248 (best_step=300)
+  checkpoint step= 600 val_score=145.63472 val_errors=7391 best_score=145.63472 (best_step=600)
+  checkpoint step= 900 val_score=144.85183 val_errors=7420 best_score=145.63472 (best_step=600)
+  checkpoint step=1200 val_score=145.84726 val_errors=7397 best_score=145.84726 (best_step=1200)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=144.3666 errors=7427, infer=0.40s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=144.4989 errors=7410, infer=0.39s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=144.5637 errors=7365, infer=0.41s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=144.4023 errors=7415, infer=0.41s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=144.0700 errors=7398, infer=0.38s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=145.6199 errors=7456, infer=0.40s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=145.5812 errors=7488, infer=0.42s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=145.8473 errors=7397, infer=0.41s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=141.1365 errors=7613, infer=0.40s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=142.6709 errors=7477, infer=0.39s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=145.7076 errors=7430, infer=0.42s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=145.7657 errors=7383, infer=0.39s
+DONE N1296_R0p666667: train=34.0s best_step=1200 perturb=(1.6, 0.6, 0.8) S1err=7679 S6err=7397
+
+=== Train N=1296, R=0.750000 (6/12) ===
+  checkpoint step=   0 val_score=133.05644 val_errors=7032 best_score=133.05644 (best_step=0)
+  checkpoint step=  50 val_score=133.50589 val_errors=6931 best_score=133.50589 (best_step=50)
+  checkpoint step= 100 val_score=133.63045 val_errors=6861 best_score=133.63045 (best_step=100)
+  checkpoint step= 300 val_score=133.59248 val_errors=6902 best_score=133.63045 (best_step=100)
+  checkpoint step= 600 val_score=133.35770 val_errors=6944 best_score=133.63045 (best_step=100)
+  checkpoint step= 900 val_score=133.92347 val_errors=6835 best_score=133.92347 (best_step=900)
+  checkpoint step=1200 val_score=133.65740 val_errors=6873 best_score=133.92347 (best_step=900)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=133.0757 errors=7084, infer=0.41s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=133.1922 errors=7061, infer=0.42s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=131.7713 errors=7370, infer=0.40s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=131.9668 errors=7387, infer=0.41s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=132.4603 errors=7263, infer=0.43s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=132.3652 errors=7253, infer=0.40s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=131.7461 errors=7381, infer=0.40s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=131.3996 errors=7473, infer=0.42s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=133.6388 errors=6886, infer=0.41s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=133.9235 errors=6835, infer=0.40s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=133.4749 errors=6979, infer=0.39s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=133.4490 errors=6995, infer=0.41s
+DONE N1296_R0p750000: train=30.7s best_step=900 perturb=(0.25, 0.1, 0.4) S1err=7000 S6err=6835
+
+=== Train N=1944, R=0.500000 (7/12) ===
+  checkpoint step=   0 val_score=141.06705 val_errors=22423 best_score=141.06705 (best_step=0)
+  checkpoint step=  50 val_score=140.22894 val_errors=22324 best_score=141.06705 (best_step=0)
+  checkpoint step= 100 val_score=139.41246 val_errors=22352 best_score=141.06705 (best_step=0)
+  checkpoint step= 300 val_score=140.95331 val_errors=22103 best_score=141.06705 (best_step=0)
+  checkpoint step= 600 val_score=140.30745 val_errors=22579 best_score=141.06705 (best_step=0)
+  checkpoint step= 900 val_score=140.93647 val_errors=22160 best_score=141.06705 (best_step=0)
+  checkpoint step=1200 val_score=140.99590 val_errors=22184 best_score=141.06705 (best_step=0)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=140.2129 errors=22554, infer=0.57s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=140.1067 errors=22599, infer=0.59s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=140.8925 errors=22464, infer=0.59s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=140.9309 errors=22485, infer=0.59s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=140.8377 errors=22373, infer=0.60s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=140.7303 errors=22400, infer=0.57s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=141.0670 errors=22423, infer=0.58s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=141.1551 errors=22338, infer=0.58s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=139.8055 errors=22604, infer=0.58s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=139.9031 errors=22574, infer=0.59s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=139.9373 errors=22558, infer=0.58s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=139.9835 errors=22522, infer=0.58s
+DONE N1944_R0p500000: train=50.2s best_step=0 perturb=(1.6, 0.6, 0.8) S1err=22604 S6err=22338
+
+=== Train N=1944, R=0.666667 (8/12) ===
+  checkpoint step=   0 val_score=147.08043 val_errors=11333 best_score=147.08043 (best_step=0)
+  checkpoint step=  50 val_score=146.90290 val_errors=11348 best_score=147.08043 (best_step=0)
+  checkpoint step= 100 val_score=146.72227 val_errors=11408 best_score=147.08043 (best_step=0)
+  checkpoint step= 300 val_score=146.85969 val_errors=11380 best_score=147.08043 (best_step=0)
+  checkpoint step= 600 val_score=146.17314 val_errors=11311 best_score=147.08043 (best_step=0)
+  checkpoint step= 900 val_score=146.68794 val_errors=11411 best_score=147.08043 (best_step=0)
+  checkpoint step=1200 val_score=147.07659 val_errors=11280 best_score=147.08043 (best_step=0)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=147.0333 errors=11314, infer=0.64s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=147.0804 errors=11333, infer=0.60s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=147.0744 errors=11362, infer=0.63s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=147.3927 errors=11333, infer=0.67s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=146.6416 errors=11419, infer=0.63s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=146.6224 errors=11402, infer=0.60s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=147.5442 errors=11322, infer=0.57s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=147.4278 errors=11350, infer=0.56s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=145.3042 errors=11589, infer=0.61s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=146.4380 errors=11301, infer=0.60s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=146.8615 errors=11227, infer=0.64s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=146.7507 errors=11320, infer=0.63s
+DONE N1944_R0p666667: train=40.5s best_step=0 perturb=(1.6, 0.6, 0.4) S1err=11761 S6err=11322
+
+=== Train N=1944, R=0.750000 (9/12) ===
+  checkpoint step=   0 val_score=134.58438 val_errors=9989 best_score=134.58438 (best_step=0)
+  checkpoint step=  50 val_score=134.49389 val_errors=9991 best_score=134.58438 (best_step=0)
+  checkpoint step= 100 val_score=134.35163 val_errors=9954 best_score=134.58438 (best_step=0)
+  checkpoint step= 300 val_score=134.94305 val_errors=9884 best_score=134.94305 (best_step=300)
+  checkpoint step= 600 val_score=134.55594 val_errors=9885 best_score=134.94305 (best_step=300)
+  checkpoint step= 900 val_score=134.76993 val_errors=9923 best_score=134.94305 (best_step=300)
+  checkpoint step=1200 val_score=135.07522 val_errors=9816 best_score=135.07522 (best_step=1200)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=133.9512 errors=10232, infer=0.69s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=133.7880 errors=10228, infer=0.58s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=132.8150 errors=10538, infer=0.64s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=132.9154 errors=10510, infer=0.59s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=133.9160 errors=10147, infer=0.66s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=133.7074 errors=10219, infer=0.68s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=132.9652 errors=10527, infer=0.65s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=132.7499 errors=10595, infer=0.60s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=134.9174 errors=9834, infer=0.70s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=135.0267 errors=9780, infer=0.66s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=135.0301 errors=9825, infer=0.62s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=135.0752 errors=9816, infer=0.67s
+DONE N1944_R0p750000: train=35.8s best_step=1200 perturb=(0.55, 0.18, 0.8) S1err=9886 S6err=9816
+
+=== Train N=3888, R=0.500000 (10/12) ===
+  checkpoint step=   0 val_score=142.17968 val_errors=45694 best_score=142.17968 (best_step=0)
+  checkpoint step=  50 val_score=142.67220 val_errors=45376 best_score=142.67220 (best_step=50)
+  checkpoint step= 100 val_score=141.63479 val_errors=45905 best_score=142.67220 (best_step=50)
+  checkpoint step= 300 val_score=142.02708 val_errors=46367 best_score=142.67220 (best_step=50)
+  checkpoint step= 600 val_score=142.94547 val_errors=45635 best_score=142.94547 (best_step=600)
+  checkpoint step= 900 val_score=142.55073 val_errors=45980 best_score=142.94547 (best_step=600)
+  checkpoint step=1200 val_score=142.47751 val_errors=45883 best_score=142.94547 (best_step=600)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=142.6865 errors=45805, infer=1.56s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=142.7559 errors=45768, infer=1.57s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=142.7321 errors=45711, infer=1.55s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=142.7084 errors=45658, infer=1.55s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=142.9183 errors=45799, infer=1.54s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=142.9439 errors=45813, infer=1.54s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=142.9938 errors=45629, infer=1.58s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=142.9455 errors=45635, infer=1.58s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=142.5257 errors=45917, infer=1.56s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=142.6225 errors=45892, infer=1.59s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=142.5128 errors=45880, infer=1.60s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=142.5099 errors=45853, infer=1.59s
+DONE N3888_R0p500000: train=74.5s best_step=600 perturb=(1.6, 0.6, 0.4) S1err=45904 S6err=45629
+
+=== Train N=3888, R=0.666667 (11/12) ===
+  checkpoint step=   0 val_score=145.72776 val_errors=22026 best_score=145.72776 (best_step=0)
+  checkpoint step=  50 val_score=145.22510 val_errors=22205 best_score=145.72776 (best_step=0)
+  checkpoint step= 100 val_score=145.09893 val_errors=22250 best_score=145.72776 (best_step=0)
+  checkpoint step= 300 val_score=145.69274 val_errors=22167 best_score=145.72776 (best_step=0)
+  checkpoint step= 600 val_score=145.79493 val_errors=22063 best_score=145.79493 (best_step=600)
+  checkpoint step= 900 val_score=145.26832 val_errors=22171 best_score=145.79493 (best_step=600)
+  checkpoint step=1200 val_score=145.72537 val_errors=22136 best_score=145.79493 (best_step=600)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=145.3918 errors=22086, infer=1.15s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=145.4817 errors=22124, infer=1.18s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=145.4098 errors=22241, infer=1.15s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=145.4918 errors=22199, infer=1.14s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=145.6298 errors=22127, infer=1.15s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=145.3343 errors=22206, infer=1.13s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=145.7949 errors=22063, infer=1.14s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=145.6676 errors=22140, infer=1.13s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=143.9406 errors=22316, infer=1.12s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=145.0855 errors=22046, infer=1.09s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=145.9673 errors=22008, infer=1.13s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=146.0674 errors=21933, infer=1.12s
+DONE N3888_R0p666667: train=59.0s best_step=600 perturb=(0.55, 0.18, 0.8) S1err=22549 S6err=21933
+
+=== Train N=3888, R=0.750000 (12/12) ===
+  checkpoint step=   0 val_score=133.75909 val_errors=20456 best_score=133.75909 (best_step=0)
+  checkpoint step=  50 val_score=133.13659 val_errors=20942 best_score=133.75909 (best_step=0)
+  checkpoint step= 100 val_score=133.59122 val_errors=20553 best_score=133.75909 (best_step=0)
+  checkpoint step= 300 val_score=133.48472 val_errors=20628 best_score=133.75909 (best_step=0)
+  checkpoint step= 600 val_score=133.38732 val_errors=20696 best_score=133.75909 (best_step=0)
+  checkpoint step= 900 val_score=133.84805 val_errors=20481 best_score=133.84805 (best_step=900)
+  checkpoint step=1200 val_score=133.73360 val_errors=20449 best_score=133.84805 (best_step=900)
+    grid sx=0.90 sy=0.35 kappa=0.40: score=131.9457 errors=21628, infer=0.94s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=131.9135 errors=21702, infer=1.01s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=131.2151 errors=22087, infer=0.96s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=131.3307 errors=22040, infer=1.00s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=132.4019 errors=21255, infer=0.99s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=132.4184 errors=21261, infer=0.98s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=132.1843 errors=21365, infer=0.93s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=132.0206 errors=21451, infer=0.96s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=133.7008 errors=20478, infer=0.98s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=133.8481 errors=20481, infer=0.99s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=132.6718 errors=21180, infer=0.93s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=132.7847 errors=21098, infer=1.02s
+DONE N3888_R0p750000: train=49.4s best_step=900 perturb=(0.25, 0.1, 0.4) S1err=20696 S6err=20481
+
+Exported D:\Project\¾ºÈü\LDPC Decoding Algorithm Based on QAIA\weights\task5_warm\weights\params.json (142999 bytes, 12660 float32 values)
+
+Final independent-H points: 72; exact parameter-reload checks: 144/144
+Results: D:\Project\¾ºÈü\LDPC Decoding Algorithm Based on QAIA\weights\task5_warm\weights\validation_results.json
+Total wall seconds: 760.0

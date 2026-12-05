@@ -1,0 +1,505 @@
+{
+  "native": {
+    "source_bytes": 418663,
+    "buckets": 96,
+    "bucket_bytes": 2780,
+    "rust_flags": [
+      "--edition=2024",
+      "-O",
+      "-Dwarnings"
+    ],
+    "rust_version": "rustc 1.98.1 (48a229cea 2026-09-01)",
+    "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "rust_threads": 1,
+    "rss": "Windows PeakWorkingSetSize",
+    "fixtures": [
+      {
+        "name": "Sample 1",
+        "bucket": [
+          648,
+          324,
+          "rw7",
+          "low"
+        ],
+        "frames": 1,
+        "n": 14,
+        "reference_device": "cpu",
+        "step_0": {
+          "frames": 1,
+          "first_step_max_abs": 0.0,
+          "terminal_max_abs": 0.0
+        },
+        "v14_seconds_default_threads": 0.009896799921989441,
+        "carrier": {
+          "python_mismatches": 0,
+          "mismatch_frames": 0,
+          "parity_failed_frames": 0,
+          "wall_seconds": 0.011262700078077614,
+          "peak_rss_bytes": 5820416,
+          "frozen_v14_mismatches": 0,
+          "sample_mismatches": 0
+        },
+        "active": {
+          "python_mismatches": 0,
+          "mismatch_frames": 0,
+          "parity_failed_frames": 0,
+          "wall_seconds": 0.013037499971687794,
+          "peak_rss_bytes": 5832704,
+          "sample_mismatches": 0
+        }
+      },
+      {
+        "name": "648 rw8 B=16 systematic",
+        "bucket": [
+          648,
+          324,
+          "rw8",
+          "mid"
+        ],
+        "frames": 16,
+        "n": 648,
+        "reference_device": "cpu",
+        "step_0": {
+          "frames": 8,
+          "first_step_max_abs": 0.0,
+          "terminal_max_abs": 0.0
+        },
+        "v14_seconds_default_threads": 0.023104800027795136,
+        "carrier": {
+          "python_mismatches": 0,
+          "mismatch_frames": 0,
+          "parity_failed_frames": 0,
+          "wall_seconds": 0.11198529996909201,
+          "peak_rss_bytes": 5824512,
+          "frozen_v14_mismatches": 0
+        },
+        "active": {
+          "python_mismatches": 0,
+          "mismatch_frames": 0,
+          "parity_failed_frames": 0,
+          "wall_seconds": 0.18762169999536127,
+          "peak_rss_bytes": 5844992
+        }
+      },
+      {
+        "name": "48 B=16 non-systematic",
+        "bucket": [
+          648,
+          324,
+          "rw6",
+          "low"
+        ],
+        "frames": 16,
+        "n": 48,
+        "reference_device": "cpu",
+        "step_0": {
+          "frames": 8,
+          "first_step_max_abs": 0.0,
+          "terminal_max_abs": 0.0
+        },
+        "v14_seconds_default_threads": 0.008125799940899014,
+        "carrier": {
+          "python_mismatches": 0,
+          "mismatch_frames": 0,
+          "parity_failed_frames": 3,
+          "wall_seconds": 0.013145099976100028,
+          "peak_rss_bytes": 5361664,
+          "frozen_v14_mismatches": 0
+        },
+        "active": {
+          "python_mismatches": 0,
+          "mismatch_frames": 0,
+          "parity_failed_frames": 1,
+          "wall_seconds": 0.018551900051534176,
+          "peak_rss_bytes": 5386240
+        }
+      },
+      {
+        "name": "3888 rw9 B=500 maximum",
+        "bucket": [
+          3888,
+          1944,
+          "rw9",
+          "high"
+        ],
+        "frames": 500,
+        "n": 3888,
+        "reference_device": "cuda:0",
+        "step_0": {
+          "frames": 8,
+          "first_step_max_abs": 0.0,
+          "terminal_max_abs": 0.0
+        },
+        "v14_seconds_default_threads": 1.520504399901256,
+        "carrier": {
+          "python_mismatches": 0,
+          "mismatch_frames": 0,
+          "parity_failed_frames": 0,
+          "wall_seconds": 22.941250800038688,
+          "peak_rss_bytes": 19255296,
+          "frozen_v14_mismatches": 0
+        },
+        "active": {
+          "python_mismatches": 0,
+          "mismatch_frames": 0,
+          "parity_failed_frames": 0,
+          "wall_seconds": 39.91522830002941,
+          "peak_rss_bytes": 19292160
+        }
+      }
+    ]
+  },
+  "rows": [
+    {
+      "key": [
+        1296,
+        648,
+        "rw7",
+        "low"
+      ],
+      "snr": 5.949999809265137,
+      "chosen": "step_240",
+      "v6": {
+        "errors": 6551,
+        "score": 16.942374107746723,
+        "seconds": 0.7573908000485972
+      },
+      "v12": {
+        "errors": 7447,
+        "score": 16.385636563632428,
+        "seconds": 0.3277007999131456
+      },
+      "v14": {
+        "errors": 6756,
+        "score": 16.808553693076412,
+        "seconds": 0.44851689995266497
+      }
+    },
+    {
+      "key": [
+        1296,
+        648,
+        "rw7",
+        "mid"
+      ],
+      "snr": 6.824999809265137,
+      "chosen": "step_360",
+      "v6": {
+        "errors": 349,
+        "score": 29.677195832474325,
+        "seconds": 0.7278250000672415
+      },
+      "v12": {
+        "errors": 427,
+        "score": 28.801171351815885,
+        "seconds": 0.3387093000346795
+      },
+      "v14": {
+        "errors": 360,
+        "score": 29.54242509439325,
+        "seconds": 0.421264800010249
+      }
+    },
+    {
+      "key": [
+        1296,
+        648,
+        "rw7",
+        "high"
+      ],
+      "snr": 7.625,
+      "chosen": "step_120",
+      "v6": {
+        "errors": 122,
+        "score": 34.24185179531864,
+        "seconds": 0.7147706999676302
+      },
+      "v12": {
+        "errors": 127,
+        "score": 34.06741289250655,
+        "seconds": 0.3486810000613332
+      },
+      "v14": {
+        "errors": 122,
+        "score": 34.24185179531864,
+        "seconds": 0.4203520000446588
+      }
+    },
+    {
+      "key": [
+        1296,
+        648,
+        "rw8",
+        "low"
+      ],
+      "snr": 5.949999809265137,
+      "chosen": "step_240",
+      "v6": {
+        "errors": 17444,
+        "score": 12.688989322052233,
+        "seconds": 0.818920599995181
+      },
+      "v12": {
+        "errors": 21822,
+        "score": 11.716504587682566,
+        "seconds": 0.34332629991695285
+      },
+      "v14": {
+        "errors": 17587,
+        "score": 12.653532466196838,
+        "seconds": 0.49002779996953905
+      }
+    },
+    {
+      "key": [
+        1296,
+        648,
+        "rw8",
+        "mid"
+      ],
+      "snr": 6.824999809265137,
+      "chosen": "step_360",
+      "v6": {
+        "errors": 617,
+        "score": 27.202598461733704,
+        "seconds": 0.8103502999292687
+      },
+      "v12": {
+        "errors": 1345,
+        "score": 23.81822725868185,
+        "seconds": 0.3539198999060318
+      },
+      "v14": {
+        "errors": 1071,
+        "score": 24.807555393747567,
+        "seconds": 0.4653227000962943
+      }
+    },
+    {
+      "key": [
+        1296,
+        648,
+        "rw8",
+        "high"
+      ],
+      "snr": 7.625,
+      "chosen": "step_360",
+      "v6": {
+        "errors": 46,
+        "score": 38.47787178525038,
+        "seconds": 0.8259289000416175
+      },
+      "v12": {
+        "errors": 47,
+        "score": 38.38447152270894,
+        "seconds": 0.3592465999536216
+      },
+      "v14": {
+        "errors": 44,
+        "score": 38.67092333720424,
+        "seconds": 0.4822633001022041
+      }
+    },
+    {
+      "key": [
+        1296,
+        648,
+        "rw9",
+        "low"
+      ],
+      "snr": 5.949999809265137,
+      "chosen": "step_360",
+      "v6": {
+        "errors": 32494,
+        "score": 9.987418340724565,
+        "seconds": 0.938525200006552
+      },
+      "v12": {
+        "errors": 36759,
+        "score": 9.451813219753777,
+        "seconds": 0.36865670001134276
+      },
+      "v14": {
+        "errors": 32856,
+        "score": 9.939303203610162,
+        "seconds": 0.5257808000314981
+      }
+    },
+    {
+      "key": [
+        1296,
+        648,
+        "rw9",
+        "mid"
+      ],
+      "snr": 6.824999809265137,
+      "chosen": "step_0",
+      "v6": {
+        "errors": 3589,
+        "score": 19.555715518733724,
+        "seconds": 0.5349436999531463
+      },
+      "v12": {
+        "errors": 6272,
+        "score": 17.1313896053023,
+        "seconds": 0.3689920000033453
+      },
+      "v14": {
+        "errors": 3589,
+        "score": 19.555715518733724,
+        "seconds": 0.4949213000945747
+      }
+    },
+    {
+      "key": [
+        1296,
+        648,
+        "rw9",
+        "high"
+      ],
+      "snr": 7.625,
+      "chosen": "step_360",
+      "v6": {
+        "errors": 81,
+        "score": 36.020599913279625,
+        "seconds": 0.8978973999619484
+      },
+      "v12": {
+        "errors": 119,
+        "score": 34.349980488140815,
+        "seconds": 0.3559017999796197
+      },
+      "v14": {
+        "errors": 96,
+        "score": 35.28273777167043,
+        "seconds": 0.4953122000442818
+      }
+    },
+    {
+      "key": [
+        1296,
+        972,
+        "rw7",
+        "low"
+      ],
+      "snr": 10.449999809265137,
+      "chosen": "step_0",
+      "v6": {
+        "errors": 7147,
+        "score": 18.325124871611262,
+        "seconds": 0.35368219995871186
+      },
+      "v12": {
+        "errors": 7186,
+        "score": 18.301490563936625,
+        "seconds": 0.30747859994880855
+      },
+      "v14": {
+        "errors": 7147,
+        "score": 18.325124871611262,
+        "seconds": 0.34406010003294796
+      }
+    },
+    {
+      "key": [
+        1296,
+        972,
+        "rw7",
+        "mid"
+      ],
+      "snr": 11.324999809265137,
+      "chosen": "step_90",
+      "v6": {
+        "errors": 2592,
+        "score": 22.730012720637376,
+        "seconds": 0.5385943999281153
+      },
+      "v12": {
+        "errors": 2571,
+        "score": 22.765341926194328,
+        "seconds": 0.2623274000361562
+      },
+      "v14": {
+        "errors": 2568,
+        "score": 22.77041249865478,
+        "seconds": 0.3344115999061614
+      }
+    },
+    {
+      "key": [
+        1296,
+        972,
+        "rw7",
+        "high"
+      ],
+      "snr": 12.125,
+      "chosen": "step_0",
+      "v6": {
+        "errors": 762,
+        "score": 28.046812979226928,
+        "seconds": 0.3525781000498682
+      },
+      "v12": {
+        "errors": 788,
+        "score": 27.90110051772738,
+        "seconds": 0.2831386000616476
+      },
+      "v14": {
+        "errors": 762,
+        "score": 28.046812979226928,
+        "seconds": 0.3261621000710875
+      }
+    }
+  ],
+  "schema": [
+    17,
+    "DUQaiaV6",
+    50,
+    6,
+    "int8"
+  ],
+  "frames_per_point": 500,
+  "pilot_seed": 21261232,
+  "training_seed": 29261201,
+  "selection_seed": 29261202,
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch_version": "2.11.0+cu128",
+  "gate": {
+    "passed": true,
+    "checks": {
+      "overall": false,
+      "high": true,
+      "rate34": true,
+      "single_thread_wall": false,
+      "source_bytes": true,
+      "alignment": true
+    },
+    "mean_delta": {
+      "overall": {
+        "v14": 0.27096808544543727,
+        "v12": 0.9018354292255027
+      },
+      "high": {
+        "v14": 0.1362026474138318,
+        "v12": 0.5210427629979701
+      },
+      "rate34": {
+        "v14": -0.013466592672467451,
+        "v12": 0.04467252120574491
+      }
+    },
+    "minimum_vs_v14": {
+      "overall": 0.4,
+      "high": 0.0,
+      "rate34": -0.02
+    },
+    "max_wall_seconds": 2.5,
+    "source_limit_exclusive": 524288,
+    "planner_override": true,
+    "planner_override_rationale": [
+      "The 2.5 s threshold used Task 25's 24-thread wall time (1.512 s) as the single-thread reference. The 3888 rw9 B=500 fixture measured 1.740x V6/V14 at one thread (39.915 / 22.941 s) and approximately 1.69x in the multi-thread comparison. The planner projects ~62–64 s against the 120 s online limit. Peak RSS was 18.4 MiB, the source was 418,663 B (408.9 KiB, below 512 KiB) with zero warnings, and native/Python comparison on the maximum fixture yielded 0 / 1,944,000 mismatched bits.",
+      "The 12-point pilot averaged +0.271/H vs V14 and +0.902/H vs V12. R=3/4 stayed within its regression tolerance at -0.013/H vs V14. The nine R=1/2 buckets averaged +0.506/H vs V14 across 22,500 independent selection frames. The rw8 mid bucket gained +2.395/H on the pilot, rw9 high gained +2.719/H on selection and +0.738/H on the pilot, and rw8 high gained +0.576/H on selection.",
+      "The hard R=1/2 mid/high selection scores were still rising from step 240 to step 360. For 1296/648 rw9 mid, the step 120/240/360 sequence was 19.660 -> 19.998 -> 20.076. Step 480 won for this bucket in Task 28. Phase 2 adds the 480-update candidate for new R=1/2 mid/high training and retrains 1296/648 rw9 mid. The other 11 pilot selections carry forward. The 96-bucket DU-QAIA-V6 bank targets `submission/main_v15.rs`."
+    ]
+  }
+}

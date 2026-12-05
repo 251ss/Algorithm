@@ -1,0 +1,356 @@
+TIMING exported ['GEMM4_Fast', 'GEMM4_HVP', 'GEMM8_Fast']
+RUSTC rustc --edition=2024 -O -Adead_code -Alinker_messages D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs -o D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\.task33\bench_t33.exe
+warning[E0133]: call to function `std::arch::x86_64::_mm256_mul_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:67:22
+   |
+67 |             let x2 = _mm256_mul_ps(x, x);
+   |                      ^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+note: an unsafe function restricts its caller, but its body is safe by default
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:65:9
+   |
+65 |         unsafe fn pade(x: std::arch::x86_64::__m256) -> std::arch::x86_64::__m256 {
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+   = note: `#[warn(unsafe_op_in_unsafe_fn)]` (part of `#[warn(rust_2024_compatibility)]`) on by default
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_fmadd_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:68:21
+   |
+68 |               let p = _mm256_fmadd_ps(
+   |  _____________________^
+69 | |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(1.0), _mm256_set1_ps(378.0)), x2, _mm256_set1_ps(17325.0)),
+70 | |                 x2, _mm256_set1_ps(135135.0));
+   | |_____________________________________________^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: fma
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_fmadd_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:69:17
+   |
+69 |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(1.0), _mm256_set1_ps(378.0)), x2, _mm256_set1_ps(17325.0)),
+   |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: fma
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_fmadd_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:69:33
+   |
+69 |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(1.0), _mm256_set1_ps(378.0)), x2, _mm256_set1_ps(17325.0)),
+   |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: fma
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:69:53
+   |
+69 |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(1.0), _mm256_set1_ps(378.0)), x2, _mm256_set1_ps(17325.0)),
+   |                                                     ^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:69:74
+   |
+69 |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(1.0), _mm256_set1_ps(378.0)), x2, _mm256_set1_ps(17325.0)),
+   |                                                                          ^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:69:102
+   |
+69 |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(1.0), _mm256_set1_ps(378.0)), x2, _mm256_set1_ps(17325.0)),
+   |                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:70:21
+   |
+70 |                 x2, _mm256_set1_ps(135135.0));
+   |                     ^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_fmadd_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:71:21
+   |
+71 |               let q = _mm256_fmadd_ps(
+   |  _____________________^
+72 | |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(4.0), _mm256_set1_ps(450.0)), x2, _mm256_set1_ps(8910.0)),
+73 | |                 x2, _mm256_set1_ps(19305.0));
+   | |____________________________________________^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: fma
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_fmadd_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:72:17
+   |
+72 |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(4.0), _mm256_set1_ps(450.0)), x2, _mm256_set1_ps(8910.0)),
+   |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: fma
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_fmadd_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:72:33
+   |
+72 |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(4.0), _mm256_set1_ps(450.0)), x2, _mm256_set1_ps(8910.0)),
+   |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: fma
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:72:53
+   |
+72 |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(4.0), _mm256_set1_ps(450.0)), x2, _mm256_set1_ps(8910.0)),
+   |                                                     ^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:72:74
+   |
+72 |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(4.0), _mm256_set1_ps(450.0)), x2, _mm256_set1_ps(8910.0)),
+   |                                                                          ^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:72:102
+   |
+72 |                 _mm256_fmadd_ps(_mm256_fmadd_ps(x2, _mm256_set1_ps(4.0), _mm256_set1_ps(450.0)), x2, _mm256_set1_ps(8910.0)),
+   |                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:73:21
+   |
+73 |                 x2, _mm256_set1_ps(19305.0));
+   |                     ^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_mul_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:74:13
+   |
+74 |             _mm256_mul_ps(_mm256_div_ps(_mm256_mul_ps(x, p), q), _mm256_set1_ps(1.0 / 7.0))
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_div_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:74:27
+   |
+74 |             _mm256_mul_ps(_mm256_div_ps(_mm256_mul_ps(x, p), q), _mm256_set1_ps(1.0 / 7.0))
+   |                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_mul_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:74:41
+   |
+74 |             _mm256_mul_ps(_mm256_div_ps(_mm256_mul_ps(x, p), q), _mm256_set1_ps(1.0 / 7.0))
+   |                                         ^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:74:66
+   |
+74 |             _mm256_mul_ps(_mm256_div_ps(_mm256_mul_ps(x, p), q), _mm256_set1_ps(1.0 / 7.0))
+   |                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function `std::arch::x86_64::_mm256_loadu_ps` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:81:25
+   |
+81 |             let mut v = _mm256_loadu_ps(x.as_ptr());
+   |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+   |
+   = note: consult the function's documentation for information on how to avoid undefined behavior
+note: an unsafe function restricts its caller, but its body is safe by default
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:79:9
+   |
+79 |         unsafe fn tanh8(x: L) -> L {
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:82:22
+   |
+82 |             let hi = _mm256_set1_ps(12.0);
+   |                      ^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_min_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:83:17
+   |
+83 |             v = _mm256_min_ps(_mm256_max_ps(v, _mm256_sub_ps(_mm256_setzero_ps(), hi)), hi);
+   |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_max_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:83:31
+   |
+83 |             v = _mm256_min_ps(_mm256_max_ps(v, _mm256_sub_ps(_mm256_setzero_ps(), hi)), hi);
+   |                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_sub_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:83:48
+   |
+83 |             v = _mm256_min_ps(_mm256_max_ps(v, _mm256_sub_ps(_mm256_setzero_ps(), hi)), hi);
+   |                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_setzero_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:83:62
+   |
+83 |             v = _mm256_min_ps(_mm256_max_ps(v, _mm256_sub_ps(_mm256_setzero_ps(), hi)), hi);
+   |                                                              ^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_mul_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:84:17
+   |
+84 |             v = _mm256_mul_ps(v, _mm256_set1_ps(0.125));
+   |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:84:34
+   |
+84 |             v = _mm256_mul_ps(v, _mm256_set1_ps(0.125));
+   |                                  ^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function `v6::bench::pade` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:85:25
+   |
+85 |             let mut t = pade(v);
+   |                         ^^^^^^^ call to unsafe function
+   |
+   = note: consult the function's documentation for information on how to avoid undefined behavior
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_mul_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:87:26
+   |
+87 |                 let t2 = _mm256_mul_ps(t, t);
+   |                          ^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_div_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:88:21
+   |
+88 |                 t = _mm256_div_ps(_mm256_add_ps(t, t), _mm256_add_ps(_mm256_set1_ps(1.0), t2));
+   |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_add_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:88:35
+   |
+88 |                 t = _mm256_div_ps(_mm256_add_ps(t, t), _mm256_add_ps(_mm256_set1_ps(1.0), t2));
+   |                                   ^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_add_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:88:56
+   |
+88 |                 t = _mm256_div_ps(_mm256_add_ps(t, t), _mm256_add_ps(_mm256_set1_ps(1.0), t2));
+   |                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to function `std::arch::x86_64::_mm256_set1_ps` with `#[target_feature]` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:88:70
+   |
+88 |                 t = _mm256_div_ps(_mm256_add_ps(t, t), _mm256_add_ps(_mm256_set1_ps(1.0), t2));
+   |                                                                      ^^^^^^^^^^^^^^^^^^^ call to function with `#[target_feature]`
+   |
+   = help: in order for the call to be safe, the context requires the following additional target feature: avx
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning[E0133]: call to unsafe function `std::arch::x86_64::_mm256_storeu_ps` is unsafe and requires unsafe block
+  --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:91:13
+   |
+91 |             _mm256_storeu_ps(out.as_mut_ptr(), t);
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+   |
+   = note: consult the function's documentation for information on how to avoid undefined behavior
+   = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+
+warning: variable does not need to be mutable
+   --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:349:25
+    |
+349 |                     let mut grab = |src: &Vec<f32>, per: usize| {
+    |                         ----^^^^
+    |                         |
+    |                         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\bench_t33_rust.rs:775:21
+    |
+775 |                 let mut force = add(base, smul(g.c_trans * 6.0, of));
+    |                     ----^^^^^
+    |                     |
+    |                     help: remove this `mut`
+
+warning: 36 warnings emitted
+
+For more information about this error, try `rustc --explain E0133`.
+Traceback (most recent call last):
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\probe_t33.py", line 1320, in <module>
+    main()
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\probe_t33.py", line 1295, in main
+    rust_stage(merge_stage(doc))
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\probe_t33.py", line 1052, in rust_stage
+    subprocess.run([str(exe), str(WORK), str(out)], check=True, cwd=ROOT)
+  File "C:\Users\user\miniforge3\envs\solver312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['D:\\Project\\竞赛\\LDPC Decoding Algorithm Based on QAIA\\.task33\\bench_t33.exe', 'D:\\Project\\竞赛\\LDPC Decoding Algorithm Based on QAIA\\.task33', 'D:\\Project\\竞赛\\LDPC Decoding Algorithm Based on QAIA\\.task33\\rust_timing.json']' returned non-zero exit status 4294967295.

@@ -1,0 +1,151 @@
+{
+  "seed": 150319,
+  "N": 1296,
+  "method": "Genie reveals all other information bits. Condition on H and the sampled transmitted words; average AWGN pairwise BER Q(d/(2 sigma)) over messages/bits. Use exact axis-wise 4-PAM Euclidean distance, combining toggles on the same axis; no channel noise resampling in this calculation. v10_errors are observed, genie errors expected; not matched error locations or achievable headroom.",
+  "rows": [
+    {
+      "rate": "1/2",
+      "snr": 6.125,
+      "perturb": false,
+      "bits": 324000,
+      "v10_errors": 18844,
+      "genie_expected_errors": 182.4671945141833
+    },
+    {
+      "rate": "1/2",
+      "snr": 6.125,
+      "perturb": true,
+      "bits": 324000,
+      "v10_errors": 17658,
+      "genie_expected_errors": 198.6571814468806
+    },
+    {
+      "rate": "1/2",
+      "snr": 6.75,
+      "perturb": false,
+      "bits": 324000,
+      "v10_errors": 2257,
+      "genie_expected_errors": 99.04413699149453
+    },
+    {
+      "rate": "1/2",
+      "snr": 6.75,
+      "perturb": true,
+      "bits": 324000,
+      "v10_errors": 3664,
+      "genie_expected_errors": 108.06123072885919
+    },
+    {
+      "rate": "1/2",
+      "snr": 7.375,
+      "perturb": false,
+      "bits": 324000,
+      "v10_errors": 73,
+      "genie_expected_errors": 49.057946647573836
+    },
+    {
+      "rate": "1/2",
+      "snr": 7.375,
+      "perturb": true,
+      "bits": 324000,
+      "v10_errors": 110,
+      "genie_expected_errors": 55.274513614737025
+    },
+    {
+      "rate": "2/3",
+      "snr": 9.125,
+      "perturb": false,
+      "bits": 432000,
+      "v10_errors": 9964,
+      "genie_expected_errors": 2437.084516728087
+    },
+    {
+      "rate": "2/3",
+      "snr": 9.125,
+      "perturb": true,
+      "bits": 432000,
+      "v10_errors": 9431,
+      "genie_expected_errors": 2258.4504633843485
+    },
+    {
+      "rate": "2/3",
+      "snr": 9.75,
+      "perturb": false,
+      "bits": 432000,
+      "v10_errors": 5719,
+      "genie_expected_errors": 1572.373064455579
+    },
+    {
+      "rate": "2/3",
+      "snr": 9.75,
+      "perturb": true,
+      "bits": 432000,
+      "v10_errors": 5388,
+      "genie_expected_errors": 1452.8025708258172
+    },
+    {
+      "rate": "2/3",
+      "snr": 10.375,
+      "perturb": false,
+      "bits": 432000,
+      "v10_errors": 3131,
+      "genie_expected_errors": 952.4652641308344
+    },
+    {
+      "rate": "2/3",
+      "snr": 10.375,
+      "perturb": true,
+      "bits": 432000,
+      "v10_errors": 2965,
+      "genie_expected_errors": 886.2842878442123
+    },
+    {
+      "rate": "3/4",
+      "snr": 10.625,
+      "perturb": false,
+      "bits": 486000,
+      "v10_errors": 6300,
+      "genie_expected_errors": 858.5070759286298
+    },
+    {
+      "rate": "3/4",
+      "snr": 10.625,
+      "perturb": true,
+      "bits": 486000,
+      "v10_errors": 6637,
+      "genie_expected_errors": 872.1150071836306
+    },
+    {
+      "rate": "3/4",
+      "snr": 11.25,
+      "perturb": false,
+      "bits": 486000,
+      "v10_errors": 2769,
+      "genie_expected_errors": 474.35461633507646
+    },
+    {
+      "rate": "3/4",
+      "snr": 11.25,
+      "perturb": true,
+      "bits": 486000,
+      "v10_errors": 3080,
+      "genie_expected_errors": 479.91451625837317
+    },
+    {
+      "rate": "3/4",
+      "snr": 11.875,
+      "perturb": false,
+      "bits": 486000,
+      "v10_errors": 1093,
+      "genie_expected_errors": 243.27369981142724
+    },
+    {
+      "rate": "3/4",
+      "snr": 11.875,
+      "perturb": true,
+      "bits": 486000,
+      "v10_errors": 1329,
+      "genie_expected_errors": 241.39511518619528
+    }
+  ]
+}

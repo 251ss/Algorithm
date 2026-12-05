@@ -1,0 +1,20 @@
+TRAIN Apex_Q1_Warm W captured 40.1s resume 0
+STEP Apex_Q1_Warm W 51 loss=-2.392324
+STEP Apex_Q1_Warm W 101 loss=-2.878989
+STEP Apex_Q1_Warm W 151 loss=-3.174416
+STEP Apex_Q1_Warm W 201 loss=-4.250202
+STEP Apex_Q1_Warm W 251 loss=-3.814041
+FIT Apex_Q1_Warm W 300 loss=-4.610390 262.7s
+STEP Apex_Q1_Warm W 301 loss=-5.172338
+STEP Apex_Q1_Warm W 351 loss=-2.948547
+STEP Apex_Q1_Warm W 401 loss=-4.963622
+FIT Apex_Q1_Warm W 420 loss=-5.252582 345.0s
+STEP Apex_Q1_Warm W 451 loss=-2.289882
+STEP Apex_Q1_Warm W 501 loss=-5.080461
+STEP Apex_Q1_Warm W 551 loss=-2.921721
+FIT Apex_Q1_Warm W 600 loss=-4.237313 467.0s
+SELECT Apex_Q1_Warm W 600 20.2401
+EVAL W1 Apex_Q1_Warm 32.1388 297 1 D=1.146
+EVAL W3 Apex_Q1_Warm_zs 16.9375 19675 105 D=3.102
+EVAL W2 Apex_Q1_Warm 21.3671 2365 24 D=1.886
+EVAL W4 Apex_Q1_Warm 34.7712 54 1 D=1.036

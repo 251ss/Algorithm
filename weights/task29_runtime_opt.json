@@ -1,0 +1,1293 @@
+{
+  "task": "29C",
+  "measured_at": "2026-12-03T04:09:51+08:00",
+  "source_bytes": 423198,
+  "baseline_source_bytes": 418663,
+  "source_limit_bytes": 524288,
+  "compiler_warnings": 0,
+  "compile_args": [
+    "--edition=2024",
+    "-O",
+    "-Dwarnings"
+  ],
+  "rustc": "rustc 1.98.1 (48a229cea 2026-09-01)\nbinary: rustc\ncommit-hash: 48a229ceaefd4985c50990b14116b6d856af0985\ncommit-date: 2026-09-01\nhost: x86_64-pc-windows-msvc\nrelease: 1.98.1\nLLVM version: 22.1.8",
+  "machine": {
+    "cpu": "Intel(R) Core(TM) Ultra 7 270K Plus",
+    "available_parallelism": 24,
+    "avx2": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.13",
+    "torch": "2.11.0+cu128",
+    "reference_device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "reference_chunk": 8,
+    "reference_deterministic": true
+  },
+  "methodology": {
+    "wall_clock": "perf_counter, includes process startup and piped stdin/stdout",
+    "rss": "Windows PeakWorkingSetSize in bytes",
+    "statistic": "median wall seconds and maximum peak RSS across the listed runs",
+    "v14": "Original executable for default; temporary build with only QAIA_THREADS worker selection for single",
+    "v14_worker_override_bit_mismatches": 0,
+    "carrier": "Task 29 maximum topology and seed, generated at the requested 8.0 dB",
+    "phases_run": [
+      "synthetic fixture alignment",
+      "synthetic fixture benchmarking",
+      "synthetic C-FFI readback"
+    ]
+  },
+  "frozen_embedded_buckets": 96,
+  "protected_files_verified": 89,
+  "weights_modified": false,
+  "training_runs": 0,
+  "public37_runs": 0,
+  "constants": {
+    "use_post": false,
+    "steps": 50,
+    "states": 6
+  },
+  "fixtures": {
+    "sample": {
+      "name": "Sample 1",
+      "n": 14,
+      "k": 7,
+      "frames": 1,
+      "snr_db": 6.0,
+      "seed": null,
+      "bucket": [
+        648,
+        324,
+        "rw7",
+        "low"
+      ],
+      "active_steps": {
+        "eta_hvp": 0,
+        "p_chi": 0,
+        "w_fe": 0,
+        "inv_ucap": 0,
+        "g_nl": 0
+      },
+      "systematic": true,
+      "stdin_bytes": 466,
+      "modes": [
+        "single",
+        "default"
+      ]
+    },
+    "sys648": {
+      "name": "648 rw8 B=16 systematic",
+      "n": 648,
+      "k": 324,
+      "frames": 16,
+      "snr_db": 6.900000095367432,
+      "seed": 21261299,
+      "bucket": [
+        648,
+        324,
+        "rw8",
+        "mid"
+      ],
+      "active_steps": {
+        "eta_hvp": 50,
+        "p_chi": 50,
+        "w_fe": 48,
+        "inv_ucap": 43,
+        "g_nl": 46
+      },
+      "systematic": true,
+      "stdin_bytes": 959951,
+      "modes": [
+        "single",
+        "default"
+      ]
+    },
+    "nonsys48": {
+      "name": "48 B=16 non-systematic",
+      "n": 48,
+      "k": 24,
+      "frames": 16,
+      "snr_db": 6.0,
+      "seed": 3,
+      "bucket": [
+        648,
+        324,
+        "rw6",
+        "low"
+      ],
+      "active_steps": {
+        "eta_hvp": 0,
+        "p_chi": 0,
+        "w_fe": 0,
+        "inv_ucap": 0,
+        "g_nl": 0
+      },
+      "systematic": false,
+      "stdin_bytes": 11239,
+      "modes": [
+        "single",
+        "default"
+      ]
+    },
+    "carrier": {
+      "name": "3888 rw9 B=500 SNR 8.0 (step_0)",
+      "n": 3888,
+      "k": 1944,
+      "frames": 500,
+      "snr_db": 8.0,
+      "seed": 21261131,
+      "bucket": [
+        3888,
+        1944,
+        "rw9",
+        "high"
+      ],
+      "active_steps": {
+        "eta_hvp": 0,
+        "p_chi": 0,
+        "w_fe": 0,
+        "inv_ucap": 0,
+        "g_nl": 0
+      },
+      "systematic": true,
+      "stdin_bytes": 67796694,
+      "modes": [
+        "single",
+        "default"
+      ]
+    },
+    "active9": {
+      "name": "3888 rw9 B=500 SNR 7.0",
+      "n": 3888,
+      "k": 1944,
+      "frames": 500,
+      "snr_db": 7.0,
+      "seed": 21264032,
+      "bucket": [
+        3888,
+        1944,
+        "rw9",
+        "mid"
+      ],
+      "active_steps": {
+        "eta_hvp": 50,
+        "p_chi": 50,
+        "w_fe": 45,
+        "inv_ucap": 47,
+        "g_nl": 43
+      },
+      "systematic": true,
+      "stdin_bytes": 67877558,
+      "modes": [
+        "single",
+        "default"
+      ]
+    },
+    "active8": {
+      "name": "3888 rw8 B=500 SNR 6.1",
+      "n": 3888,
+      "k": 1944,
+      "frames": 500,
+      "snr_db": 6.099999904632568,
+      "seed": 21264033,
+      "bucket": [
+        3888,
+        1944,
+        "rw8",
+        "low"
+      ],
+      "active_steps": {
+        "eta_hvp": 50,
+        "p_chi": 50,
+        "w_fe": 48,
+        "inv_ucap": 50,
+        "g_nl": 48
+      },
+      "systematic": true,
+      "stdin_bytes": 67955702,
+      "modes": [
+        "single",
+        "default"
+      ]
+    },
+    "active8_b100": {
+      "name": "3888 rw8 B=100 SNR 6.1",
+      "n": 3888,
+      "k": 1944,
+      "frames": 100,
+      "snr_db": 6.099999904632568,
+      "seed": 21264033,
+      "bucket": [
+        3888,
+        1944,
+        "rw8",
+        "low"
+      ],
+      "active_steps": {
+        "eta_hvp": 50,
+        "p_chi": 50,
+        "w_fe": 48,
+        "inv_ucap": 50,
+        "g_nl": 48
+      },
+      "systematic": true,
+      "stdin_bytes": 34755272,
+      "modes": [
+        "default"
+      ]
+    },
+    "active8_task29_seed": {
+      "name": "3888 rw8 B=500 SNR 6.1 (Task 29 seed)",
+      "n": 3888,
+      "k": 1944,
+      "frames": 500,
+      "snr_db": 6.099999904632568,
+      "seed": 21261131,
+      "bucket": [
+        3888,
+        1944,
+        "rw8",
+        "low"
+      ],
+      "active_steps": {
+        "eta_hvp": 50,
+        "p_chi": 50,
+        "w_fe": 48,
+        "inv_ucap": 50,
+        "g_nl": 48
+      },
+      "systematic": true,
+      "stdin_bytes": 67955828,
+      "modes": [
+        "single",
+        "default"
+      ]
+    }
+  },
+  "timings": [
+    {
+      "fixture": "sample",
+      "mode": "single",
+      "qaia_threads": "1",
+      "bits_compared": 14,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 0.010098799946717918,
+          "peak_rss_bytes": 5332992,
+          "runs": [
+            {
+              "wall_seconds": 0.010098799946717918,
+              "peak_rss_bytes": 5332992,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "old_v15": {
+          "wall_seconds": 0.008656999911181629,
+          "peak_rss_bytes": 5324800,
+          "runs": [
+            {
+              "wall_seconds": 0.008656999911181629,
+              "peak_rss_bytes": 5324800,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 0.009175099898129702,
+          "peak_rss_bytes": 5316608,
+          "runs": [
+            {
+              "wall_seconds": 0.009175099898129702,
+              "peak_rss_bytes": 5316608,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 0.9085336818768832,
+      "old_v15_over_opt_v15": 0.9435319514010213,
+      "target_opt_v15_over_v14": null,
+      "target_met": null
+    },
+    {
+      "fixture": "sample",
+      "mode": "default",
+      "qaia_threads": null,
+      "bits_compared": 14,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 0.0059980000369250774,
+          "peak_rss_bytes": 5410816,
+          "runs": [
+            {
+              "wall_seconds": 0.0059980000369250774,
+              "peak_rss_bytes": 5410816,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "old_v15": {
+          "wall_seconds": 0.007291099987924099,
+          "peak_rss_bytes": 5316608,
+          "runs": [
+            {
+              "wall_seconds": 0.007291099987924099,
+              "peak_rss_bytes": 5316608,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 0.004755100002512336,
+          "peak_rss_bytes": 5500928,
+          "runs": [
+            {
+              "wall_seconds": 0.004755100002512336,
+              "peak_rss_bytes": 5500928,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 0.7927809225139778,
+      "old_v15_over_opt_v15": 1.5333221139559376,
+      "target_opt_v15_over_v14": null,
+      "target_met": null
+    },
+    {
+      "fixture": "sys648",
+      "mode": "single",
+      "qaia_threads": "1",
+      "bits_compared": 10368,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 0.1144310999661684,
+          "peak_rss_bytes": 5881856,
+          "runs": [
+            {
+              "wall_seconds": 0.1144310999661684,
+              "peak_rss_bytes": 5881856,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 34
+        },
+        "old_v15": {
+          "wall_seconds": 0.18807939998805523,
+          "peak_rss_bytes": 5844992,
+          "runs": [
+            {
+              "wall_seconds": 0.18807939998805523,
+              "peak_rss_bytes": 5844992,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 0.1874884000280872,
+          "peak_rss_bytes": 5857280,
+          "runs": [
+            {
+              "wall_seconds": 0.1874884000280872,
+              "peak_rss_bytes": 5857280,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 1.6384392012618791,
+      "old_v15_over_opt_v15": 1.003152194801809,
+      "target_opt_v15_over_v14": null,
+      "target_met": null
+    },
+    {
+      "fixture": "sys648",
+      "mode": "default",
+      "qaia_threads": null,
+      "bits_compared": 10368,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 0.02059440000448376,
+          "peak_rss_bytes": 11055104,
+          "runs": [
+            {
+              "wall_seconds": 0.02059440000448376,
+              "peak_rss_bytes": 11055104,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 34
+        },
+        "old_v15": {
+          "wall_seconds": 0.09718789998441935,
+          "peak_rss_bytes": 6455296,
+          "runs": [
+            {
+              "wall_seconds": 0.09718789998441935,
+              "peak_rss_bytes": 6455296,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 0.031382600078359246,
+          "peak_rss_bytes": 12017664,
+          "runs": [
+            {
+              "wall_seconds": 0.031382600078359246,
+              "peak_rss_bytes": 12017664,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 1.523841436095575,
+      "old_v15_over_opt_v15": 3.0968721438552183,
+      "target_opt_v15_over_v14": null,
+      "target_met": null
+    },
+    {
+      "fixture": "nonsys48",
+      "mode": "single",
+      "qaia_threads": "1",
+      "bits_compared": 768,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 0.013264200068078935,
+          "peak_rss_bytes": 5406720,
+          "runs": [
+            {
+              "wall_seconds": 0.013264200068078935,
+              "peak_rss_bytes": 5406720,
+              "parity_failed_frames": 3
+            }
+          ],
+          "parity_failed_frames": 3,
+          "bit_mismatches_vs_reference": 0
+        },
+        "old_v15": {
+          "wall_seconds": 0.012490799999795854,
+          "peak_rss_bytes": 5373952,
+          "runs": [
+            {
+              "wall_seconds": 0.012490799999795854,
+              "peak_rss_bytes": 5373952,
+              "parity_failed_frames": 3
+            }
+          ],
+          "parity_failed_frames": 3,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 0.012798600015230477,
+          "peak_rss_bytes": 5373952,
+          "runs": [
+            {
+              "wall_seconds": 0.012798600015230477,
+              "peak_rss_bytes": 5373952,
+              "parity_failed_frames": 3
+            }
+          ],
+          "parity_failed_frames": 3,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 0.9648979923056987,
+      "old_v15_over_opt_v15": 0.9759504934080027,
+      "target_opt_v15_over_v14": null,
+      "target_met": null
+    },
+    {
+      "fixture": "nonsys48",
+      "mode": "default",
+      "qaia_threads": null,
+      "bits_compared": 768,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 0.00635599996894598,
+          "peak_rss_bytes": 5943296,
+          "runs": [
+            {
+              "wall_seconds": 0.00635599996894598,
+              "peak_rss_bytes": 5943296,
+              "parity_failed_frames": 3
+            }
+          ],
+          "parity_failed_frames": 3,
+          "bit_mismatches_vs_reference": 0
+        },
+        "old_v15": {
+          "wall_seconds": 0.008577500004321337,
+          "peak_rss_bytes": 5505024,
+          "runs": [
+            {
+              "wall_seconds": 0.008577500004321337,
+              "peak_rss_bytes": 5505024,
+              "parity_failed_frames": 3
+            }
+          ],
+          "parity_failed_frames": 3,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 0.006432899972423911,
+          "peak_rss_bytes": 5984256,
+          "runs": [
+            {
+              "wall_seconds": 0.006432899972423911,
+              "peak_rss_bytes": 5984256,
+              "parity_failed_frames": 3
+            }
+          ],
+          "parity_failed_frames": 3,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 1.0120988048857218,
+      "old_v15_over_opt_v15": 1.3333799749865134,
+      "target_opt_v15_over_v14": null,
+      "target_met": null
+    },
+    {
+      "fixture": "carrier",
+      "mode": "single",
+      "qaia_threads": "1",
+      "bits_compared": 1944000,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 21.766034500091337,
+          "peak_rss_bytes": 42467328,
+          "runs": [
+            {
+              "wall_seconds": 21.766034500091337,
+              "peak_rss_bytes": 42467328,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "old_v15": {
+          "wall_seconds": 20.756069299997762,
+          "peak_rss_bytes": 19329024,
+          "runs": [
+            {
+              "wall_seconds": 20.756069299997762,
+              "peak_rss_bytes": 19329024,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 21.023450799984857,
+          "peak_rss_bytes": 19345408,
+          "runs": [
+            {
+              "wall_seconds": 21.023450799984857,
+              "peak_rss_bytes": 19345408,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 0.9658833720904301,
+      "old_v15_over_opt_v15": 0.9872817501498238,
+      "target_opt_v15_over_v14": null,
+      "target_met": null
+    },
+    {
+      "fixture": "carrier",
+      "mode": "default",
+      "qaia_threads": null,
+      "bits_compared": 1944000,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 1.4676670000189915,
+          "peak_rss_bytes": 98983936,
+          "runs": [
+            {
+              "wall_seconds": 1.455705999978818,
+              "peak_rss_bytes": 98983936,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.4676670000189915,
+              "peak_rss_bytes": 98861056,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.4709837000118569,
+              "peak_rss_bytes": 98832384,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "old_v15": {
+          "wall_seconds": 1.5143770999275148,
+          "peak_rss_bytes": 78032896,
+          "runs": [
+            {
+              "wall_seconds": 1.5509691999759525,
+              "peak_rss_bytes": 78032896,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.5143770999275148,
+              "peak_rss_bytes": 78016512,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.4976248000748456,
+              "peak_rss_bytes": 78004224,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 1.42794209998101,
+          "peak_rss_bytes": 109477888,
+          "runs": [
+            {
+              "wall_seconds": 1.4311859000008553,
+              "peak_rss_bytes": 109420544,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.416701199952513,
+              "peak_rss_bytes": 109359104,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.42794209998101,
+              "peak_rss_bytes": 109477888,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 0.9729333016021566,
+      "old_v15_over_opt_v15": 1.0605311657578094,
+      "target_opt_v15_over_v14": null,
+      "target_met": null
+    },
+    {
+      "fixture": "active9",
+      "mode": "single",
+      "qaia_threads": "1",
+      "bits_compared": 1944000,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 22.68098269996699,
+          "peak_rss_bytes": 42471424,
+          "runs": [
+            {
+              "wall_seconds": 22.68098269996699,
+              "peak_rss_bytes": 42471424,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 3309
+        },
+        "old_v15": {
+          "wall_seconds": 38.271085800020956,
+          "peak_rss_bytes": 19296256,
+          "runs": [
+            {
+              "wall_seconds": 38.271085800020956,
+              "peak_rss_bytes": 19296256,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 38.37837639998179,
+          "peak_rss_bytes": 19304448,
+          "runs": [
+            {
+              "wall_seconds": 38.37837639998179,
+              "peak_rss_bytes": 19304448,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 1.6920949549526196,
+      "old_v15_over_opt_v15": 0.9972043997160629,
+      "target_opt_v15_over_v14": 1.9,
+      "target_met": true
+    },
+    {
+      "fixture": "active9",
+      "mode": "default",
+      "qaia_threads": null,
+      "bits_compared": 1944000,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 1.531337199965492,
+          "peak_rss_bytes": 99041280,
+          "runs": [
+            {
+              "wall_seconds": 1.523711199988611,
+              "peak_rss_bytes": 98914304,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.531337199965492,
+              "peak_rss_bytes": 98885632,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.5760165000101551,
+              "peak_rss_bytes": 99041280,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 3309
+        },
+        "old_v15": {
+          "wall_seconds": 2.8145836000330746,
+          "peak_rss_bytes": 78004224,
+          "runs": [
+            {
+              "wall_seconds": 2.7482569999992847,
+              "peak_rss_bytes": 78004224,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 2.8145836000330746,
+              "peak_rss_bytes": 77975552,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 2.8267548999283463,
+              "peak_rss_bytes": 78004224,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 2.5678751999512315,
+          "peak_rss_bytes": 109387776,
+          "runs": [
+            {
+              "wall_seconds": 2.5088787999702618,
+              "peak_rss_bytes": 109387776,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 2.582732400042005,
+              "peak_rss_bytes": 109363200,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 2.5678751999512315,
+              "peak_rss_bytes": 109359104,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 1.6768842290313966,
+      "old_v15_over_opt_v15": 1.0960749183163296,
+      "target_opt_v15_over_v14": null,
+      "target_met": null
+    },
+    {
+      "fixture": "active8",
+      "mode": "single",
+      "qaia_threads": "1",
+      "bits_compared": 1944000,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 22.649043999961577,
+          "peak_rss_bytes": 42397696,
+          "runs": [
+            {
+              "wall_seconds": 22.649043999961577,
+              "peak_rss_bytes": 42397696,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 70184
+        },
+        "old_v15": {
+          "wall_seconds": 36.1453196000075,
+          "peak_rss_bytes": 19222528,
+          "runs": [
+            {
+              "wall_seconds": 36.1453196000075,
+              "peak_rss_bytes": 19222528,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 8
+        },
+        "opt_v15": {
+          "wall_seconds": 36.35982119990513,
+          "peak_rss_bytes": 19210240,
+          "runs": [
+            {
+              "wall_seconds": 36.35982119990513,
+              "peak_rss_bytes": 19210240,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 8
+        }
+      },
+      "opt_v15_over_v14": 1.6053578773553008,
+      "old_v15_over_opt_v15": 0.9941005870540918,
+      "target_opt_v15_over_v14": 1.9,
+      "target_met": true
+    },
+    {
+      "fixture": "active8",
+      "mode": "default",
+      "qaia_threads": null,
+      "bits_compared": 1944000,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 1.5213635999243706,
+          "peak_rss_bytes": 98848768,
+          "runs": [
+            {
+              "wall_seconds": 1.490408599958755,
+              "peak_rss_bytes": 98799616,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.5276242999825627,
+              "peak_rss_bytes": 98848768,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.5213635999243706,
+              "peak_rss_bytes": 98811904,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 70184
+        },
+        "old_v15": {
+          "wall_seconds": 2.5389302000403404,
+          "peak_rss_bytes": 77979648,
+          "runs": [
+            {
+              "wall_seconds": 2.5307323000160977,
+              "peak_rss_bytes": 77979648,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 2.5389302000403404,
+              "peak_rss_bytes": 77901824,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 2.5661232999991626,
+              "peak_rss_bytes": 77897728,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 8
+        },
+        "opt_v15": {
+          "wall_seconds": 2.412094800034538,
+          "peak_rss_bytes": 109494272,
+          "runs": [
+            {
+              "wall_seconds": 2.3643848999636248,
+              "peak_rss_bytes": 109494272,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 2.412094800034538,
+              "peak_rss_bytes": 109404160,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 2.417235199944116,
+              "peak_rss_bytes": 109387776,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 8
+        }
+      },
+      "opt_v15_over_v14": 1.5854821294228723,
+      "old_v15_over_opt_v15": 1.0525830908486624,
+      "target_opt_v15_over_v14": null,
+      "target_met": null
+    },
+    {
+      "fixture": "active8_b100",
+      "mode": "default",
+      "qaia_threads": null,
+      "bits_compared": 388800,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 0.36690909997560084,
+          "peak_rss_bytes": 72515584,
+          "runs": [
+            {
+              "wall_seconds": 0.36690909997560084,
+              "peak_rss_bytes": 72491008,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 0.3550476001109928,
+              "peak_rss_bytes": 72515584,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 0.3740951999789104,
+              "peak_rss_bytes": 72474624,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 18286
+        },
+        "old_v15": {
+          "wall_seconds": 1.3894281999673694,
+          "peak_rss_bytes": 47038464,
+          "runs": [
+            {
+              "wall_seconds": 1.3830652999458835,
+              "peak_rss_bytes": 47038464,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.3894281999673694,
+              "peak_rss_bytes": 46985216,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 1.3922686000587419,
+              "peak_rss_bytes": 47005696,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 0.5356969999847934,
+          "peak_rss_bytes": 83038208,
+          "runs": [
+            {
+              "wall_seconds": 0.5830458999844268,
+              "peak_rss_bytes": 83005440,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 0.5279015999985859,
+              "peak_rss_bytes": 82989056,
+              "parity_failed_frames": 0
+            },
+            {
+              "wall_seconds": 0.5356969999847934,
+              "peak_rss_bytes": 83038208,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 1.4600264752779823,
+      "old_v15_over_opt_v15": 2.593682996184057,
+      "target_opt_v15_over_v14": 2.0,
+      "target_met": true
+    },
+    {
+      "fixture": "active8_task29_seed",
+      "mode": "single",
+      "qaia_threads": "1",
+      "bits_compared": 1944000,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 22.653567099943757,
+          "peak_rss_bytes": 42397696,
+          "runs": [
+            {
+              "wall_seconds": 22.653567099943757,
+              "peak_rss_bytes": 42397696,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 73856
+        },
+        "old_v15": {
+          "wall_seconds": 36.098156700027175,
+          "peak_rss_bytes": 19202048,
+          "runs": [
+            {
+              "wall_seconds": 36.098156700027175,
+              "peak_rss_bytes": 19202048,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 36.559772700071335,
+          "peak_rss_bytes": 19247104,
+          "runs": [
+            {
+              "wall_seconds": 36.559772700071335,
+              "peak_rss_bytes": 19247104,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 1.6138638360473527,
+      "old_v15_over_opt_v15": 0.9873736632929543,
+      "target_opt_v15_over_v14": 1.9,
+      "target_met": true
+    },
+    {
+      "fixture": "active8_task29_seed",
+      "mode": "default",
+      "qaia_threads": null,
+      "bits_compared": 1944000,
+      "bit_mismatches_vs_old_v15": 0,
+      "measurements": {
+        "v14": {
+          "wall_seconds": 1.4904847000725567,
+          "peak_rss_bytes": 98848768,
+          "runs": [
+            {
+              "wall_seconds": 1.4904847000725567,
+              "peak_rss_bytes": 98848768,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 73856
+        },
+        "old_v15": {
+          "wall_seconds": 2.500750200008042,
+          "peak_rss_bytes": 77930496,
+          "runs": [
+            {
+              "wall_seconds": 2.500750200008042,
+              "peak_rss_bytes": 77930496,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        },
+        "opt_v15": {
+          "wall_seconds": 2.359632999985479,
+          "peak_rss_bytes": 109363200,
+          "runs": [
+            {
+              "wall_seconds": 2.359632999985479,
+              "peak_rss_bytes": 109363200,
+              "parity_failed_frames": 0
+            }
+          ],
+          "parity_failed_frames": 0,
+          "bit_mismatches_vs_reference": 0
+        }
+      },
+      "opt_v15_over_v14": 1.5831313128344169,
+      "old_v15_over_opt_v15": 1.0598047238801254,
+      "target_opt_v15_over_v14": null,
+      "target_met": null
+    }
+  ],
+  "powf_comparison": {
+    "fixture": "active9",
+    "qaia_threads": "1",
+    "powf": {
+      "runs": [
+        {
+          "wall_seconds": 38.33741939999163,
+          "peak_rss_bytes": 19304448,
+          "parity_failed_frames": 0
+        },
+        {
+          "wall_seconds": 38.31017970002722,
+          "peak_rss_bytes": 19304448,
+          "parity_failed_frames": 0
+        }
+      ],
+      "median_wall_seconds": 38.323799550009426
+    },
+    "ln_exp": {
+      "runs": [
+        {
+          "wall_seconds": 36.94143119989894,
+          "peak_rss_bytes": 19738624,
+          "parity_failed_frames": 0
+        },
+        {
+          "wall_seconds": 36.69391159992665,
+          "peak_rss_bytes": 19292160,
+          "parity_failed_frames": 0
+        }
+      ],
+      "median_wall_seconds": 36.8176713999128,
+      "mismatches_vs_reference": 0,
+      "mismatches_vs_old_v15": 0
+    },
+    "ln_exp_over_powf": 0.960699926213442,
+    "selected": "powf",
+    "rw8_initial_seed_alignment": {
+      "runs": [
+        {
+          "wall_seconds": 35.00632259994745,
+          "peak_rss_bytes": 19214336,
+          "parity_failed_frames": 0
+        }
+      ],
+      "bit_mismatches_vs_reference": 8,
+      "bit_mismatches_vs_old_v15": 0
+    },
+    "reason": "ln/exp failed the zero-mismatch reference gate on the initial rw8 test fixture."
+  },
+  "ffi": {
+    "alignment": [
+      {
+        "fixture": "sample",
+        "mode": "single",
+        "bits_compared": 14,
+        "bit_mismatches_vs_old_v15": 0
+      },
+      {
+        "fixture": "sample",
+        "mode": "default",
+        "bits_compared": 14,
+        "bit_mismatches_vs_old_v15": 0
+      },
+      {
+        "fixture": "sys648",
+        "mode": "single",
+        "bits_compared": 10368,
+        "bit_mismatches_vs_old_v15": 0
+      },
+      {
+        "fixture": "sys648",
+        "mode": "default",
+        "bits_compared": 10368,
+        "bit_mismatches_vs_old_v15": 0
+      },
+      {
+        "fixture": "nonsys48",
+        "mode": "single",
+        "bits_compared": 768,
+        "bit_mismatches_vs_old_v15": 0
+      },
+      {
+        "fixture": "nonsys48",
+        "mode": "default",
+        "bits_compared": 768,
+        "bit_mismatches_vs_old_v15": 0
+      },
+      {
+        "fixture": "active8_b100",
+        "mode": "default",
+        "bits_compared": 388800,
+        "bit_mismatches_vs_old_v15": 0
+      }
+    ],
+    "empty_batch_ok": true
+  },
+  "alignment": {
+    "bits_compared_per_comparison": 15963100,
+    "bit_mismatches_vs_reference": 16,
+    "bit_mismatches_vs_old_v15": 0,
+    "old_v15_bit_mismatches_vs_reference": 16,
+    "sample_answer_bit_mismatches": 0,
+    "systematic_parity_failed_frames": 0
+  },
+  "reference_diagnostic": {
+    "fixture": "active8",
+    "seed": 21264033,
+    "frame_start_index": 312,
+    "frames": 8,
+    "native_vs_cpu_bit_mismatches": 8,
+    "cuda_vs_cpu_bit_mismatches": 0,
+    "cuda_mismatch_frame_indices": [
+      318
+    ]
+  },
+  "task29_seed_matrix": {
+    "fixtures": 7,
+    "configurations": 13,
+    "bits_compared_per_comparison": 12075100,
+    "bit_mismatches_vs_reference": 0,
+    "bit_mismatches_vs_old_v15": 0,
+    "active_rw8_follow_up_seed": 21261131
+  },
+  "all_runtime_targets_met": true
+}

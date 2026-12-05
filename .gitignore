@@ -1,0 +1,25 @@
+# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled binaries and debug symbols
+*.exe
+*.pdb
+
+# Temporary benchmark, probe, and work directories
+.task*/
+.parity_buckets/
+.cache_main_*
+*.pid
+
+# Large competition test datasets and archives
+publish_20261125/
+publish_20261125.zip
+publish.in
+publish.ans
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+[
+  {
+    "Hash": "D217FC111F148D0393B14EBBB72D01CEE36AC8FC1005E534E6AEC33C9AD347E8",
+    "Path": "D:\\Project\\竞赛\\LDPC Decoding Algorithm Based on QAIA\\publish.in"
+  },
+  {
+    "Hash": "BA52763CC60F3ED6F5A4F3E52A5FC7274BDF735F03E362EC28BEF777B863AC6F",
+    "Path": "D:\\Project\\竞赛\\LDPC Decoding Algorithm Based on QAIA\\publish.ans"
+  },
+  {
+    "Hash": "582F72EB9ACC6AEC7FDA204067AE5C691F0F471B43B6A50776B377C967063907",
+    "Path": "D:\\Project\\竞赛\\LDPC Decoding Algorithm Based on QAIA\\publish_20261125.zip"
+  },
+  {
+    "Hash": "93E0A3E7C2EFAE2AC673967308532B51A943CA4BBAFC7DE6A28EB5493E0FE033",
+    "Path": "D:\\Project\\竞赛\\LDPC Decoding Algorithm Based on QAIA\\weights\\params_v1.json"
+  },
+  {
+    "Hash": "2413B1B7BC2461D233FCF068D6A5FA5BD240422D9118A3EE83260F1A34791692",
+    "Path": "D:\\Project\\竞赛\\LDPC Decoding Algorithm Based on QAIA\\weights\\params_v2.json"
+  },
+  {
+    "Hash": "838E91B47A53FDA00EFDD7EF57FBA9E5B02EED28B05C472F42C7BC8B80957EE8",
+    "Path": "D:\\Project\\竞赛\\LDPC Decoding Algorithm Based on QAIA\\submission\\main_v1.rs"
+  },
+  {
+    "Hash": "DAEC58A8F864F8B55036083342CDB260BD6C2554FCAD0EDBC967E5F5CD8C142F",
+    "Path": "D:\\Project\\竞赛\\LDPC Decoding Algorithm Based on QAIA\\submission\\main_v2.rs"
+  }
+]

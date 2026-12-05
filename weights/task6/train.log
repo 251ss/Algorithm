@@ -1,0 +1,365 @@
+GPU=NVIDIA GeForce RTX 5080 torch=2.11.0+cu128 stage=train
+DONE 1/28 N648_K324_low: step=0 delta=+1.47754
+DONE 2/28 N648_K324_mid: step=1000 delta=+3.97272
+DONE 3/28 N648_K324_high: step=1000 delta=+1.98933
+DONE 4/28 N648_K432_low: step=0 delta=+0.66208
+DONE 5/28 N648_K432_mid: step=1500 delta=+2.20359
+DONE 6/28 N648_K432_high: step=2000 delta=+8.54950
+DONE 7/28 N648_K486_all: step=50 delta=+0.24957
+DONE 8/28 N1296_K648_low: step=300 delta=+1.37043
+DONE 9/28 N1296_K648_mid: step=1200 delta=+1.66999
+DONE 10/28 N1296_K648_high: step=1200 delta=+2.62997
+DONE 11/28 N1296_K864_low: step=900 delta=+0.07627
+DONE 12/28 N1296_K864_mid: step=600 delta=+1.38024
+DONE 13/28 N1296_K864_high: step=100 delta=+3.38548
+DONE 14/28 N1296_K972_all: step=900 delta=+0.18409
+TRAIN 15/28 N1944_K972_low warm_start=N1296_K648_low steps=1200
+  checkpoint step=   0 val_score=85.17443 val_errors=6930 best_score=85.17443 (best_step=0)
+  checkpoint step=  50 val_score=84.42620 val_errors=7346 best_score=85.17443 (best_step=0)
+  checkpoint step= 100 val_score=85.15142 val_errors=7060 best_score=85.17443 (best_step=0)
+  checkpoint step= 300 val_score=84.73102 val_errors=7144 best_score=85.17443 (best_step=0)
+  checkpoint step= 600 val_score=84.79222 val_errors=7085 best_score=85.17443 (best_step=0)
+  checkpoint step= 900 val_score=85.26669 val_errors=6988 best_score=85.26669 (best_step=900)
+  checkpoint step=1200 val_score=85.07551 val_errors=6976 best_score=85.26669 (best_step=900)
+    grid sx=2.20 sy=0.85 kappa=0.65: score=85.2667 errors=6988, infer=0.32s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=84.6243 errors=7208, infer=0.34s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=84.6198 errors=7215, infer=0.32s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=84.7272 errors=7165, infer=0.33s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=84.7165 errors=7166, infer=0.37s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=84.8076 errors=7126, infer=0.34s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=84.8979 errors=7083, infer=0.33s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=84.9800 errors=7037, infer=0.33s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=84.9491 errors=7044, infer=0.35s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=84.8496 errors=7064, infer=0.33s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=84.8874 errors=7068, infer=0.35s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=84.8822 errors=7091, infer=0.33s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=84.8078 errors=7116, infer=0.33s
+    grid sx=2.20 sy=0.75 kappa=0.25: score=85.2138 errors=7018, infer=0.33s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=84.8511 errors=7085, infer=0.32s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=85.0674 errors=7022, infer=0.32s
+DONE 15/28 N1944_K972_low: step=900 delta=+0.89205
+TRAIN 16/28 N1944_K972_mid warm_start=N1296_K648_mid steps=1200
+  checkpoint step=   0 val_score=97.28239 val_errors=7477 best_score=97.28239 (best_step=0)
+  checkpoint step=  50 val_score=97.43493 val_errors=7514 best_score=97.43493 (best_step=50)
+  checkpoint step= 100 val_score=98.14508 val_errors=7323 best_score=98.14508 (best_step=100)
+  checkpoint step= 300 val_score=97.87404 val_errors=7352 best_score=98.14508 (best_step=100)
+  checkpoint step= 600 val_score=98.07949 val_errors=7212 best_score=98.14508 (best_step=100)
+  checkpoint step= 900 val_score=97.25095 val_errors=7343 best_score=98.14508 (best_step=100)
+  checkpoint step=1200 val_score=96.92535 val_errors=7301 best_score=98.14508 (best_step=100)
+    grid sx=2.20 sy=0.75 kappa=0.25: score=98.1451 errors=7323, infer=0.60s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=95.9329 errors=7779, infer=0.51s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=95.9140 errors=7746, infer=0.56s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=96.1159 errors=7692, infer=0.50s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=96.1660 errors=7691, infer=0.58s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=96.3424 errors=7626, infer=0.51s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=97.0330 errors=7486, infer=0.54s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=97.4517 errors=7468, infer=0.54s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=97.4752 errors=7451, infer=0.53s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=97.4222 errors=7537, infer=0.51s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=97.4006 errors=7528, infer=0.53s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=97.2124 errors=7461, infer=0.50s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=96.4187 errors=7611, infer=0.46s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=97.6712 errors=7372, infer=0.43s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=96.8662 errors=7531, infer=0.52s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=97.4763 errors=7446, infer=0.53s
+DONE 16/28 N1944_K972_mid: step=100 delta=+2.96469
+TRAIN 17/28 N1944_K972_high warm_start=N1296_K648_high steps=1200
+  checkpoint step=   0 val_score=87.29974 val_errors=19190 best_score=87.29974 (best_step=0)
+  checkpoint step=  50 val_score=87.41899 val_errors=19490 best_score=87.41899 (best_step=50)
+  checkpoint step= 100 val_score=88.29341 val_errors=19082 best_score=88.29341 (best_step=100)
+  checkpoint step= 300 val_score=87.18095 val_errors=19228 best_score=88.29341 (best_step=100)
+  checkpoint step= 600 val_score=86.77457 val_errors=19209 best_score=88.29341 (best_step=100)
+  checkpoint step= 900 val_score=87.39671 val_errors=19248 best_score=88.29341 (best_step=100)
+  checkpoint step=1200 val_score=88.17367 val_errors=19021 best_score=88.29341 (best_step=100)
+    grid sx=2.20 sy=0.75 kappa=0.25: score=88.2934 errors=19082, infer=0.47s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=85.3597 errors=20089, infer=0.49s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=85.6141 errors=20041, infer=0.52s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=86.0513 errors=19786, infer=0.49s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=86.0404 errors=19778, infer=0.48s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=86.7040 errors=19614, infer=0.49s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=87.3529 errors=19314, infer=0.50s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=87.9608 errors=19261, infer=0.46s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=87.8310 errors=19252, infer=0.46s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=87.2287 errors=19532, infer=0.50s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=87.2448 errors=19462, infer=0.50s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=87.3868 errors=19300, infer=0.53s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=86.7581 errors=19530, infer=0.49s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=88.2556 errors=19182, infer=0.61s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=87.0605 errors=19455, infer=0.44s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=87.6614 errors=19362, infer=0.50s
+DONE 17/28 N1944_K972_high: step=100 delta=+3.62723
+TRAIN 18/28 N1944_K1296_low warm_start=N1296_K864_low steps=1200
+  checkpoint step=   0 val_score=76.64532 val_errors=10828 best_score=76.64532 (best_step=0)
+  checkpoint step=  50 val_score=76.63887 val_errors=10880 best_score=76.64532 (best_step=0)
+  checkpoint step= 100 val_score=76.66799 val_errors=10783 best_score=76.66799 (best_step=100)
+  checkpoint step= 300 val_score=76.63551 val_errors=10819 best_score=76.66799 (best_step=100)
+  checkpoint step= 600 val_score=76.83657 val_errors=10717 best_score=76.83657 (best_step=600)
+  checkpoint step= 900 val_score=76.70382 val_errors=10747 best_score=76.83657 (best_step=600)
+  checkpoint step=1200 val_score=76.82032 val_errors=10680 best_score=76.83657 (best_step=600)
+    grid sx=1.60 sy=0.60 kappa=0.40: score=76.8366 errors=10717, infer=0.46s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=76.7428 errors=10728, infer=0.37s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=76.7744 errors=10712, infer=0.55s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=76.8690 errors=10680, infer=0.45s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=76.8573 errors=10694, infer=0.49s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=76.7690 errors=10736, infer=0.39s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=76.7669 errors=10708, infer=0.34s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=76.7805 errors=10713, infer=0.45s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=77.0019 errors=10632, infer=0.54s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=76.8885 errors=10703, infer=0.44s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=76.6593 errors=10773, infer=0.41s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=76.9335 errors=10645, infer=0.53s
+    grid sx=2.20 sy=0.75 kappa=0.25: score=76.8200 errors=10738, infer=0.49s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=76.7549 errors=10726, infer=0.36s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=76.7952 errors=10721, infer=0.41s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=76.8612 errors=10711, infer=0.41s
+DONE 18/28 N1944_K1296_low: step=600 delta=+0.19661
+TRAIN 19/28 N1944_K1296_mid warm_start=N1296_K864_mid steps=1200
+  checkpoint step=   0 val_score=92.35262 val_errors=5159 best_score=92.35262 (best_step=0)
+  checkpoint step=  50 val_score=92.20421 val_errors=5200 best_score=92.35262 (best_step=0)
+  checkpoint step= 100 val_score=92.33240 val_errors=5137 best_score=92.35262 (best_step=0)
+  checkpoint step= 300 val_score=92.49405 val_errors=5115 best_score=92.49405 (best_step=300)
+  checkpoint step= 600 val_score=92.31420 val_errors=5113 best_score=92.49405 (best_step=300)
+  checkpoint step= 900 val_score=92.57795 val_errors=5104 best_score=92.57795 (best_step=900)
+  checkpoint step=1200 val_score=92.52033 val_errors=5116 best_score=92.57795 (best_step=900)
+    grid sx=1.60 sy=0.60 kappa=0.80: score=92.5779 errors=5104, infer=0.56s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=92.1072 errors=5178, infer=0.43s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=92.8688 errors=5077, infer=0.43s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=92.6307 errors=5082, infer=0.45s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=92.7543 errors=5038, infer=0.45s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=92.6058 errors=5095, infer=0.50s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=92.4908 errors=5103, infer=0.41s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=92.7697 errors=5073, infer=0.48s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=92.5097 errors=5152, infer=0.42s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=92.2739 errors=5166, infer=0.44s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=92.3210 errors=5141, infer=0.58s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=92.7183 errors=5082, infer=0.39s
+    grid sx=2.20 sy=0.75 kappa=0.25: score=92.1628 errors=5167, infer=0.37s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=92.2955 errors=5191, infer=0.43s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=92.8563 errors=5054, infer=0.46s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=92.5274 errors=5148, infer=0.42s
+DONE 19/28 N1944_K1296_mid: step=900 delta=+1.31933
+TRAIN 20/28 N1944_K1296_high warm_start=N1296_K864_high steps=1200
+  checkpoint step=   0 val_score=116.35030 val_errors=2741 best_score=116.35030 (best_step=0)
+  checkpoint step=  50 val_score=116.63429 val_errors=2921 best_score=116.63429 (best_step=50)
+  checkpoint step= 100 val_score=116.37833 val_errors=2773 best_score=116.63429 (best_step=50)
+  checkpoint step= 300 val_score=116.12937 val_errors=2760 best_score=116.63429 (best_step=50)
+  checkpoint step= 600 val_score=116.69311 val_errors=2687 best_score=116.69311 (best_step=600)
+  checkpoint step= 900 val_score=117.33343 val_errors=2705 best_score=117.33343 (best_step=900)
+  checkpoint step=1200 val_score=117.54073 val_errors=2633 best_score=117.54073 (best_step=1200)
+    grid sx=1.15 sy=0.45 kappa=1.10: score=117.5407 errors=2633, infer=0.49s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=117.2361 errors=2511, infer=0.52s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=118.2781 errors=2302, infer=0.53s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=118.8902 errors=2389, infer=0.44s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=118.7878 errors=2364, infer=0.48s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=117.4425 errors=2600, infer=0.58s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=117.4886 errors=2626, infer=0.49s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=116.0170 errors=2679, infer=0.51s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=116.0407 errors=2677, infer=0.53s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=116.6910 errors=2641, infer=0.47s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=117.2247 errors=2655, infer=0.46s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=117.1746 errors=2621, infer=0.53s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=117.9578 errors=2555, infer=0.50s
+    grid sx=2.20 sy=0.75 kappa=0.25: score=116.1984 errors=2668, infer=0.45s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=115.7316 errors=2692, infer=0.54s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=117.3372 errors=2661, infer=0.39s
+DONE 20/28 N1944_K1296_high: step=1200 delta=+5.28752
+TRAIN 21/28 N1944_K1458_all warm_start=N1296_K972_all steps=1200
+  checkpoint step=   0 val_score=88.79831 val_errors=6455 best_score=88.79831 (best_step=0)
+  checkpoint step=  50 val_score=88.54028 val_errors=6503 best_score=88.79831 (best_step=0)
+  checkpoint step= 100 val_score=88.54438 val_errors=6497 best_score=88.79831 (best_step=0)
+  checkpoint step= 300 val_score=88.71976 val_errors=6480 best_score=88.79831 (best_step=0)
+  checkpoint step= 600 val_score=88.75391 val_errors=6442 best_score=88.79831 (best_step=0)
+  checkpoint step= 900 val_score=88.86326 val_errors=6422 best_score=88.86326 (best_step=900)
+  checkpoint step=1200 val_score=88.88945 val_errors=6408 best_score=88.88945 (best_step=1200)
+    grid sx=0.10 sy=0.03 kappa=0.40: score=88.8894 errors=6408, infer=0.44s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=88.9555 errors=6390, infer=0.40s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=88.5447 errors=6578, infer=0.44s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=88.4921 errors=6590, infer=0.47s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=88.0793 errors=6760, infer=0.45s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=86.7928 errors=7169, infer=0.53s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=87.1432 errors=6999, infer=0.44s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=87.4775 errors=6910, infer=0.44s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=87.8488 errors=6795, infer=0.37s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=87.7186 errors=6858, infer=0.41s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=86.7136 errors=7184, infer=0.52s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=87.7271 errors=6796, infer=0.45s
+    grid sx=2.20 sy=0.75 kappa=0.25: score=87.5595 errors=6895, infer=0.49s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=87.3260 errors=6919, infer=0.49s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=87.2999 errors=6965, infer=0.46s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=87.7802 errors=6835, infer=0.52s
+DONE 21/28 N1944_K1458_all: step=1200 delta=+0.21869
+TRAIN 22/28 N3888_K1944_low warm_start=N1944_K972_low steps=1200
+  checkpoint step=   0 val_score=85.99562 val_errors=13609 best_score=85.99562 (best_step=0)
+  checkpoint step=  50 val_score=85.31279 val_errors=14232 best_score=85.99562 (best_step=0)
+  checkpoint step= 100 val_score=85.75890 val_errors=13722 best_score=85.99562 (best_step=0)
+  checkpoint step= 300 val_score=86.32819 val_errors=13362 best_score=86.32819 (best_step=300)
+  checkpoint step= 600 val_score=86.28776 val_errors=13467 best_score=86.32819 (best_step=300)
+  checkpoint step= 900 val_score=86.39420 val_errors=13181 best_score=86.39420 (best_step=900)
+  checkpoint step=1200 val_score=86.41068 val_errors=13267 best_score=86.41068 (best_step=1200)
+    grid sx=2.20 sy=0.85 kappa=0.65: score=86.4107 errors=13267, infer=0.78s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=85.9218 errors=13610, infer=0.82s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=85.9527 errors=13583, infer=0.85s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=86.0399 errors=13526, infer=0.88s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=86.0120 errors=13570, infer=0.85s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=86.1886 errors=13440, infer=0.81s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=86.2447 errors=13422, infer=0.81s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=86.2948 errors=13364, infer=0.93s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=86.2952 errors=13388, infer=0.82s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=86.3763 errors=13192, infer=0.67s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=86.3820 errors=13281, infer=0.66s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=86.2064 errors=13453, infer=0.67s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=86.1728 errors=13448, infer=0.68s
+    grid sx=2.20 sy=0.75 kappa=0.25: score=86.4439 errors=13216, infer=0.79s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=86.2312 errors=13382, infer=0.78s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=86.3643 errors=13265, infer=0.74s
+DONE 22/28 N3888_K1944_low: step=1200 delta=+1.77472
+TRAIN 23/28 N3888_K1944_mid warm_start=N1944_K972_mid steps=1200
+  checkpoint step=   0 val_score=101.13630 val_errors=12070 best_score=101.13630 (best_step=0)
+  checkpoint step=  50 val_score=100.70303 val_errors=12125 best_score=101.13630 (best_step=0)
+  checkpoint step= 100 val_score=100.82184 val_errors=12369 best_score=101.13630 (best_step=0)
+  checkpoint step= 300 val_score=101.16531 val_errors=11903 best_score=101.16531 (best_step=300)
+  checkpoint step= 600 val_score=101.65373 val_errors=11486 best_score=101.65373 (best_step=600)
+  checkpoint step= 900 val_score=101.16884 val_errors=11471 best_score=101.65373 (best_step=600)
+  checkpoint step=1200 val_score=101.61178 val_errors=11559 best_score=101.65373 (best_step=600)
+    grid sx=2.20 sy=0.75 kappa=0.25: score=101.6537 errors=11486, infer=1.10s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=100.1869 errors=12912, infer=1.10s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=100.3300 errors=12708, infer=1.11s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=100.6393 errors=12480, infer=1.10s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=100.6073 errors=12510, infer=1.10s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=101.2238 errors=12171, infer=1.07s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=101.6232 errors=11706, infer=1.06s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=101.3799 errors=11575, infer=1.07s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=101.4344 errors=11546, infer=1.07s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=101.2674 errors=11765, infer=1.06s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=101.4272 errors=11677, infer=1.08s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=101.5901 errors=11714, infer=1.08s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=101.2616 errors=12154, infer=1.07s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=101.5778 errors=11522, infer=1.07s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=101.3092 errors=11804, infer=1.07s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=101.3828 errors=11744, infer=1.07s
+DONE 23/28 N3888_K1944_mid: step=600 delta=+3.10290
+TRAIN 24/28 N3888_K1944_high warm_start=N1944_K972_high steps=1200
+  checkpoint step=   0 val_score=92.56855 val_errors=37532 best_score=92.56855 (best_step=0)
+  checkpoint step=  50 val_score=92.10146 val_errors=37943 best_score=92.56855 (best_step=0)
+  checkpoint step= 100 val_score=91.57751 val_errors=38198 best_score=92.56855 (best_step=0)
+  checkpoint step= 300 val_score=92.10148 val_errors=37998 best_score=92.56855 (best_step=0)
+  checkpoint step= 600 val_score=88.58029 val_errors=40976 best_score=92.56855 (best_step=0)
+  checkpoint step= 900 val_score=91.85448 val_errors=37487 best_score=92.56855 (best_step=0)
+  checkpoint step=1200 val_score=91.99236 val_errors=37246 best_score=92.56855 (best_step=0)
+    grid sx=2.20 sy=0.75 kappa=0.25: score=92.5686 errors=37532, infer=1.48s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=90.4597 errors=38416, infer=1.50s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=90.8768 errors=38332, infer=1.49s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=91.5522 errors=38075, infer=1.50s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=91.5113 errors=38168, infer=1.50s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=91.7297 errors=37919, infer=1.51s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=92.0654 errors=37667, infer=1.58s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=92.3346 errors=37536, infer=1.52s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=92.3327 errors=37550, infer=1.43s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=92.2381 errors=37681, infer=1.43s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=92.3639 errors=37619, infer=1.45s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=91.9591 errors=37682, infer=1.42s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=91.8140 errors=37823, infer=1.48s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=92.6413 errors=37623, infer=1.54s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=91.8377 errors=37704, infer=1.51s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=92.2464 errors=37716, infer=1.46s
+DONE 24/28 N3888_K1944_high: step=0 delta=+2.67827
+TRAIN 25/28 N3888_K2592_low warm_start=N1944_K1296_low steps=1200
+  checkpoint step=   0 val_score=76.57396 val_errors=21427 best_score=76.57396 (best_step=0)
+  checkpoint step=  50 val_score=76.35953 val_errors=21638 best_score=76.57396 (best_step=0)
+  checkpoint step= 100 val_score=76.32614 val_errors=21649 best_score=76.57396 (best_step=0)
+  checkpoint step= 300 val_score=76.41492 val_errors=21565 best_score=76.57396 (best_step=0)
+  checkpoint step= 600 val_score=76.41994 val_errors=21591 best_score=76.57396 (best_step=0)
+  checkpoint step= 900 val_score=76.48120 val_errors=21560 best_score=76.57396 (best_step=0)
+  checkpoint step=1200 val_score=76.33889 val_errors=21686 best_score=76.57396 (best_step=0)
+    grid sx=1.60 sy=0.35 kappa=0.40: score=76.5740 errors=21427, infer=0.66s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=76.5133 errors=21509, infer=0.62s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=76.5370 errors=21462, infer=0.66s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=76.5174 errors=21452, infer=0.74s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=76.5046 errors=21470, infer=0.73s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=76.5427 errors=21427, infer=0.75s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=76.5916 errors=21404, infer=0.68s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=76.5827 errors=21409, infer=0.70s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=76.5847 errors=21392, infer=0.69s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=76.5294 errors=21447, infer=0.66s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=76.5487 errors=21427, infer=0.70s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=76.6276 errors=21379, infer=0.68s
+    grid sx=2.20 sy=0.75 kappa=0.25: score=76.4250 errors=21589, infer=0.63s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=76.4171 errors=21617, infer=0.67s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=76.5348 errors=21417, infer=0.70s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=76.5722 errors=21440, infer=0.67s
+DONE 25/28 N3888_K2592_low: step=0 delta=+0.29688
+TRAIN 26/28 N3888_K2592_mid warm_start=N1944_K1296_mid steps=1200
+  checkpoint step=   0 val_score=93.32652 val_errors=10085 best_score=93.32652 (best_step=0)
+  checkpoint step=  50 val_score=93.16742 val_errors=10246 best_score=93.32652 (best_step=0)
+  checkpoint step= 100 val_score=93.44329 val_errors=10075 best_score=93.44329 (best_step=100)
+  checkpoint step= 300 val_score=93.28062 val_errors=10069 best_score=93.44329 (best_step=100)
+  checkpoint step= 600 val_score=93.35788 val_errors=10032 best_score=93.44329 (best_step=100)
+  checkpoint step= 900 val_score=93.25764 val_errors=10145 best_score=93.44329 (best_step=100)
+  checkpoint step=1200 val_score=93.38284 val_errors=10092 best_score=93.44329 (best_step=100)
+    grid sx=0.25 sy=0.10 kappa=0.40: score=93.4433 errors=10075, infer=0.76s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=93.1784 errors=10192, infer=0.67s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=93.6068 errors=9989, infer=0.63s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=93.6757 errors=9974, infer=0.61s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=93.4076 errors=10048, infer=0.63s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=93.3081 errors=10159, infer=0.65s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=93.2441 errors=10157, infer=0.68s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=93.3018 errors=10174, infer=0.67s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=93.2275 errors=10203, infer=0.63s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=93.0145 errors=10246, infer=0.63s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=93.1977 errors=10170, infer=0.64s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=93.2946 errors=10093, infer=0.63s
+    grid sx=2.20 sy=0.75 kappa=0.25: score=93.1636 errors=10157, infer=0.62s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=93.2199 errors=10161, infer=0.62s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=93.2939 errors=10144, infer=0.62s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=93.2230 errors=10136, infer=0.67s
+DONE 26/28 N3888_K2592_mid: step=100 delta=+1.86887
+TRAIN 27/28 N3888_K2592_high warm_start=N1944_K1296_high steps=1200
+  checkpoint step=   0 val_score=120.06693 val_errors=4641 best_score=120.06693 (best_step=0)
+  checkpoint step=  50 val_score=120.14982 val_errors=4621 best_score=120.14982 (best_step=50)
+  checkpoint step= 100 val_score=120.00916 val_errors=4542 best_score=120.14982 (best_step=50)
+  checkpoint step= 300 val_score=120.16150 val_errors=4708 best_score=120.16150 (best_step=300)
+  checkpoint step= 600 val_score=120.81816 val_errors=4553 best_score=120.81816 (best_step=600)
+  checkpoint step= 900 val_score=120.78617 val_errors=4490 best_score=120.81816 (best_step=600)
+  checkpoint step=1200 val_score=121.43265 val_errors=4367 best_score=121.43265 (best_step=1200)
+    grid sx=0.55 sy=0.18 kappa=0.40: score=121.4326 errors=4367, infer=0.87s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=121.0475 errors=4157, infer=0.87s
+    grid sx=0.25 sy=0.10 kappa=0.40: score=121.9838 errors=3994, infer=0.95s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=121.6572 errors=4335, infer=0.89s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=120.8255 errors=4608, infer=0.92s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=120.6689 errors=4624, infer=0.90s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=120.4293 errors=4634, infer=0.85s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=120.5283 errors=4624, infer=0.92s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=120.7284 errors=4620, infer=0.85s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=120.4544 errors=4630, infer=0.89s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=120.4969 errors=4642, infer=0.89s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=120.5664 errors=4620, infer=0.89s
+    grid sx=2.20 sy=0.75 kappa=0.25: score=120.1598 errors=4645, infer=0.79s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=120.0290 errors=4658, infer=0.84s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=120.5088 errors=4625, infer=0.87s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=120.3407 errors=4626, infer=0.91s
+DONE 27/28 N3888_K2592_high: step=1200 delta=+4.30227
+TRAIN 28/28 N3888_K2916_all warm_start=N1944_K1458_all steps=1200
+  checkpoint step=   0 val_score=88.81584 val_errors=12992 best_score=88.81584 (best_step=0)
+  checkpoint step=  50 val_score=88.97303 val_errors=12880 best_score=88.97303 (best_step=50)
+  checkpoint step= 100 val_score=88.90206 val_errors=12949 best_score=88.97303 (best_step=50)
+  checkpoint step= 300 val_score=88.88831 val_errors=12902 best_score=88.97303 (best_step=50)
+  checkpoint step= 600 val_score=88.99636 val_errors=12978 best_score=88.99636 (best_step=600)
+  checkpoint step= 900 val_score=88.89274 val_errors=12946 best_score=88.99636 (best_step=600)
+  checkpoint step=1200 val_score=89.01198 val_errors=12890 best_score=89.01198 (best_step=1200)
+    grid sx=0.25 sy=0.10 kappa=0.40: score=89.0120 errors=12890, infer=0.76s
+    grid sx=0.10 sy=0.03 kappa=0.40: score=88.8371 errors=12939, infer=0.71s
+    grid sx=0.55 sy=0.18 kappa=0.40: score=88.6648 errors=13082, infer=0.79s
+    grid sx=0.55 sy=0.18 kappa=0.80: score=88.6779 errors=13077, infer=0.77s
+    grid sx=0.90 sy=0.35 kappa=0.40: score=87.7888 errors=13601, infer=0.88s
+    grid sx=0.90 sy=0.60 kappa=0.80: score=87.4303 errors=13876, infer=0.75s
+    grid sx=1.60 sy=0.60 kappa=0.40: score=88.0608 errors=13501, infer=0.72s
+    grid sx=1.60 sy=0.60 kappa=0.80: score=87.9493 errors=13465, infer=0.80s
+    grid sx=1.60 sy=0.35 kappa=0.40: score=88.2269 errors=13379, infer=0.88s
+    grid sx=1.60 sy=0.35 kappa=0.80: score=88.1826 errors=13409, infer=0.74s
+    grid sx=0.90 sy=0.60 kappa=0.40: score=87.7538 errors=13758, infer=0.70s
+    grid sx=0.90 sy=0.35 kappa=0.80: score=87.7761 errors=13618, infer=0.69s
+    grid sx=2.20 sy=0.75 kappa=0.25: score=88.3452 errors=13236, infer=0.77s
+    grid sx=2.20 sy=0.85 kappa=0.65: score=88.2850 errors=13309, infer=0.86s
+    grid sx=1.15 sy=0.45 kappa=1.10: score=87.5536 errors=13749, infer=0.75s
+    grid sx=1.80 sy=0.45 kappa=1.20: score=87.8406 errors=13589, infer=0.71s
+DONE 28/28 N3888_K2916_all: step=1200 delta=+0.06985

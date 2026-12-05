@@ -1,0 +1,34 @@
+Confirmatory seed=2026112811 H=72 score-delta=+11.278735
+Confirmatory seed=2026112812 H=72 score-delta=+7.475325
+Confirmatory seed=2026112813 H=72 score-delta=+2.332122
+Confirmatory seed=2026112814 H=72 score-delta=+8.199038
+{
+  "seeds": [
+    2026112811,
+    2026112812,
+    2026112813,
+    2026112814
+  ],
+  "counts": 288,
+  "bits": 53654400,
+  "weight_sha256": {
+    "v1": "93e0a3e7c2efae2ac673967308532b51a943ca4bbafc7de6a28eb5493e0fe033",
+    "v2": "2413b1b7bc2461d233fcf068d6a5fa5bd240422d9118a3ee83260f1a34791692"
+  },
+  "modes": {
+    "v1": {
+      "errors": 747876,
+      "score": 6591.507802311436
+    },
+    "v2": {
+      "errors": 707124,
+      "score": 6620.793022708569
+    }
+  },
+  "raw_score_delta": 29.28522039713319,
+  "equivalent_72_delta": 7.321305099283298,
+  "ci95_equivalent_72": [
+    4.465828441206648,
+    10.832105554244874
+  ]
+}

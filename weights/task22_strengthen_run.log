@@ -1,0 +1,27 @@
+(1296, 972, 'rw7', 'low') low: 1600 updates, loss -4.4048, 257.1s
+STRONG (1296, 972, 'rw7', 'low'): score 116.115 (snapshot 800)
+(1296, 972, 'rw7', 'high') high: 1600 updates, loss -6.1401, 257.3s
+(1296, 972, 'rw7', 'high') high: 1000 updates, loss -6.3137, 160.4s
+STRONG (1296, 972, 'rw7', 'high'): score 159.017 (snapshot 200)
+(648, 486, 'rw7', 'low') low: 600 updates, loss -4.3718, 89.1s
+STRONG (648, 486, 'rw7', 'low'): score 116.113 (snapshot 400)
+(648, 486, 'rw7', 'high') high: 600 updates, loss -6.3076, 89.2s
+STRONG (648, 486, 'rw7', 'high'): score 157.266 (snapshot 200)
+(1944, 1458, 'rw7', 'low') low: 500 updates, loss -4.4849, 80.5s
+STRONG (1944, 1458, 'rw7', 'low'): score 115.544 (snapshot 500)
+(1944, 1458, 'rw7', 'high') high: 500 updates, loss -6.0916, 80.7s
+STRONG (1944, 1458, 'rw7', 'high'): score 158.494 (snapshot 200)
+(3888, 2916, 'rw7', 'low') low: 450 updates, loss -4.4669, 81.1s
+STRONG (3888, 2916, 'rw7', 'low'): score 116.076 (snapshot 400)
+(3888, 2916, 'rw7', 'high') high: 450 updates, loss -6.0023, 81.6s
+STRONG (3888, 2916, 'rw7', 'high'): score 159.178 (snapshot 200)
+STRONG SELECT (1296, 972, 'rw7', 'low'): 116.254 vs v10 115.248 | mode 0 spread 0.0 sfc 0.0
+STRONG SELECT (1296, 972, 'rw7', 'high'): 159.589 vs v10 158.010 | mode 0 spread 1.5 sfc 3.0
+STRONG SELECT (648, 486, 'rw7', 'low'): 116.357 vs v10 115.432 | mode 0 spread 0.0 sfc 0.5
+STRONG SELECT (648, 486, 'rw7', 'high'): 157.759 vs v10 156.622 | mode 0 spread 2.0 sfc 0.0
+STRONG SELECT (1944, 1458, 'rw7', 'low'): 115.678 vs v10 114.862 | mode 0 spread 0.0 sfc 0.0
+STRONG SELECT (1944, 1458, 'rw7', 'high'): 158.764 vs v10 157.594 | mode 0 spread 1.5 sfc 2.0
+STRONG SELECT (3888, 2916, 'rw7', 'low'): 116.334 vs v10 115.457 | mode 0 spread 0.0 sfc 0.0
+STRONG SELECT (3888, 2916, 'rw7', 'high'): 159.329 vs v10 158.506 | mode 0 spread 1.0 sfc 2.5
+EXPORT main_v12.rs 293,921 bytes, -Dwarnings passed
+STRENGTHEN done in 31.1 min

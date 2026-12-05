@@ -1,0 +1,26 @@
+Task 22 phase 1 | NVIDIA GeForce RTX 5080
+SELECT (1296, 648, 'rw7', 'low'): 114.169 vs v10 100.880 | mode 0 spread 1.0 sfc 0.0
+SELECT (1296, 648, 'rw7', 'high'): 195.565 vs v10 187.001 | mode 3 spread 1.0 sfc 1.0
+SELECT (1296, 648, 'rw8', 'low'): 87.213 vs v10 80.208 | mode 0 spread 1.0 sfc 0.0
+SELECT (1296, 648, 'rw8', 'high'): 205.357 vs v10 195.181 | mode 0 spread 1.0 sfc 2.0
+SELECT (1296, 648, 'rw9', 'low'): 68.043 vs v10 65.240 | mode 0 spread 0.0 sfc 3.0
+SELECT (1296, 648, 'rw9', 'high'): 187.837 vs v10 171.552 | mode 0 spread 1.0 sfc 0.0
+SELECT (1296, 864, 'rw9', 'low'): 147.654 vs v10 134.266 | mode 0 spread 1.0 sfc 1.5
+SELECT (1296, 864, 'rw9', 'high'): 224.378 vs v10 216.978 | mode 2 spread 2.0 sfc 3.0
+GATE {'mean_delta': 1.6314642661252095, 'zero_shot': [2.2972375200136206, 1.1363102256888524], 'passed': False}
+RESTART weakest buckets [(1296, 864, 'rw9', 'high'), (1296, 648, 'rw7', 'high')]
+(1296, 864, 'rw9', 'high') high: 1200 updates, loss -8.8864, 217.1s
+(1296, 648, 'rw7', 'high') high: 1200 updates, loss -7.2484, 209.8s
+SELECT (1296, 864, 'rw9', 'high'): 224.378 vs v10 216.978 | mode 2 spread 2.0 sfc 3.0
+SELECT (1296, 648, 'rw7', 'high'): 195.565 vs v10 187.001 | mode 3 spread 1.0 sfc 1.0
+GATE {'mean_delta': 1.6314642661252095, 'zero_shot': [2.2972375200136206, 1.1363102256888524], 'passed': False}
+Task 22 phase 2 | 8 trained buckets, 8 selected at start
+(1296, 648, 'rw6', 'low') low: 1200 updates, loss -4.4438, 195.9s
+Traceback (most recent call last):
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task22.py", line 449, in <module>
+    full_result = full(directory, context, trained)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task22.py", line 330, in full
+    paired = trained[key_text(opposite(key))]
+             ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: "(1296, 648, 'rw6', 'high')"

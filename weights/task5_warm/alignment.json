@@ -1,0 +1,475 @@
+{
+  "cpu_kernel": "AVX2",
+  "torch": "2.11.0+cu128",
+  "mismatches": 0,
+  "bits": 4183488,
+  "scores": [
+    321.34505784305566,
+    321.34505784305566
+  ],
+  "rows": [
+    {
+      "N": 648,
+      "K": 324,
+      "M": 324,
+      "B": 96,
+      "snr": 5.5,
+      "seed": 54101,
+      "d_info": 4,
+      "irregular": false,
+      "performance": false,
+      "row_weight_range": [
+        5,
+        5
+      ],
+      "mismatches": 0,
+      "bits": 62208,
+      "python": [
+        0.05848122427983539,
+        12.32983544182697,
+        1819
+      ],
+      "rust": [
+        0.05848122427983539,
+        12.32983544182697,
+        1819
+      ],
+      "stdin_bytes": 1432681,
+      "stdout_bytes": 124416,
+      "runs": [
+        {
+          "wall_seconds": 0.03624879999551922,
+          "peak_working_set_bytes": 6934528
+        }
+      ]
+    },
+    {
+      "N": 648,
+      "K": 432,
+      "M": 216,
+      "B": 96,
+      "snr": 9.75,
+      "seed": 54102,
+      "d_info": 3,
+      "irregular": true,
+      "performance": false,
+      "row_weight_range": [
+        5,
+        9
+      ],
+      "mismatches": 0,
+      "bits": 62208,
+      "python": [
+        0.006655092592592593,
+        21.768458977892628,
+        276
+      ],
+      "rust": [
+        0.006655092592592593,
+        21.768458977892628,
+        276
+      ],
+      "stdin_bytes": 1444531,
+      "stdout_bytes": 124416,
+      "runs": [
+        {
+          "wall_seconds": 0.01969520002603531,
+          "peak_working_set_bytes": 6901760
+        }
+      ]
+    },
+    {
+      "N": 648,
+      "K": 486,
+      "M": 162,
+      "B": 96,
+      "snr": 12.5,
+      "seed": 54103,
+      "d_info": 2,
+      "irregular": true,
+      "performance": false,
+      "row_weight_range": [
+        5,
+        9
+      ],
+      "mismatches": 0,
+      "bits": 62208,
+      "python": [
+        0.0009430727023319616,
+        30.254548258156746,
+        44
+      ],
+      "rust": [
+        0.0009430727023319616,
+        30.254548258156746,
+        44
+      ],
+      "stdin_bytes": 1456749,
+      "stdout_bytes": 124416,
+      "runs": [
+        {
+          "wall_seconds": 0.017133800021838397,
+          "peak_working_set_bytes": 6873088
+        }
+      ]
+    },
+    {
+      "N": 1296,
+      "K": 648,
+      "M": 648,
+      "B": 96,
+      "snr": 8.0,
+      "seed": 54104,
+      "d_info": 8,
+      "irregular": false,
+      "performance": false,
+      "row_weight_range": [
+        9,
+        9
+      ],
+      "mismatches": 0,
+      "bits": 124416,
+      "python": [
+        4.8225308641975306e-05,
+        43.167249841905,
+        3
+      ],
+      "rust": [
+        4.8225308641975306e-05,
+        43.167249841905,
+        3
+      ],
+      "stdin_bytes": 4557940,
+      "stdout_bytes": 248832,
+      "runs": [
+        {
+          "wall_seconds": 0.03342100000008941,
+          "peak_working_set_bytes": 8663040
+        }
+      ]
+    },
+    {
+      "N": 1296,
+      "K": 864,
+      "M": 432,
+      "B": 96,
+      "snr": 8.5,
+      "seed": 54105,
+      "d_info": 2,
+      "irregular": false,
+      "performance": false,
+      "row_weight_range": [
+        5,
+        5
+      ],
+      "mismatches": 0,
+      "bits": 124416,
+      "python": [
+        0.03572289737654321,
+        14.470533240384107,
+        2963
+      ],
+      "rust": [
+        0.03572289737654321,
+        14.470533240384107,
+        2963
+      ],
+      "stdin_bytes": 4561372,
+      "stdout_bytes": 248832,
+      "runs": [
+        {
+          "wall_seconds": 0.026942000025883317,
+          "peak_working_set_bytes": 8552448
+        }
+      ]
+    },
+    {
+      "N": 1296,
+      "K": 972,
+      "M": 324,
+      "B": 96,
+      "snr": 11.25,
+      "seed": 54106,
+      "d_info": 2,
+      "irregular": false,
+      "performance": false,
+      "row_weight_range": [
+        7,
+        7
+      ],
+      "mismatches": 0,
+      "bits": 124416,
+      "python": [
+        0.005679869684499314,
+        22.45661628365054,
+        530
+      ],
+      "rust": [
+        0.005679869684499314,
+        22.45661628365054,
+        530
+      ],
+      "stdin_bytes": 4578530,
+      "stdout_bytes": 248832,
+      "runs": [
+        {
+          "wall_seconds": 0.024777800019364804,
+          "peak_working_set_bytes": 8515584
+        }
+      ]
+    },
+    {
+      "N": 1944,
+      "K": 972,
+      "M": 972,
+      "B": 96,
+      "snr": 6.75,
+      "seed": 54107,
+      "d_info": 7,
+      "irregular": false,
+      "performance": false,
+      "row_weight_range": [
+        8,
+        8
+      ],
+      "mismatches": 0,
+      "bits": 186624,
+      "python": [
+        0.013492369684499314,
+        18.699117678579803,
+        1259
+      ],
+      "rust": [
+        0.013492369684499314,
+        18.699117678579803,
+        1259
+      ],
+      "stdin_bytes": 9344268,
+      "stdout_bytes": 373248,
+      "runs": [
+        {
+          "wall_seconds": 0.046102299995254725,
+          "peak_working_set_bytes": 10424320
+        }
+      ]
+    },
+    {
+      "N": 1944,
+      "K": 1296,
+      "M": 648,
+      "B": 96,
+      "snr": 11.0,
+      "seed": 54108,
+      "d_info": 4,
+      "irregular": false,
+      "performance": false,
+      "row_weight_range": [
+        9,
+        9
+      ],
+      "mismatches": 0,
+      "bits": 186624,
+      "python": [
+        4.018775720164609e-05,
+        43.95906230238124,
+        5
+      ],
+      "rust": [
+        4.018775720164609e-05,
+        43.95906230238124,
+        5
+      ],
+      "stdin_bytes": 9383691,
+      "stdout_bytes": 373248,
+      "runs": [
+        {
+          "wall_seconds": 0.04248310002731159,
+          "peak_working_set_bytes": 10280960
+        }
+      ]
+    },
+    {
+      "N": 1944,
+      "K": 1458,
+      "M": 486,
+      "B": 96,
+      "snr": 10.0,
+      "seed": 54109,
+      "d_info": 2,
+      "irregular": true,
+      "performance": false,
+      "row_weight_range": [
+        5,
+        9
+      ],
+      "mismatches": 0,
+      "bits": 186624,
+      "python": [
+        0.023962620027434843,
+        16.20465698751457,
+        3354
+      ],
+      "rust": [
+        0.023962620027434843,
+        16.20465698751457,
+        3354
+      ],
+      "stdin_bytes": 9375006,
+      "stdout_bytes": 373248,
+      "runs": [
+        {
+          "wall_seconds": 0.03450020001037046,
+          "peak_working_set_bytes": 10252288
+        }
+      ]
+    },
+    {
+      "N": 3888,
+      "K": 1944,
+      "M": 1944,
+      "B": 96,
+      "snr": 7.6,
+      "seed": 54110,
+      "d_info": 5,
+      "irregular": true,
+      "performance": false,
+      "row_weight_range": [
+        5,
+        7
+      ],
+      "mismatches": 0,
+      "bits": 373248,
+      "python": [
+        0.001623585390946502,
+        27.89524865127519,
+        303
+      ],
+      "rust": [
+        0.001623585390946502,
+        27.89524865127519,
+        303
+      ],
+      "stdin_bytes": 33820022,
+      "stdout_bytes": 746496,
+      "runs": [
+        {
+          "wall_seconds": 0.07540460000745952,
+          "peak_working_set_bytes": 15679488
+        }
+      ]
+    },
+    {
+      "N": 3888,
+      "K": 2592,
+      "M": 1296,
+      "B": 96,
+      "snr": 10.6,
+      "seed": 54111,
+      "d_info": 3,
+      "irregular": true,
+      "performance": false,
+      "row_weight_range": [
+        5,
+        9
+      ],
+      "mismatches": 0,
+      "bits": 373248,
+      "python": [
+        0.001571341306584362,
+        28.037294728422573,
+        391
+      ],
+      "rust": [
+        0.001571341306584362,
+        28.037294728422573,
+        391
+      ],
+      "stdin_bytes": 33875238,
+      "stdout_bytes": 746496,
+      "runs": [
+        {
+          "wall_seconds": 0.07255280000390485,
+          "peak_working_set_bytes": 15482880
+        }
+      ]
+    },
+    {
+      "N": 3888,
+      "K": 2916,
+      "M": 972,
+      "B": 96,
+      "snr": 12.0,
+      "seed": 54112,
+      "d_info": 2,
+      "irregular": false,
+      "performance": false,
+      "row_weight_range": [
+        7,
+        7
+      ],
+      "mismatches": 0,
+      "bits": 373248,
+      "python": [
+        0.0017968392775491542,
+        27.45490767629578,
+        503
+      ],
+      "rust": [
+        0.0017968392775491542,
+        27.45490767629578,
+        503
+      ],
+      "stdin_bytes": 33914668,
+      "stdout_bytes": 746496,
+      "runs": [
+        {
+          "wall_seconds": 0.06337320001330227,
+          "peak_working_set_bytes": 15360000
+        }
+      ]
+    },
+    {
+      "N": 3888,
+      "K": 1944,
+      "M": 1944,
+      "B": 500,
+      "snr": 6.7,
+      "seed": 54113,
+      "d_info": 8,
+      "irregular": false,
+      "performance": true,
+      "row_weight_range": [
+        9,
+        9
+      ],
+      "mismatches": 0,
+      "bits": 1944000,
+      "python": [
+        0.0342962962962963,
+        14.64752777477053,
+        33336
+      ],
+      "rust": [
+        0.0342962962962963,
+        14.64752777477053,
+        33336
+      ],
+      "stdin_bytes": 48832654,
+      "stdout_bytes": 3888000,
+      "runs": [
+        {
+          "wall_seconds": 0.33459609997225925,
+          "peak_working_set_bytes": 23470080
+        },
+        {
+          "wall_seconds": 0.34295810002367944,
+          "peak_working_set_bytes": 23412736
+        },
+        {
+          "wall_seconds": 0.36265979998279363,
+          "peak_working_set_bytes": 23523328
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+Task 24 phase 1 | NVIDIA GeForce RTX 5080
+TRAIN (1296, 648, 'rw7', 'low'): 1600 updates lr 0.005 from cold start
+    low step 250/1600: loss -3.8481 (56s)
+    low step 500/1600: loss -3.8532 (112s)
+    low step 750/1600: loss -4.5842 (167s)
+    low step 1000/1600: loss -4.0190 (223s)
+    low step 1250/1600: loss -3.8328 (278s)
+    low step 1500/1600: loss -4.4511 (334s)
+TRAIN (1296, 648, 'rw8', 'low'): 1600 updates lr 0.005 from cold start
+    low step 250/1600: loss -3.7680 (62s)
+    low step 500/1600: loss -3.9525 (120s)
+    low step 750/1600: loss -3.5173 (179s)
+    low step 1000/1600: loss -4.6880 (238s)
+    low step 1250/1600: loss -3.4562 (297s)
+    low step 1500/1600: loss -4.1597 (356s)
+BUCKET (1296, 648, 'rw7', 'low'): 80.265 <- final (tune 80.265; [('snap 250', 77.429), ('snap 500', 77.823), ('snap 750', 79.135), ('snap 1000', 80.253), ('snap 1250', 78.879), ('snap 1500', 80.215), ('final', 80.265)]) | 1/96
+TRAIN (1296, 648, 'rw9', 'low'): 1600 updates lr 0.005 from (1296, 648, 'rw7', 'low')
+    low step 250/1600: loss -2.0755 (65s)

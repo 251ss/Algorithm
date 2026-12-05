@@ -1,0 +1,42 @@
+Task 21 pilot | NVIDIA GeForce RTX 5080
+CAL (1296, 648, 'rw7', 'low'): {'c0': 0.05, 'lambda0': 1.0, 'beta_hi': 0.6, 'dt': 0.15, 'mu': 0.8, 'gamma_tap': 0.0, 'gamma_deg': 0.0, 'c_ch': 1.0} | panel 79.044 (hand-set 58.561)
+CAL (1296, 648, 'rw7', 'high'): {'c0': 0.05, 'lambda0': 1.0, 'beta_hi': 0.6, 'dt': 0.15, 'mu': 0.8, 'gamma_tap': 0.5, 'gamma_deg': 0.0, 'c_ch': 0.5} | panel 180.401 (hand-set 89.649)
+CAL (1296, 648, 'rw8', 'low'): {'c0': 0.05, 'lambda0': 1.0, 'beta_hi': 0.6, 'dt': 0.35, 'mu': 0.5, 'gamma_tap': 0.0, 'gamma_deg': 0.0, 'c_ch': 1.0} | panel 67.684 (hand-set 55.518)
+CAL (1296, 648, 'rw8', 'high'): {'c0': 0.05, 'lambda0': 1.0, 'beta_hi': 0.6, 'dt': 0.15, 'mu': 0.8, 'gamma_tap': 0.0, 'gamma_deg': 0.0, 'c_ch': 0.5} | panel 159.297 (hand-set 81.548)
+CAL (1296, 648, 'rw9', 'low'): {'c0': 0.3, 'lambda0': 0.5, 'beta_hi': 0.6, 'dt': 0.6, 'mu': 0.8, 'gamma_tap': 0.0, 'gamma_deg': 0.0, 'c_ch': 1.0} | panel 57.304 (hand-set 53.902)
+CAL (1296, 648, 'rw9', 'high'): {'c0': 0.05, 'lambda0': 1.0, 'beta_hi': 0.6, 'dt': 0.35, 'mu': 0.5, 'gamma_tap': 0.0, 'gamma_deg': 0.0, 'c_ch': 0.5} | panel 130.698 (hand-set 72.382)
+CAL (1296, 864, 'rw9', 'low'): {'c0': 0.05, 'lambda0': 1.0, 'beta_hi': 0.6, 'dt': 0.15, 'mu': 0.8, 'gamma_tap': 0.5, 'gamma_deg': 0.0, 'c_ch': 1.0} | panel 136.753 (hand-set 85.596)
+CAL (1296, 864, 'rw9', 'high'): {'c0': 0.05, 'lambda0': 1.0, 'beta_hi': 0.6, 'dt': 0.35, 'mu': 0.8, 'gamma_tap': 0.5, 'gamma_deg': 0.3, 'c_ch': 1.0} | panel 186.748 (hand-set 122.978)
+ARCH (1296, 648, 'rw7', 'low'): k_blocks=0: 106.655
+ARCH (1296, 648, 'rw7', 'high'): k_blocks=0: 194.156
+ARCH (1296, 648, 'rw8', 'low'): k_blocks=0: 81.712
+ARCH (1296, 648, 'rw8', 'high'): k_blocks=0: 203.997
+ARCH (1296, 648, 'rw9', 'low'): k_blocks=0: 64.539
+ARCH (1296, 648, 'rw9', 'high'): k_blocks=0: 182.811
+ARCH (1296, 864, 'rw9', 'low'): k_blocks=0: 142.719
+ARCH (1296, 864, 'rw9', 'high'): k_blocks=0: 220.689
+ARCH locked default k_blocks=0 on (1296, 648, 'rw8') (sum low+high: k_blocks=0: 285.710)
+SELECT (1296, 648, 'rw7', 'low'): v12 108.307 (spread 1.0, mode 0, init {'sigma_u0': 0.6, 'sigma_v0': 0.15, 'kappa0': 0.4, 'spread': 1.0}) | calibrated 79.044 | v10 100.880
+SELECT (1296, 648, 'rw7', 'high'): v12 194.873 (spread 1.0, mode 0, init {'sigma_u0': 0.45, 'sigma_v0': 0.1, 'kappa0': 0.5, 'spread': 1.0}) | calibrated 180.401 | v10 187.001
+SELECT (1296, 648, 'rw8', 'low'): v12 82.543 (spread 1.0, mode 0, init {'sigma_u0': 0.3, 'sigma_v0': 0.15, 'kappa0': 0.25, 'spread': 1.0}) | calibrated 67.684 | v10 80.208
+SELECT (1296, 648, 'rw8', 'high'): v12 206.284 (spread 1.0, mode 0, init {'sigma_u0': 1.2, 'sigma_v0': 0.1, 'kappa0': 0.4, 'spread': 1.0}) | calibrated 159.297 | v10 195.181
+SELECT (1296, 648, 'rw9', 'low'): v12 65.918 (spread 0.0, mode 0, init {'sigma_u0': 1.2, 'sigma_v0': 0.1, 'kappa0': 0.25, 'spread': 0.0}) | calibrated 57.304 | v10 65.240
+SELECT (1296, 648, 'rw9', 'high'): v12 185.302 (spread 1.0, mode 2, init {'sigma_u0': 0.3, 'sigma_v0': 0.05, 'kappa0': 0.15, 'spread': 1.0}) | calibrated 130.698 | v10 171.552
+SELECT (1296, 864, 'rw9', 'low'): v12 143.237 (spread 1.0, mode 0, init {'sigma_u0': 0.15, 'sigma_v0': 0.1, 'kappa0': 0.25, 'spread': 1.0}) | calibrated 136.753 | v10 134.266
+SELECT (1296, 864, 'rw9', 'high'): v12 222.562 (spread 1.5, mode 0, init {'sigma_u0': 1.6, 'sigma_v0': 0.03, 'kappa0': 0.4, 'spread': 1.5}) | calibrated 186.748 | v10 216.978
+UNSEEN 1 (1296, 648, 'rw7') 6.50 dB -> (1296, 648, 'rw7', 'low'): v12 23.979 v10 21.501 delta +2.478
+UNSEEN 2 (1296, 648, 'rw7') 7.00 dB -> (1296, 648, 'rw7', 'high'): v12 30.681 v10 29.778 delta +0.903
+UNSEEN 3 (1296, 648, 'rw7') 7.75 dB -> (1296, 648, 'rw7', 'high'): v12 34.536 v10 34.136 delta +0.400
+UNSEEN 4 (1296, 648, 'rw8') 6.50 dB -> (1296, 648, 'rw8', 'low'): v12 17.837 v10 16.607 delta +1.230
+UNSEEN 5 (1296, 648, 'rw8') 7.00 dB -> (1296, 648, 'rw8', 'high'): v12 26.042 v10 25.105 delta +0.937
+UNSEEN 6 (1296, 648, 'rw8') 7.75 dB -> (1296, 648, 'rw8', 'high'): v12 39.423 v10 38.978 delta +0.446
+UNSEEN 7 (1296, 648, 'rw9') 6.50 dB -> (1296, 648, 'rw9', 'low'): v12 12.898 v10 12.426 delta +0.472
+UNSEEN 8 (1296, 648, 'rw9') 7.00 dB -> (1296, 648, 'rw9', 'high'): v12 20.528 v10 19.340 delta +1.188
+UNSEEN 9 (1296, 648, 'rw9') 7.75 dB -> (1296, 648, 'rw9', 'high'): v12 33.492 v10 30.150 delta +3.342
+UNSEEN 10 (1296, 864, 'rw9') 9.50 dB -> (1296, 864, 'rw9', 'low'): v12 28.959 v10 27.357 delta +1.602
+UNSEEN 11 (1296, 864, 'rw9') 10.00 dB -> (1296, 864, 'rw9', 'high'): v12 34.314 v10 32.950 delta +1.363
+UNSEEN 12 (1296, 864, 'rw9') 10.75 dB -> (1296, 864, 'rw9', 'high'): v12 40.122 v10 39.365 delta +0.757
+UNSEEN 13 (3888, 1944, 'rw8') 6.75 dB -> (3888, 1944, 'rw8', 'low'): v12 28.351 v10 27.193 delta +1.157
+UNSEEN 14 (3888, 1944, 'rw9') 7.25 dB -> (3888, 1944, 'rw9', 'high'): v12 39.877 v10 38.447 delta +1.430
+GATE {'mean_delta': 1.264709793204177, 'zero_shot': [1.157498360235948, 1.4301480025409532], 'passed': False} 14.0 min
+

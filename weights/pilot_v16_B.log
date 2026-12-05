@@ -1,0 +1,21 @@
+REF pure V17        : S2=16.53 R1=21.92 648_rw9_6.1=10.63
+REF V16 init nostrata: S2=16.64 R1=21.91 648_rw9_6.1=10.65
+REF V16 init strata : S2=16.56 R1=20.88 648_rw9_6.1=10.63 (loaded 133 tensors)
+
+=== PILOT R12_rw9_S steps=700 lr=0.0008 warm=weights/v17_buckets/R12_rw9_S.json loaded=133 ===
+EVAL R12_rw9_S     0 mean=16.024 D=2.98 | S2=16.56 R1=20.88 648_rw9_6.1=10.63
+TRAIN R12_rw9_S   100/700 loss=-1.9822 lr=0.00078 104.7s
+EVAL R12_rw9_S   100 mean=16.852 D=3.05 | S2=17.52 R1=22.27 648_rw9_6.1=10.76
+TRAIN R12_rw9_S   200/700 loss=-2.0811 lr=0.00069 76.8s
+EVAL R12_rw9_S   200 mean=16.881 D=3.16 | S2=17.48 R1=22.17 648_rw9_6.1=10.99
+TRAIN R12_rw9_S   300/700 loss=-2.5229 lr=0.00055 72.8s
+EVAL R12_rw9_S   300 mean=17.311 D=3.09 | S2=17.84 R1=23.14 648_rw9_6.1=10.95
+TRAIN R12_rw9_S   400/700 loss=-2.4285 lr=0.00038 73.5s
+EVAL R12_rw9_S   400 mean=16.638 D=3.18 | S2=17.27 R1=21.63 648_rw9_6.1=11.01
+TRAIN R12_rw9_S   500/700 loss=-2.3309 lr=0.00023 73.4s
+EVAL R12_rw9_S   500 mean=16.969 D=3.10 | S2=17.70 R1=22.27 648_rw9_6.1=10.94
+TRAIN R12_rw9_S   600/700 loss=-2.5011 lr=0.00012 73.5s
+EVAL R12_rw9_S   600 mean=16.837 D=3.11 | S2=17.51 R1=22.07 648_rw9_6.1=10.93
+TRAIN R12_rw9_S   700/700 loss=-1.9997 lr=0.00008 72.9s
+EVAL R12_rw9_S   700 mean=16.842 D=3.07 | S2=17.73 R1=21.86 648_rw9_6.1=10.94
+DONE R12_rw9_S  best=17.311 at 300 -> weights\pilot_v16_R12_rw9_S.json

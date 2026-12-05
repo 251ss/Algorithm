@@ -1,0 +1,91 @@
+{
+  "seed": 160401,
+  "N": 1296,
+  "purpose": "Exploratory, same Task16 development seed. First 128 frames on the three regular high-rate middle-SNR geometries only. Neither blind nor new independent data. Error counts of information bits.",
+  "rows": [
+    {
+      "kind": "orig",
+      "rate": "2/3",
+      "rw": 5,
+      "snr": 9.75,
+      "frames": 128,
+      "raw": 1522,
+      "whole": 1523,
+      "local": 1501,
+      "oracle_whole": 1339,
+      "oracle_local": 1262,
+      "components": 303,
+      "multi_frames": 90
+    },
+    {
+      "kind": "mix",
+      "rate": "2/3",
+      "rw": 5,
+      "snr": 9.75,
+      "frames": 128,
+      "raw": 1513,
+      "whole": 1523,
+      "local": 1521,
+      "oracle_whole": 1382,
+      "oracle_local": 1005,
+      "components": 1794,
+      "multi_frames": 128
+    },
+    {
+      "kind": "orig",
+      "rate": "3/4",
+      "rw": 7,
+      "snr": 11.25,
+      "frames": 128,
+      "raw": 796,
+      "whole": 800,
+      "local": 781,
+      "oracle_whole": 673,
+      "oracle_local": 648,
+      "components": 176,
+      "multi_frames": 43
+    },
+    {
+      "kind": "mix",
+      "rate": "3/4",
+      "rw": 7,
+      "snr": 11.25,
+      "frames": 128,
+      "raw": 796,
+      "whole": 844,
+      "local": 823,
+      "oracle_whole": 710,
+      "oracle_local": 534,
+      "components": 990,
+      "multi_frames": 128
+    },
+    {
+      "kind": "orig",
+      "rate": "2/3",
+      "rw": 7,
+      "snr": 9.75,
+      "frames": 128,
+      "raw": 572,
+      "whole": 578,
+      "local": 563,
+      "oracle_whole": 480,
+      "oracle_local": 461,
+      "components": 139,
+      "multi_frames": 38
+    },
+    {
+      "kind": "mix",
+      "rate": "2/3",
+      "rw": 7,
+      "snr": 9.75,
+      "frames": 128,
+      "raw": 589,
+      "whole": 595,
+      "local": 596,
+      "oracle_whole": 531,
+      "oracle_local": 509,
+      "components": 272,
+      "multi_frames": 76
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+REF pure V17        : #7=20.14 #10=23.29
+REF V16 init nostrata: #7=19.96 #10=23.30
+REF V16 init strata : #7=20.22 #10=23.10 (loaded 133 tensors)
+
+=== PILOT R12_rw7_L steps=700 lr=0.0008 warm=weights/v17_buckets/R12_rw7_L.json loaded=133 ===
+EVAL R12_rw7_L     0 mean=21.662 D=2.97 | #7=20.22 #10=23.10
+TRAIN R12_rw7_L   100/700 loss=-2.8886 lr=0.00078 159.0s
+EVAL R12_rw7_L   100 mean=21.007 D=2.95 | #7=19.56 #10=22.45
+TRAIN R12_rw7_L   200/700 loss=-3.2531 lr=0.00069 130.0s
+EVAL R12_rw7_L   200 mean=21.126 D=3.03 | #7=19.82 #10=22.43
+TRAIN R12_rw7_L   300/700 loss=-4.0718 lr=0.00055 129.8s
+EVAL R12_rw7_L   300 mean=21.492 D=3.09 | #7=20.27 #10=22.72
+TRAIN R12_rw7_L   400/700 loss=-3.4873 lr=0.00038 132.1s
+EVAL R12_rw7_L   400 mean=21.672 D=3.45 | #7=20.42 #10=22.93
+TRAIN R12_rw7_L   500/700 loss=-3.7891 lr=0.00023 131.9s
+EVAL R12_rw7_L   500 mean=21.726 D=2.97 | #7=20.55 #10=22.90
+TRAIN R12_rw7_L   600/700 loss=-4.3288 lr=0.00012 132.2s
+EVAL R12_rw7_L   600 mean=21.260 D=2.96 | #7=19.97 #10=22.55
+TRAIN R12_rw7_L   700/700 loss=-3.3731 lr=0.00008 130.1s
+EVAL R12_rw7_L   700 mean=21.607 D=3.00 | #7=20.41 #10=22.81
+DONE R12_rw7_L  best=21.726 at 500 -> weights\pilot_v16_R12_rw7_L.json

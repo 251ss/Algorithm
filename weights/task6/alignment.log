@@ -1,0 +1,93 @@
+PyTorch=2.11.0+cu128 CPU=AVX2 threads=4 deterministic=True
+N=648 K=324 B=96 R=0.5 SNR=6.0 seed=620261130 irregular=False
+  H row weights=5..5; mismatches=0/62208; agreement=100.000000000%
+  Python/Rust errors=994/994; BER=0.0319573045267/0.0319573045267 delta=+0; Eq(8)=14.954298588489/14.954298588489 delta=+0
+N=648 K=324 B=96 R=0.5 SNR=7.6 seed=620261131 irregular=True
+  H row weights=5..9; mismatches=0/62208; agreement=100.000000000%
+  Python/Rust errors=71/71; BER=0.00228266460905/0.00228266460905 delta=+0; Eq(8)=26.415578945271/26.415578945271 delta=+0
+N=648 K=324 B=96 R=0.5 SNR=6.8 seed=620261132 irregular=True
+  H row weights=8..9; mismatches=0/62208; agreement=100.000000000%
+  Python/Rust errors=1126/1126; BER=0.0362011316872/0.0362011316872 delta=+0; Eq(8)=14.412778527309/14.412778527309 delta=+0
+N=648 K=432 B=96 R=0.666667 SNR=9.8 seed=620261133 irregular=True
+  H row weights=5..6; mismatches=0/62208; agreement=100.000000000%
+  Python/Rust errors=574/574; BER=0.0138406635802/0.0138406635802 delta=+0; Eq(8)=18.588430874565/18.588430874565 delta=+0
+N=648 K=432 B=96 R=0.666667 SNR=9.0 seed=620261134 irregular=False
+  H row weights=7..7; mismatches=0/62208; agreement=100.000000000%
+  Python/Rust errors=719/719; BER=0.0173369984568/0.0173369984568 delta=+0; Eq(8)=17.610260894716/17.610260894716 delta=+0
+N=648 K=432 B=96 R=0.666667 SNR=10.6 seed=620261135 irregular=False
+  H row weights=9..9; mismatches=0/62208; agreement=100.000000000%
+  Python/Rust errors=2/2; BER=4.8225308642e-05/4.8225308642e-05 delta=+0; Eq(8)=43.167249841905/43.167249841905 delta=+0
+N=648 K=486 B=96 R=0.75 SNR=11.2 seed=620261136 irregular=False
+  H row weights=7..7; mismatches=0/62208; agreement=100.000000000%
+  Python/Rust errors=221/221; BER=0.00473679698217/0.00473679698217 delta=+0; Eq(8)=23.245152286168/23.245152286168 delta=+0
+N=1296 K=648 B=96 R=0.5 SNR=6.8 seed=620261137 irregular=True
+  H row weights=5..7; mismatches=0/124416; agreement=100.000000000%
+  Python/Rust errors=410/410; BER=0.00659079218107/0.00659079218107 delta=+0; Eq(8)=21.810623821904/21.810623821904 delta=+0
+N=1296 K=648 B=96 R=0.5 SNR=6.0 seed=620261138 irregular=False
+  H row weights=7..7; mismatches=0/124416; agreement=100.000000000%
+  Python/Rust errors=3193/3193; BER=0.0513278034979/0.0513278034979 delta=+0; Eq(8)=12.896473203707/12.896473203707 delta=+0
+N=1296 K=648 B=96 R=0.5 SNR=6.0 seed=620261139 irregular=False
+  H row weights=9..9; mismatches=0/124416; agreement=100.000000000%
+  Python/Rust errors=7111/7111; BER=0.114310056584/0.114310056584 delta=+0; Eq(8)=9.419155602699/9.419155602699 delta=+0
+N=1296 K=864 B=96 R=0.666667 SNR=9.8 seed=620261140 irregular=True
+  H row weights=5..6; mismatches=0/124416; agreement=100.000000000%
+  Python/Rust errors=942/942; BER=0.0113570601852/0.0113570601852 delta=+0; Eq(8)=19.447340727256/19.447340727256 delta=+0
+N=1296 K=864 B=96 R=0.666667 SNR=9.8 seed=620261141 irregular=False
+  H row weights=7..7; mismatches=0/124416; agreement=100.000000000%
+  Python/Rust errors=315/315; BER=0.00379774305556/0.00379774305556 delta=+0; Eq(8)=24.204744217289/24.204744217289 delta=+0
+N=1296 K=864 B=96 R=0.666667 SNR=9.0 seed=620261142 irregular=False
+  H row weights=9..9; mismatches=0/124416; agreement=100.000000000%
+  Python/Rust errors=974/974; BER=0.0117428626543/0.0117428626543 delta=+0; Eq(8)=19.302260186398/19.302260186398 delta=+0
+N=1296 K=972 B=96 R=0.75 SNR=12.0 seed=620261143 irregular=True
+  H row weights=5..9; mismatches=0/124416; agreement=100.000000000%
+  Python/Rust errors=159/159; BER=0.00170396090535/0.00170396090535 delta=+0; Eq(8)=27.685403736454/27.685403736454 delta=+0
+N=1944 K=972 B=96 R=0.5 SNR=6.8 seed=620261144 irregular=True
+  H row weights=5..6; mismatches=0/186624; agreement=100.000000000%
+  Python/Rust errors=912/912; BER=0.00977366255144/0.00977366255144 delta=+0; Eq(8)=20.099426596374/20.099426596374 delta=+0
+N=1944 K=972 B=96 R=0.5 SNR=6.8 seed=620261145 irregular=False
+  H row weights=7..7; mismatches=0/186624; agreement=100.000000000%
+  Python/Rust errors=251/251; BER=0.0026899005487/0.0026899005487 delta=+0; Eq(8)=25.702637764848/25.702637764848 delta=+0
+N=1944 K=972 B=96 R=0.5 SNR=7.6 seed=620261146 irregular=False
+  H row weights=8..8; mismatches=0/186624; agreement=100.000000000%
+  Python/Rust errors=24/24; BER=0.000257201646091/0.000257201646091 delta=+0; Eq(8)=35.897262562542/35.897262562542 delta=+0
+N=1944 K=1296 B=96 R=0.666667 SNR=10.6 seed=620261147 irregular=False
+  H row weights=5..5; mismatches=0/186624; agreement=100.000000000%
+  Python/Rust errors=719/719; BER=0.0057789994856/0.0057789994856 delta=+0; Eq(8)=22.381473441913/22.381473441913 delta=+0
+N=1944 K=1296 B=96 R=0.666667 SNR=9.8 seed=620261148 irregular=True
+  H row weights=5..9; mismatches=0/186624; agreement=100.000000000%
+  Python/Rust errors=677/677; BER=0.0054414223251/0.0054414223251 delta=+0; Eq(8)=22.642875658890/22.642875658890 delta=+0
+N=1944 K=1296 B=96 R=0.666667 SNR=9.8 seed=620261149 irregular=True
+  H row weights=8..9; mismatches=0/186624; agreement=100.000000000%
+  Python/Rust errors=163/163; BER=0.00131012088477/0.00131012088477 delta=+0; Eq(8)=28.826886301702/28.826886301702 delta=+0
+N=1944 K=1458 B=96 R=0.75 SNR=10.5 seed=620261150 irregular=False
+  H row weights=7..7; mismatches=0/186624; agreement=100.000000000%
+  Python/Rust errors=1948/1948; BER=0.0139174668496/0.0139174668496 delta=+0; Eq(8)=18.564398044789/18.564398044789 delta=+0
+N=3888 K=1944 B=96 R=0.5 SNR=7.6 seed=620261151 irregular=False
+  H row weights=6..6; mismatches=0/373248; agreement=100.000000000%
+  Python/Rust errors=267/267; BER=0.00143068415638/0.00143068415638 delta=+0; Eq(8)=28.444562322652/28.444562322652 delta=+0
+N=3888 K=1944 B=96 R=0.5 SNR=6.8 seed=620261152 irregular=True
+  H row weights=6..9; mismatches=0/373248; agreement=100.000000000%
+  Python/Rust errors=305/305; BER=0.0016343021262/0.0016343021262 delta=+0; Eq(8)=27.866676542830/27.866676542830 delta=+0
+N=3888 K=1944 B=96 R=0.5 SNR=6.8 seed=620261153 irregular=True
+  H row weights=7..9; mismatches=0/373248; agreement=100.000000000%
+  Python/Rust errors=754/754; BER=0.00404020919067/0.00404020919067 delta=+0; Eq(8)=23.935961477601/23.935961477601 delta=+0
+N=3888 K=2592 B=96 R=0.666667 SNR=9.0 seed=620261154 irregular=False
+  H row weights=5..5; mismatches=0/373248; agreement=100.000000000%
+  Python/Rust errors=6271/6271; BER=0.0252017425412/0.0252017425412 delta=+0; Eq(8)=15.985694294628/15.985694294628 delta=+0
+N=3888 K=2592 B=96 R=0.666667 SNR=10.6 seed=620261155 irregular=True
+  H row weights=5..9; mismatches=0/373248; agreement=100.000000000%
+  Python/Rust errors=352/352; BER=0.0014146090535/0.0014146090535 delta=+0; Eq(8)=28.493635667600/28.493635667600 delta=+0
+N=3888 K=2592 B=96 R=0.666667 SNR=9.8 seed=620261156 irregular=True
+  H row weights=8..9; mismatches=0/373248; agreement=100.000000000%
+  Python/Rust errors=351/351; BER=0.00141059027778/0.00141059027778 delta=+0; Eq(8)=28.505991137723/28.505991137723 delta=+0
+N=3888 K=2916 B=96 R=0.75 SNR=11.2 seed=620261157 irregular=True
+  H row weights=5..9; mismatches=0/373248; agreement=100.000000000%
+  Python/Rust errors=1881/1881; BER=0.00671939300412/0.00671939300412 delta=+0; Eq(8)=21.726699571351/21.726699571351 delta=+0
+Sample 1: 1 1 1 1 1 1 1 0 0 0 0 0 0 0
+N=3888 K=1944 B=500 R=0.5 SNR=6.7 seed=620261158 irregular=False
+  pipe run 1: wall=0.330134s peak_working_set=26619904 B (25.387 MiB) stdin=52786402 B stdout=3888000 B
+  pipe run 2: wall=0.377018s peak_working_set=26599424 B (25.367 MiB) stdin=52786402 B stdout=3888000 B
+  pipe run 3: wall=0.486803s peak_working_set=26472448 B (25.246 MiB) stdin=52786402 B stdout=3888000 B
+  H row weights=9..9; mismatches=0/1944000; agreement=100.000000000%
+  Python/Rust errors=30244/30244; BER=0.0311152263374/0.0311152263374 delta=+0; Eq(8)=15.070270355361/15.070270355361 delta=+0
+Total mismatches=0/7169486; Eq(8) Python/Rust=757.304203194934/757.304203194934

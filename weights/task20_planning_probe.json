@@ -1,0 +1,209 @@
+{
+  "seed": 200317,
+  "purpose": "planning only, 8 paired H, half rate; no training; not held out",
+  "selection": "both use v11 winner over six whole terminal words",
+  "J": "v11 schedule and t0 x,y; no NAG spin, no intra-step spin refresh, no r tilt, s_bar replaced by current spin in force; routing, row potential and hard winner unchanged. Temporary builds may retain unused storage; proposed production kernel does not.",
+  "rows": [
+    {
+      "id": "200317-N1296-rw6-6.50-R",
+      "ordinal": 0,
+      "rw": 6,
+      "snr": 6.5,
+      "perturb": false,
+      "n": 1296,
+      "k": 648,
+      "b": 256,
+      "V11-H": {
+        "errors": 1190,
+        "best6": 995,
+        "score": 21.44268009789912
+      },
+      "J": {
+        "errors": 3068,
+        "best6": 2996,
+        "score": 17.329596159054997
+      },
+      "V4-H": {
+        "errors": 1838,
+        "best6": 1690,
+        "score": 19.554694641323504
+      }
+    },
+    {
+      "id": "200317-N1296-rw6-7.75-P",
+      "ordinal": 1,
+      "rw": 6,
+      "snr": 7.75,
+      "perturb": true,
+      "n": 1296,
+      "k": 648,
+      "b": 256,
+      "V11-H": {
+        "errors": 212,
+        "best6": 164,
+        "score": 28.934791102536916
+      },
+      "J": {
+        "errors": 247,
+        "best6": 230,
+        "score": 28.27118017922777
+      },
+      "V4-H": {
+        "errors": 229,
+        "best6": 222,
+        "score": 28.59979488842555
+      }
+    },
+    {
+      "id": "200317-N1296-rw7-6.50-P",
+      "ordinal": 2,
+      "rw": 7,
+      "snr": 6.5,
+      "perturb": true,
+      "n": 1296,
+      "k": 648,
+      "b": 256,
+      "V11-H": {
+        "errors": 1333,
+        "best6": 1131,
+        "score": 20.949848217685837
+      },
+      "J": {
+        "errors": 4388,
+        "best6": 4294,
+        "score": 15.775483522797693
+      },
+      "V4-H": {
+        "errors": 2304,
+        "best6": 2093,
+        "score": 18.573324964312686
+      }
+    },
+    {
+      "id": "200317-N1296-rw7-7.75-R",
+      "ordinal": 3,
+      "rw": 7,
+      "snr": 7.75,
+      "perturb": false,
+      "n": 1296,
+      "k": 648,
+      "b": 256,
+      "V11-H": {
+        "errors": 48,
+        "best6": 38,
+        "score": 35.38573733806856
+      },
+      "J": {
+        "errors": 61,
+        "best6": 55,
+        "score": 34.344851361716756
+      },
+      "V4-H": {
+        "errors": 59,
+        "best6": 58,
+        "score": 34.48962959540299
+      }
+    },
+    {
+      "id": "200317-N1296-rw8-6.50-R",
+      "ordinal": 4,
+      "rw": 8,
+      "snr": 6.5,
+      "perturb": false,
+      "n": 1296,
+      "k": 648,
+      "b": 256,
+      "V11-H": {
+        "errors": 3455,
+        "best6": 3047,
+        "score": 16.813669194722255
+      },
+      "J": {
+        "errors": 8568,
+        "best6": 8444,
+        "score": 12.869355133586438
+      },
+      "V4-H": {
+        "errors": 5147,
+        "best6": 4762,
+        "score": 15.082608029322733
+      }
+    },
+    {
+      "id": "200317-N1296-rw8-7.75-P",
+      "ordinal": 5,
+      "rw": 8,
+      "snr": 7.75,
+      "perturb": true,
+      "n": 1296,
+      "k": 648,
+      "b": 256,
+      "V11-H": {
+        "errors": 30,
+        "best6": 22,
+        "score": 37.4269371646278
+      },
+      "J": {
+        "errors": 32,
+        "best6": 26,
+        "score": 37.14664992862537
+      },
+      "V4-H": {
+        "errors": 29,
+        "best6": 26,
+        "score": 37.57416973283487
+      }
+    },
+    {
+      "id": "200317-N1296-rw9-6.50-P",
+      "ordinal": 6,
+      "rw": 9,
+      "snr": 6.5,
+      "perturb": true,
+      "n": 1296,
+      "k": 648,
+      "b": 256,
+      "V11-H": {
+        "errors": 6540,
+        "best6": 5776,
+        "score": 14.042372228581756
+      },
+      "J": {
+        "errors": 11553,
+        "best6": 11409,
+        "score": 11.571201978400493
+      },
+      "V4-H": {
+        "errors": 8108,
+        "best6": 7504,
+        "score": 13.109012311614718
+      }
+    },
+    {
+      "id": "200317-N1296-rw9-7.75-R",
+      "ordinal": 7,
+      "rw": 9,
+      "snr": 7.75,
+      "perturb": false,
+      "n": 1296,
+      "k": 648,
+      "b": 256,
+      "V11-H": {
+        "errors": 9,
+        "best6": 7,
+        "score": 42.65572461743118
+      },
+      "J": {
+        "errors": 239,
+        "best6": 221,
+        "score": 28.414170702343053
+      },
+      "V4-H": {
+        "errors": 10,
+        "best6": 7,
+        "score": 42.198149711824435
+      }
+    }
+  ],
+  "V4-H": "archive v4 six position/momentum trajectories unchanged; copy six endpoints once, pass only to the existing terminal v11 winner; no extra decoding"
+}

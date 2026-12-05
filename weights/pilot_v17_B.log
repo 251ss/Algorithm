@@ -1,0 +1,30 @@
+REF pure V17      : S2=16.53 R1=21.92 648_rw9_6.1=10.63
+REF V17_AlgHop init: S2=16.90 R1=22.43 648_rw9_6.1=10.71 (loaded 133 tensors)
+
+=== PILOT R12_rw9_S steps=800 freeze=60 lr_old=4e-4 lr_new=2e-3 warm=weights/v17_buckets/R12_rw9_S.json loaded=133 ===
+EVAL R12_rw9_S     0 raw mean=16.684 D=3.03 | S2=16.90 R1=22.43 648_rw9_6.1=10.71
+TRAIN R12_rw9_S   100/800 loss=-2.0500 lr_old=0.00040 lr_new=0.00199 132.6s
+EVAL R12_rw9_S   100 raw mean=17.254 D=2.89 | S2=17.46 R1=23.48 648_rw9_6.1=10.82
+EVAL R12_rw9_S   100 ema mean=16.703 D=2.93 | S2=17.11 R1=22.30 648_rw9_6.1=10.70
+TRAIN R12_rw9_S   200/800 loss=-2.1763 lr_old=0.00037 lr_new=0.00184 107.7s
+EVAL R12_rw9_S   200 raw mean=17.065 D=2.93 | S2=17.64 R1=22.53 648_rw9_6.1=11.02
+EVAL R12_rw9_S   200 ema mean=17.441 D=2.95 | S2=17.47 R1=23.97 648_rw9_6.1=10.89
+TRAIN R12_rw9_S   300/800 loss=-2.5500 lr_old=0.00031 lr_new=0.00156 92.2s
+EVAL R12_rw9_S   300 raw mean=16.686 D=3.03 | S2=17.38 R1=21.85 648_rw9_6.1=10.83
+EVAL R12_rw9_S   300 ema mean=17.029 D=2.99 | S2=17.48 R1=22.76 648_rw9_6.1=10.85
+TRAIN R12_rw9_S   400/800 loss=-2.3988 lr_old=0.00024 lr_new=0.00119 92.6s
+EVAL R12_rw9_S   400 raw mean=16.465 D=3.01 | S2=17.41 R1=21.15 648_rw9_6.1=10.84
+EVAL R12_rw9_S   400 ema mean=16.467 D=2.97 | S2=17.48 R1=21.12 648_rw9_6.1=10.80
+TRAIN R12_rw9_S   500/800 loss=-2.3103 lr_old=0.00017 lr_new=0.00081 92.7s
+EVAL R12_rw9_S   500 raw mean=16.599 D=2.97 | S2=17.38 R1=21.46 648_rw9_6.1=10.96
+EVAL R12_rw9_S   500 ema mean=16.659 D=2.98 | S2=17.36 R1=21.78 648_rw9_6.1=10.84
+TRAIN R12_rw9_S   600/800 loss=-2.4932 lr_old=0.00010 lr_new=0.00046 92.6s
+EVAL R12_rw9_S   600 raw mean=16.821 D=2.98 | S2=17.33 R1=22.25 648_rw9_6.1=10.88
+EVAL R12_rw9_S   600 ema mean=16.566 D=2.97 | S2=17.29 R1=21.51 648_rw9_6.1=10.90
+TRAIN R12_rw9_S   700/800 loss=-1.9856 lr_old=0.00006 lr_new=0.00023 92.0s
+EVAL R12_rw9_S   700 raw mean=16.503 D=2.93 | S2=17.59 R1=21.04 648_rw9_6.1=10.88
+EVAL R12_rw9_S   700 ema mean=16.513 D=2.96 | S2=17.58 R1=21.10 648_rw9_6.1=10.86
+TRAIN R12_rw9_S   800/800 loss=-1.9380 lr_old=0.00004 lr_new=0.00015 92.1s
+EVAL R12_rw9_S   800 raw mean=16.988 D=3.01 | S2=17.71 R1=22.35 648_rw9_6.1=10.91
+EVAL R12_rw9_S   800 ema mean=16.657 D=2.98 | S2=17.57 R1=21.50 648_rw9_6.1=10.91
+DONE R12_rw9_S  best=17.441 at 200 (ema) -> weights\pilot_v17_R12_rw9_S.json

@@ -1,0 +1,33 @@
+V10HARD [1296, 648, 'rw7'] 6.5 archived 21.498 hard 21.501 cons 0.25 errs 2295 2293
+V10HARD [1296, 648, 'rw7'] 7.0 archived 29.778 hard 29.753 cons 0.0 errs 341 343
+V10HARD [1296, 648, 'rw7'] 7.75 archived 34.136 hard 34.136 cons 0.0 errs 125 125
+V10HARD [1296, 648, 'rw8'] 6.5 archived 16.608 hard 16.607 cons 0.25 errs 7076 7077
+V10HARD [1296, 648, 'rw8'] 7.0 archived 25.105 hard 25.127 cons 0.0 errs 1000 995
+V10HARD [1296, 648, 'rw8'] 7.75 archived 39.085 hard 38.978 cons 0.0 errs 40 41
+V10HARD [1296, 648, 'rw9'] 6.5 archived 12.407 hard 12.426 cons 0.25 errs 18615 18534
+V10HARD [1296, 648, 'rw9'] 7.0 archived 19.306 hard 19.344 cons 0.25 errs 3801 3768
+V10HARD [1296, 648, 'rw9'] 7.75 archived 30.206 hard 30.15 cons 0.25 errs 309 313
+V10HARD [1296, 864, 'rw9'] 9.5 archived 27.357 hard 27.265 cons 0.0 errs 794 811
+V10HARD [1296, 864, 'rw9'] 10.0 archived 33.195 hard 32.95 cons 0.25 errs 207 219
+V10HARD [1296, 864, 'rw9'] 10.75 archived 39.365 hard 39.365 cons 0.25 errs 50 50
+V10HARD [3888, 1944, 'rw8'] 6.75 archived 27.193 hard 27.144 cons 0.0 errs 1855 1876
+V10HARD [3888, 1944, 'rw9'] 7.25 archived 38.415 hard 38.447 cons 0.25 errs 140 139
+RECIPE (1296, 648, 'rw8', 'low') lr=0.005 steps=300 panel 74.827 loss -5.442 29s
+RECIPE (1296, 648, 'rw8', 'low') lr=0.002 steps=300 panel 74.424 loss -4.299 28s
+RECIPE (1296, 648, 'rw8', 'low') lr=0.01 steps=300 panel 73.022 loss -3.624 28s
+RECIPE (1296, 648, 'rw8', 'low') lr=0.01 steps=600 panel 78.559 loss -5.509 50s
+RECIPE (1296, 648, 'rw8', 'low') lr=0.005 steps=600 panel 76.233 loss -5.149 51s
+RECIPE (1296, 648, 'rw8', 'low') lr=0.01 steps=900 panel 78.045 loss -4.456 73s
+RECIPE (1296, 648, 'rw9', 'low') lr=0.005 steps=300 panel 60.705 loss -4.096 30s
+RECIPE (1296, 648, 'rw9', 'low') lr=0.002 steps=300 panel 59.672 loss -3.847 30s
+RECIPE (1296, 648, 'rw9', 'low') lr=0.01 steps=300 panel 60.988 loss -3.218 30s
+RECIPE (1296, 648, 'rw9', 'low') lr=0.01 steps=600 panel 63.084 loss -4.392 53s
+RECIPE (1296, 648, 'rw9', 'low') lr=0.005 steps=600 panel 60.704 loss -3.753 53s
+RECIPE (1296, 648, 'rw9', 'low') lr=0.01 steps=900 panel 61.671 loss -4.4 77s
+RECIPE (1296, 648, 'rw9', 'high') lr=0.005 steps=300 panel 148.301 loss -7.253 34s
+RECIPE (1296, 648, 'rw9', 'high') lr=0.002 steps=300 panel 148.953 loss -7.627 34s
+RECIPE (1296, 648, 'rw9', 'high') lr=0.01 steps=300 panel 148.186 loss -7.503 34s
+RECIPE (1296, 648, 'rw9', 'high') lr=0.01 steps=600 panel 158.092 loss -6.785 58s
+RECIPE (1296, 648, 'rw9', 'high') lr=0.005 steps=600 panel 152.664 loss -8.271 58s
+RECIPE (1296, 648, 'rw9', 'high') lr=0.01 steps=900 panel 157.063 loss -6.394 81s
+exit 0

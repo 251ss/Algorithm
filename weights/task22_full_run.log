@@ -1,0 +1,123 @@
+Task 22 phase 1 | NVIDIA GeForce RTX 5080
+REUSE Phase 1 result {'mean_delta': 1.6314642661252095, 'zero_shot': [2.2972375200136206, 1.1363102256888524], 'passed': False}
+Task 22 phase 2 | 16 trained buckets, 14 selected at start
+(648, 324, 'rw6', 'low') low: 600 updates, loss -3.8053, 88.9s
+(648, 324, 'rw6', 'high') high: 600 updates, loss -6.3303, 89.1s
+BUCKET (1296, 972, 'rw7', 'low'): 115.627 vs v10 115.248 | mode 0 spread 0.5 sfc 3.0 | 15/64
+BUCKET (1296, 972, 'rw7', 'high'): 159.018 vs v10 158.010 | mode 0 spread 1.0 sfc 0.5 | 16/64
+(648, 324, 'rw7', 'low') low: 600 updates, loss -3.5331, 93.4s
+(648, 324, 'rw7', 'high') high: 600 updates, loss -7.3592, 94.0s
+BUCKET (648, 324, 'rw6', 'low'): 109.469 vs v10 99.882 | mode 0 spread 1.0 sfc 0.0 | 17/64
+BUCKET (648, 324, 'rw6', 'high'): 164.610 vs v10 156.469 | mode 4 spread 1.0 sfc 0.0 | 18/64
+(648, 324, 'rw8', 'low') low: 600 updates, loss -2.7865, 98.6s
+(648, 324, 'rw8', 'high') high: 600 updates, loss -6.9413, 98.9s
+BUCKET (648, 324, 'rw7', 'low'): 103.792 vs v10 92.748 | mode 0 spread 1.0 sfc 2.0 | 19/64
+BUCKET (648, 324, 'rw7', 'high'): 185.423 vs v10 176.124 | mode 4 spread 0.0 sfc 1.5 | 20/64
+(648, 324, 'rw9', 'low') low: 600 updates, loss -2.3437, 103.0s
+(648, 324, 'rw9', 'high') high: 600 updates, loss -6.1358, 103.1s
+BUCKET (648, 324, 'rw8', 'low'): 81.472 vs v10 77.104 | mode 0 spread 1.0 sfc 0.0 | 21/64
+BUCKET (648, 324, 'rw8', 'high'): 177.558 vs v10 156.886 | mode 0 spread 1.0 sfc 0.0 | 22/64
+(648, 432, 'rw5', 'low') low: 600 updates, loss -3.7650, 82.3s
+(648, 432, 'rw5', 'high') high: 600 updates, loss -4.7237, 82.1s
+BUCKET (648, 324, 'rw9', 'low'): 66.777 vs v10 65.520 | mode 0 spread 0.0 sfc 3.0 | 23/64
+BUCKET (648, 324, 'rw9', 'high'): 148.845 vs v10 132.146 | mode 0 spread 1.0 sfc 1.5 | 24/64
+(648, 432, 'rw7', 'low') low: 600 updates, loss -4.3968, 90.6s
+(648, 432, 'rw7', 'high') high: 600 updates, loss -6.3932, 91.4s
+BUCKET (648, 432, 'rw5', 'low'): 99.464 vs v10 98.873 | mode 0 spread 0.0 sfc 1.0 | 25/64
+BUCKET (648, 432, 'rw5', 'high'): 128.127 vs v10 127.054 | mode 3 spread 2.0 sfc 0.5 | 26/64
+(648, 432, 'rw9', 'low') low: 600 updates, loss -4.8549, 98.5s
+(648, 432, 'rw9', 'high') high: 600 updates, loss -8.7974, 99.4s
+BUCKET (648, 432, 'rw7', 'low'): 117.665 vs v10 113.027 | mode 0 spread 1.0 sfc 2.5 | 27/64
+BUCKET (648, 432, 'rw7', 'high'): 172.344 vs v10 168.881 | mode 2 spread 2.0 sfc 0.0 | 28/64
+(648, 486, 'rw7', 'low') low: 600 updates, loss -4.4184, 88.9s
+(648, 486, 'rw7', 'high') high: 600 updates, loss -6.0205, 89.2s
+BUCKET (648, 432, 'rw9', 'low'): 136.488 vs v10 126.161 | mode 0 spread 1.0 sfc 1.0 | 29/64
+BUCKET (648, 432, 'rw9', 'high'): 221.711 vs v10 213.586 | mode 2 spread 2.0 sfc 2.5 | 30/64
+(1944, 972, 'rw6', 'low') low: 500 updates, loss -4.5194, 82.5s
+(1944, 972, 'rw6', 'high') high: 500 updates, loss -6.5517, 83.0s
+BUCKET (648, 486, 'rw7', 'low'): 115.856 vs v10 115.432 | mode 0 spread 1.0 sfc 1.0 | 31/64
+BUCKET (648, 486, 'rw7', 'high'): 157.374 vs v10 156.622 | mode 0 spread 2.0 sfc 0.0 | 32/64
+(1944, 972, 'rw7', 'low') low: 500 updates, loss -4.2358, 88.1s
+(1944, 972, 'rw7', 'high') high: 500 updates, loss -7.3712, 88.8s
+BUCKET (1944, 972, 'rw6', 'low'): 119.764 vs v10 107.279 | mode 0 spread 1.0 sfc 3.0 | 33/64
+BUCKET (1944, 972, 'rw6', 'high'): 168.496 vs v10 163.357 | mode 0 spread 1.0 sfc 2.5 | 34/64
+(1944, 972, 'rw8', 'low') low: 500 updates, loss -3.4643, 93.7s
+(1944, 972, 'rw8', 'high') high: 500 updates, loss -8.3673, 94.2s
+BUCKET (1944, 972, 'rw7', 'low'): 122.093 vs v10 107.032 | mode 0 spread 1.0 sfc 1.0 | 35/64
+BUCKET (1944, 972, 'rw7', 'high'): 197.470 vs v10 192.421 | mode 2 spread 1.5 sfc 1.0 | 36/64
+(1944, 972, 'rw9', 'low') low: 500 updates, loss -2.3310, 99.0s
+(1944, 972, 'rw9', 'high') high: 500 updates, loss -8.3275, 99.3s
+BUCKET (1944, 972, 'rw8', 'low'): 95.270 vs v10 83.264 | mode 0 spread 1.0 sfc 0.0 | 37/64
+BUCKET (1944, 972, 'rw8', 'high'): 210.864 vs v10 196.197 | mode 0 spread 1.5 sfc 2.5 | 38/64
+(1944, 1296, 'rw5', 'low') low: 500 updates, loss -3.6980, 74.4s
+(1944, 1296, 'rw5', 'high') high: 500 updates, loss -4.9555, 74.6s
+BUCKET (1944, 972, 'rw9', 'low'): 70.575 vs v10 66.101 | mode 0 spread 0.0 sfc 1.5 | 39/64
+BUCKET (1944, 972, 'rw9', 'high'): 209.284 vs v10 182.175 | mode 2 spread 1.0 sfc 2.0 | 40/64
+(1944, 1296, 'rw7', 'low') low: 500 updates, loss -4.4340, 82.8s
+(1944, 1296, 'rw7', 'high') high: 500 updates, loss -6.5327, 83.2s
+BUCKET (1944, 1296, 'rw5', 'low'): 99.256 vs v10 98.665 | mode 0 spread 0.0 sfc 0.5 | 41/64
+BUCKET (1944, 1296, 'rw5', 'high'): 128.744 vs v10 127.963 | mode 0 spread 0.5 sfc 2.5 | 42/64
+(1944, 1296, 'rw9', 'low') low: 500 updates, loss -5.5920, 90.8s
+(1944, 1296, 'rw9', 'high') high: 500 updates, loss -8.6009, 91.7s
+BUCKET (1944, 1296, 'rw7', 'low'): 118.991 vs v10 114.552 | mode 0 spread 0.5 sfc 2.0 | 43/64
+BUCKET (1944, 1296, 'rw7', 'high'): 172.958 vs v10 169.271 | mode 2 spread 1.5 sfc 0.0 | 44/64
+(1944, 1458, 'rw7', 'low') low: 500 updates, loss -4.4500, 80.6s
+(1944, 1458, 'rw7', 'high') high: 500 updates, loss -6.2023, 81.0s
+BUCKET (1944, 1296, 'rw9', 'low'): 153.109 vs v10 139.858 | mode 0 spread 1.0 sfc 2.0 | 45/64
+BUCKET (1944, 1296, 'rw9', 'high'): 225.129 vs v10 221.737 | mode 3 spread 1.5 sfc 2.0 | 46/64
+(3888, 1944, 'rw6', 'low') low: 450 updates, loss -4.5901, 85.6s
+(3888, 1944, 'rw6', 'high') high: 450 updates, loss -6.5767, 86.2s
+BUCKET (1944, 1458, 'rw7', 'low'): 114.990 vs v10 114.862 | mode 0 spread 0.0 sfc 0.0 | 47/64
+BUCKET (1944, 1458, 'rw7', 'high'): 158.533 vs v10 157.594 | mode 2 spread 1.0 sfc 0.5 | 48/64
+(3888, 1944, 'rw7', 'low') low: 450 updates, loss -4.9640, 92.7s
+(3888, 1944, 'rw7', 'high') high: 450 updates, loss -7.6709, 93.4s
+BUCKET (3888, 1944, 'rw6', 'low'): 122.491 vs v10 109.292 | mode 0 spread 1.0 sfc 2.0 | 49/64
+BUCKET (3888, 1944, 'rw6', 'high'): 169.232 vs v10 164.672 | mode 0 spread 1.5 sfc 1.5 | 50/64
+(3888, 1944, 'rw8', 'low') low: 450 updates, loss -3.4653, 98.5s
+(3888, 1944, 'rw8', 'high') high: 450 updates, loss -8.3918, 99.1s
+BUCKET (3888, 1944, 'rw7', 'low'): 131.002 vs v10 113.023 | mode 0 spread 1.0 sfc 0.0 | 51/64
+BUCKET (3888, 1944, 'rw7', 'high'): 196.036 vs v10 191.833 | mode 2 spread 1.5 sfc 2.5 | 52/64
+(3888, 1944, 'rw9', 'low') low: 450 updates, loss -2.3588, 105.6s
+(3888, 1944, 'rw9', 'high') high: 450 updates, loss -9.0260, 105.7s
+BUCKET (3888, 1944, 'rw8', 'low'): 103.142 vs v10 89.153 | mode 0 spread 0.5 sfc 0.0 | 53/64
+BUCKET (3888, 1944, 'rw8', 'high'): 220.431 vs v10 206.982 | mode 2 spread 0.5 sfc 0.0 | 54/64
+(3888, 2592, 'rw5', 'low') low: 450 updates, loss -3.8085, 75.0s
+(3888, 2592, 'rw5', 'high') high: 450 updates, loss -4.9720, 75.2s
+BUCKET (3888, 1944, 'rw9', 'low'): 72.800 vs v10 66.941 | mode 0 spread 0.0 sfc 1.0 | 55/64
+BUCKET (3888, 1944, 'rw9', 'high'): 226.465 vs v10 207.595 | mode 0 spread 1.0 sfc 3.0 | 56/64
+(3888, 2592, 'rw7', 'low') low: 450 updates, loss -4.5579, 84.4s
+(3888, 2592, 'rw7', 'high') high: 450 updates, loss -6.5794, 85.1s
+BUCKET (3888, 2592, 'rw5', 'low'): 99.467 vs v10 98.731 | mode 0 spread 0.0 sfc 0.0 | 57/64
+BUCKET (3888, 2592, 'rw5', 'high'): 128.389 vs v10 127.555 | mode 0 spread 1.0 sfc 1.5 | 58/64
+(3888, 2592, 'rw9', 'low') low: 450 updates, loss -5.5806, 94.4s
+(3888, 2592, 'rw9', 'high') high: 450 updates, loss -9.1779, 95.1s
+BUCKET (3888, 2592, 'rw7', 'low'): 119.593 vs v10 115.670 | mode 0 spread 0.5 sfc 2.0 | 59/64
+BUCKET (3888, 2592, 'rw7', 'high'): 174.888 vs v10 171.684 | mode 2 spread 1.5 sfc 0.0 | 60/64
+(3888, 2916, 'rw7', 'low') low: 450 updates, loss -4.4539, 82.7s
+(3888, 2916, 'rw7', 'high') high: 450 updates, loss -5.8835, 81.7s
+BUCKET (3888, 2592, 'rw9', 'low'): 156.361 vs v10 143.929 | mode 0 spread 1.0 sfc 1.0 | 61/64
+BUCKET (3888, 2592, 'rw9', 'high'): 225.016 vs v10 223.675 | mode 0 spread 2.0 sfc 2.5 | 62/64
+BUCKET (3888, 2916, 'rw7', 'low'): 115.606 vs v10 115.457 | mode 0 spread 0.0 sfc 0.0 | 63/64
+BUCKET (3888, 2916, 'rw7', 'high'): 158.715 vs v10 158.506 | mode 2 spread 1.0 sfc 0.5 | 64/64
+EXPORT main_v12.rs 293,921 bytes, -Dwarnings passed; 64/64 buckets
+error: linking with `link.exe` failed: exit code: 1104
+  |
+  = note: "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe" "/DEF:C:\\Users\\user\\AppData\\Local\\Temp\\tmp2tq6l6uz\\rustcrx9NWu\\lib.def" "/NOLOGO" "C:\\Users\\user\\AppData\\Local\\Temp\\tmp2tq6l6uz\\rustcrx9NWu\\symbols.o" "<3 object files omitted>" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-msvc\\lib/{libstd-*,libpanic_unwind-*,libcfg_if-*,libwindows_link-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libunwind-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "kernel32.lib" "kernel32.lib" "kernel32.lib" "ntdll.lib" "userenv.lib" "ws2_32.lib" "dbghelp.lib" "/defaultlib:msvcrt" "/NXCOMPAT" "/OUT:C:\\Users\\user\\AppData\\Local\\Temp\\tmp2tq6l6uz\\low_four.dll" "/OPT:REF,ICF" "/DLL" "/IMPLIB:C:\\Users\\user\\AppData\\Local\\Temp\\tmp2tq6l6uz\\low_four.dll.lib" "/DEBUG" "/PDBALTPATH:%_PDB%" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\intrinsic.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\liballoc.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libcore.natvis" "/NATVIS:<sysroot>\\lib\\rustlib\\etc\\libstd.natvis"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: LINK : fatal error LNK1104: 无法打开文件“C:\Users\user\AppData\Local\Temp\tmp2tq6l6uz\low_four.dll”
+          
+
+error: aborting due to 1 previous error
+
+Traceback (most recent call last):
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task22.py", line 484, in <module>
+    receipt = accept(directory)
+              ^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task22.py", line 419, in accept
+    builder = LowFour(Path(directory))
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task10.py", line 53, in __init__
+    subprocess.run(['rustc', '--edition=2024', '-O', '--crate-type', 'cdylib', '--emit=link',
+  File "C:\Users\user\miniforge3\envs\solver312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['rustc', '--edition=2024', '-O', '--crate-type', 'cdylib', '--emit=link', '-A', 'linker_messages', WindowsPath('D:/Project/竞赛/LDPC Decoding Algorithm Based on QAIA/src/low_four.rs'), '-o', WindowsPath('C:/Users/user/AppData/Local/Temp/tmp2tq6l6uz/low_four.dll')]' returned non-zero exit status 1.

@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task25.py", line 468, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task25.py", line 453, in main
+    gate = pilot(builder, panel, {'v12': v12, 'v13': compile_decoder(path, 'v13')})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task25.py", line 267, in pilot
+    buckets = run_buckets(builder, panel, exes['v12'], PILOT_KEYS, False)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task25.py", line 254, in run_buckets
+    baseline = old_scores.result()
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\miniforge3\envs\solver312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\miniforge3\envs\solver312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\user\miniforge3\envs\solver312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task25.py", line 214, in v12_cases
+    vals = t24.compare(raw, n, k, case[-1], {'v12': v12})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\task24.py", line 498, in compare
+    _, merit, errors = ev.compute_ber_and_score(bits, truth, k)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\eval.py", line 55, in compute_ber_and_score
+    raise ValueError(f"Shape mismatch: pred {pred_bits.shape} vs ans {ans_bits.shape}")
+ValueError: Shape mismatch: pred (500, 1296) vs ans (500, 648)

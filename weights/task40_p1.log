@@ -1,0 +1,28 @@
+
+=== P1 readout variants (zero training) ===
+P1 base mean=21.807 (42s) | #1=15.997 #4=17.443 #7=20.577 #10=23.313 S2=16.590 S7=29.583 R1=21.920 R2=37.147 R23_1944_9.1=19.993 R34_1944_10.5=18.714 R34_3888_10.5=18.596
+Traceback (most recent call last):
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 651, in <module>
+    main()
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 636, in main
+    res['P1'], res['P1_select'] = probe_p1(models, cases, dev)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 503, in probe_p1
+    sc, hist = score(models[c['bucket']], c, {}, tag)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 475, in score
+    pred = readout_p1a(u, ell, case['rows'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 406, in readout_p1a
+    ll6 = torch.stack([ell_score(b, ell, rows) for b in bits6], 1)
+                       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\scratch\probe_v19_fast.py", line 390, in ell_score
+    return v14.exact_ll(b.unsqueeze(1), ell, rows)[:, 0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\probe_v14_nsym.py", line 295, in exact_ll
+    return v4.pair_metric(codewords(bits, rows), ell.double())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\qaia_v4.py", line 540, in pair_metric
+    return ell.unsqueeze(1).expand(b, *index.shape[1:-1], -1, -1).gather(-1, index.unsqueeze(-1)).squeeze(-1).sum(-1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Size does not match at dimension 2 expected index [50, 1, 486, 1] to be no larger than self [50, 1, 324, 4] apart from dimension 3

@@ -1,0 +1,12 @@
+Point N=3888, R=2/3, SNR=9.8, S=6, B=200; SHA256, H digest and 854 parameter bits verified; saved S6 errors=2791
+deterministic_algorithms= False scatter_differing_float_values= [6488, 6030, 6524, 6492, 6487, 6406, 6509, 6557, 6500, 6432]
+model_vs_own_first_bits= [0, 2, 0, 2, 0, 2, 2, 0, 0, 2, 2, 0]
+json_vs_own_first_bits= [0, 2, 0, 2, 0, 2, 2, 2, 0, 2, 0, 2]
+paired_model_vs_json_bits= [2, 2, 2, 2, 2, 2, 2, 0, 2, 2, 0, 0]
+model_errors= [2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791] json_errors= [2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791]
+deterministic_algorithms= True scatter_differing_float_values= [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+model_vs_own_first_bits= [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+json_vs_own_first_bits= [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+paired_model_vs_json_bits= [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+model_errors= [2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791] json_errors= [2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791, 2791]
+Verified: 36 distinct H, 72 full-codeword comparisons, all recorded BER and scores reproduced.

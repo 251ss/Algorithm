@@ -1,0 +1,116 @@
+D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\.venv\Lib\site-packages\torch\nn\modules\module.py:1370: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:39.)
+  return t.to(
+TRAIN MM4_Warm W captured 8.3s resume 0
+FIT MM4_Warm W 400 loss=-3.055567 136.3s
+FIT MM4_Warm W 800 loss=-6.157618 260.7s
+FIT MM4_Warm W 1200 loss=-2.620448 383.7s
+FIT MM4_Warm W 1400 loss=-2.362467 445.1s
+SELECT MM4_Warm W 1400 20.0632
+EVAL W1 MM4_Warm 31.9248 312 1 D=1.114
+EVAL W3 MM4_Warm_zs 17.6696 16623 87 D=2.746
+EVAL W2 MM4_Warm 22.0821 2006 19 D=1.788
+EVAL W4 MM4_Warm 38.8730 21 0 D=1.032
+TRAIN MM4_Warm W3 captured 7.4s resume 0
+FIT MM4_Warm W3 400 loss=-5.696813 201.4s
+FIT MM4_Warm W3 800 loss=-5.625308 397.8s
+FIT MM4_Warm W3 1200 loss=-3.008729 611.4s
+SELECT MM4_Warm W3 1200 16.9865
+EVAL W3 MM4_Warm 18.6411 13291 57 D=2.040
+TRAIN MM4_Warm G captured 6.9s resume 0
+FIT MM4_Warm G 400 loss=-2.985007 149.9s
+FIT MM4_Warm G 800 loss=-2.774461 289.5s
+FIT MM4_Warm G 1200 loss=-2.542283 426.9s
+FIT MM4_Warm G 1400 loss=-2.718267 498.0s
+SELECT MM4_Warm G 1400 16.3217
+EVAL G1 MM4_Warm 16.8447 3350 84 D=2.462
+EVAL G2 MM4_Warm 18.1594 4950 66 D=2.178
+TRAIN MM4_Warm H1 captured 7.4s resume 0
+FIT MM4_Warm H1 400 loss=-5.681415 152.3s
+FIT MM4_Warm H1 800 loss=-4.485031 298.3s
+FIT MM4_Warm H1 1200 loss=-4.872427 446.0s
+FIT MM4_Warm H1 1400 loss=-4.704582 520.0s
+SELECT MM4_Warm H1 800 23.2331
+EVAL H1 MM4_Warm 24.9278 1389 19 D=1.808
+TRAIN MM4_Warm H2 captured 11.0s resume 0
+FIT MM4_Warm H2 400 loss=-4.813307 158.8s
+FIT MM4_Warm H2 800 loss=-4.855798 307.1s
+FIT MM4_Warm H2 1200 loss=-4.749883 455.6s
+FIT MM4_Warm H2 1400 loss=-4.777273 530.5s
+SELECT MM4_Warm H2 1400 19.0551
+EVAL H2 MM4_Warm 19.0316 9111 177 D=3.126
+TRAIN MM4_Cold W captured 12.5s resume 0
+FIT MM4_Cold W 600 loss=-3.285868 225.5s
+FIT MM4_Cold W 1200 loss=-2.638328 428.7s
+FIT MM4_Cold W 1800 loss=-5.788486 633.2s
+SELECT MM4_Cold W 1800 20.5856
+EVAL W1 MM4_Cold 30.4715 436 3 D=1.120
+EVAL W3 MM4_Cold_zs 17.5597 17049 85 D=2.882
+EVAL W2 MM4_Cold 23.0643 1600 12 D=1.732
+EVAL W4 MM4_Cold 39.0849 20 0 D=1.048
+TRAIN MM4_Cold W3 captured 12.0s resume 0
+TRAIN MM4_Cold W3 captured 13.3s resume 0
+FIT MM4_Cold W3 400 loss=-4.734081 224.4s
+FIT MM4_Cold W3 800 loss=-5.490481 441.1s
+FIT MM4_Cold W3 1200 loss=-2.493780 652.6s
+SELECT MM4_Cold W3 1200 16.3616
+EVAL W3 MM4_Cold 17.3097 18059 72 D=2.106
+TRAIN MM4_Cold G captured 5.8s resume 0
+TRAIN MM4_Cold G captured 8.2s resume 0
+FIT MM4_Cold G 600 loss=-3.018460 215.9s
+FIT MM4_Cold G 1200 loss=-2.460759 420.4s
+FIT MM4_Cold G 1800 loss=-2.355398 623.3s
+SELECT MM4_Cold G 1200 16.0037
+EVAL G1 MM4_Cold 16.1845 3900 96 D=2.696
+EVAL G2 MM4_Cold 17.3866 5914 85 D=2.584
+TRAIN MM4_Cold H1 captured 10.1s resume 0
+FIT MM4_Cold H1 600 loss=-4.474829 239.3s
+FIT MM4_Cold H1 1200 loss=-4.474573 466.4s
+FIT MM4_Cold H1 1800 loss=-4.675354 699.8s
+SELECT MM4_Cold H1 1800 23.6150
+EVAL H1 MM4_Cold 26.6282 939 7 D=1.442
+TRAIN MM4_Cold H2 captured 7.8s resume 0
+FIT MM4_Cold H2 600 loss=-4.801651 235.4s
+FIT MM4_Cold H2 1200 loss=-4.544129 462.9s
+FIT MM4_Cold H2 1800 loss=-4.942361 700.1s
+SELECT MM4_Cold H2 1800 19.0818
+EVAL H2 MM4_Cold 19.1027 8963 177 D=2.476
+TRAIN MM8_Fast W captured 7.4s resume 0
+FIT MM8_Fast W 600 loss=-3.098075 196.4s
+FIT MM8_Fast W 1200 loss=-2.921875 382.1s
+FIT MM8_Fast W 1800 loss=-5.553012 566.2s
+SELECT MM8_Fast W 1800 20.8077
+EVAL W1 MM8_Fast 31.8833 315 1 D=1.114
+EVAL W3 MM8_Fast_zs 18.1259 14965 90 D=2.888
+EVAL W2 MM8_Fast 23.2557 1531 14 D=1.818
+EVAL W4 MM8_Fast 38.4779 23 0 D=1.048
+TRAIN MM8_Fast W3 captured 8.1s resume 0
+FIT MM8_Fast W3 400 loss=-5.515825 230.7s
+TRAIN MM8_Fast W3 captured 9.6s resume 400
+FIT MM8_Fast W3 800 loss=-4.711988 232.9s
+FIT MM8_Fast W3 1200 loss=-4.974130 455.2s
+SELECT MM8_Fast W3 1200 16.8192
+EVAL W3 MM8_Fast 18.4584 13862 62 D=2.126
+TRAIN MM8_Fast G captured 7.8s resume 0
+FIT MM8_Fast G 600 loss=-1.687000 208.6s
+FIT MM8_Fast G 1200 loss=-2.096445 412.5s
+FIT MM8_Fast G 1800 loss=-2.086854 607.7s
+SELECT MM8_Fast G 0 13.1515
+EVAL G1 MM8_Fast 13.2927 7590 187 D=4.000
+EVAL G2 MM8_Fast 13.6271 14055 225 D=4.642
+TRAIN MM8_Fast H1 captured 10.0s resume 0
+FIT MM8_Fast H1 600 loss=-5.343765 234.4s
+FIT MM8_Fast H1 1200 loss=-4.106862 456.6s
+FIT MM8_Fast H1 1800 loss=-4.834121 678.0s
+SELECT MM8_Fast H1 1800 23.3599
+EVAL H1 MM8_Fast 25.6360 1180 13 D=1.668
+TRAIN MM8_Fast H2 captured 6.7s resume 0
+FIT MM8_Fast H2 600 loss=-4.987423 243.9s
+FIT MM8_Fast H2 1200 loss=-4.791842 481.2s
+FIT MM8_Fast H2 1800 loss=-4.670008 718.1s
+SELECT MM8_Fast H2 1800 19.0762
+EVAL H2 MM8_Fast 19.1047 8959 176 D=3.128
+TIMING {'V6': (0.763, 46.603, 59.2, 260.6), 'MM4_Warm': (1.439, 135.521, 172.2, 415.4), 'MM4_Cold': (1.427, 222.557, 282.7, 415.4), 'MM8_Fast': (1.504, 198.288, 251.9, 514.9)}
+D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\src\probe_t32.py:959: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  out[key] = dict(mean=float(p[key]), min=float(p[key]), max=float(p[key]))
+REPORT NO-GO D:\Project\竞赛\LDPC Decoding Algorithm Based on QAIA\weights\TASK32_PROBE_REPORT.md
